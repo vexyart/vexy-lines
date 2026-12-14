@@ -58,12 +58,12 @@ This is the single most important parameter in dynamic colour mode, and it deser
 
 ### Practical Examples
 
-| Goal | Segment Length | Why |
-|------|---------------|-----|
-| Photorealistic colour portrait | 3–8 | Rapid sampling captures skin tones, hair colour, and background shifts within each stroke |
-| Impressionist landscape | 20–35 | Broad colour areas suggest foliage, sky, and water without microdetail |
-| Pop art poster | 50–80 | Large flat colour zones create graphic impact |
-| Monochrome with colour accents | Use static for base, dynamic for accent fill | — |
+| Goal                           | Segment Length                               | Why                                                                                       |
+| ------------------------------ | -------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Photorealistic colour portrait | 3–8                                          | Rapid sampling captures skin tones, hair colour, and background shifts within each stroke |
+| Impressionist landscape        | 20–35                                        | Broad colour areas suggest foliage, sky, and water without microdetail                    |
+| Pop art poster                 | 50–80                                        | Large flat colour zones create graphic impact                                             |
+| Monochrome with colour accents | Use static for base, dynamic for accent fill | —                                                                                         |
 
 ## Combining Static and Dynamic
 
@@ -72,14 +72,14 @@ Static and dynamic are per-fill settings, not a document-wide choice. This means
 **Example: Engraved portrait with colour underlay**
 
 1. Add a Linear fill, set to Dynamic colour with Segment Length 5. Set a wide interval (3–4 mm) so the colour strokes are visible as distinct lines.
-2. Add a second Linear fill above it, set to Static colour: black. Set a tight interval (0.8–1.2 mm) and adjust the Image Threshold to cover only the darkest tones (left handle at 0, right handle at 120).
-3. The result: fine black engraving lines render the detail and shadows, while wider colour strokes beneath them provide the hue information. The effect resembles hand-coloured engravings from the 18th century.
+1. Add a second Linear fill above it, set to Static colour: black. Set a tight interval (0.8–1.2 mm) and adjust the Image Threshold to cover only the darkest tones (left handle at 0, right handle at 120).
+1. The result: fine black engraving lines render the detail and shadows, while wider colour strokes beneath them provide the hue information. The effect resembles hand-coloured engravings from the 18th century.
 
 **Example: Outline with flat colour fill**
 
 1. Add a Trace fill set to Static colour: dark grey (#333333). This produces contour lines around shapes in the image.
-2. Add a Halftone fill beneath it, set to Dynamic colour with a medium Segment Length of 25. The dots pick up the source image's colours while the outlines stay neutral.
-3. The result looks like a comic book panel: black outlines, colour fills.
+1. Add a Halftone fill beneath it, set to Dynamic colour with a medium Segment Length of 25. The dots pick up the source image's colours while the outlines stay neutral.
+1. The result looks like a comic book panel: black outlines, colour fills.
 
 ## Opacity
 

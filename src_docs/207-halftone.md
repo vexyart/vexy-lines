@@ -2,7 +2,7 @@
 
 Every newspaper photograph you have ever seen is a lie told in dots. Thousands of tiny circles, large in the shadows and microscopic in the highlights, arranged in a grid so precise that your brain merges them into continuous tone. Halftone fill recreates this printing process as vector art, then goes beyond it. Swap circles for squares, diamonds, stars, or any SVG shape you import. Switch from grid to random scatter for pointillism. Enable morphing so shapes change as brightness changes: tiny circles in the highlights, fat stars in the shadows. What took a printing press and a screen, Vexy Lines does with parameters.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ In Grid mode, the shapes sit at exact intersections of an invisible lattice, pro
 
 The default shape is a circle, which matches traditional newspaper halftone. But circles are just the beginning.
 
----
+______________________________________________________________________
 
 ## When to Use Halftone
 
@@ -23,24 +23,24 @@ The default shape is a circle, which matches traditional newspaper halftone. But
 - **Themed and novelty artwork:** Import custom SVG shapes (hearts, stars, skulls, logos) and paint your image with them.
 - **Screen-print preparation:** Each colour gets its own Halftone fill at a different angle, preventing moiré in multi-colour printing.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Grid / Random** | Distribution mode. Grid arranges shapes on a regular lattice. Random scatters them freely. | Grid for halftone printing aesthetics. Random for stippling and pointillism. |
-| **Interval** | Spacing between shape centers, in mm. Controls overall density. | 1 mm for fine detail. 3 mm for visible dots. 6--10 mm for bold graphic dots. |
-| **Angle** | Rotation of the grid pattern. | 0° default. 15° for subtle dynamism. 45° for diamond grid orientation. Vary between colour separations to avoid moiré. |
-| **Shape** | The geometric form used for each dot. Built-in options: circle, square, diamond, star. Custom SVG shapes can be imported. | Circle for traditional halftone. Square for digital/pixel aesthetics. Star for whimsy. Custom SVG for anything else. |
-| **Morphing** | When enabled, shapes transform based on brightness. The shape at 100% brightness differs from the shape at 0% brightness, with smooth interpolation between. | Off for uniform shapes at varying sizes. On for shapes that evolve from one form to another across the tonal range. |
-| **Image Threshold** | Histogram handles controlling which brightness range produces shapes. | Full range for complete tonal reproduction. Narrow to target shadows or highlights only. |
-| **Stroke Thickness** | Controls the outline weight of each shape. | Thin outlines for delicate stippling. Thick for bold Ben-Day dots. |
-| **Dynamic Color** | Each shape samples the colour of the source pixel beneath it. | Off for monochrome. On for full-colour pointillism or pop art. |
-| **Randomization** | In Grid mode, adds positional jitter. In Random mode, controls scatter variance. | 0% for precise grid. 5--10% for slight organic irregularity. |
-| **Smoothing** | Controls how smoothly size transitions between adjacent shapes. | Low for sharp size contrasts. High for gradual size gradients. |
+| Parameter            | What It Does                                                                                                                                                 | Recommended Starting Values                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| **Grid / Random**    | Distribution mode. Grid arranges shapes on a regular lattice. Random scatters them freely.                                                                   | Grid for halftone printing aesthetics. Random for stippling and pointillism.                                           |
+| **Interval**         | Spacing between shape centers, in mm. Controls overall density.                                                                                              | 1 mm for fine detail. 3 mm for visible dots. 6--10 mm for bold graphic dots.                                           |
+| **Angle**            | Rotation of the grid pattern.                                                                                                                                | 0° default. 15° for subtle dynamism. 45° for diamond grid orientation. Vary between colour separations to avoid moiré. |
+| **Shape**            | The geometric form used for each dot. Built-in options: circle, square, diamond, star. Custom SVG shapes can be imported.                                    | Circle for traditional halftone. Square for digital/pixel aesthetics. Star for whimsy. Custom SVG for anything else.   |
+| **Morphing**         | When enabled, shapes transform based on brightness. The shape at 100% brightness differs from the shape at 0% brightness, with smooth interpolation between. | Off for uniform shapes at varying sizes. On for shapes that evolve from one form to another across the tonal range.    |
+| **Image Threshold**  | Histogram handles controlling which brightness range produces shapes.                                                                                        | Full range for complete tonal reproduction. Narrow to target shadows or highlights only.                               |
+| **Stroke Thickness** | Controls the outline weight of each shape.                                                                                                                   | Thin outlines for delicate stippling. Thick for bold Ben-Day dots.                                                     |
+| **Dynamic Color**    | Each shape samples the colour of the source pixel beneath it.                                                                                                | Off for monochrome. On for full-colour pointillism or pop art.                                                         |
+| **Randomization**    | In Grid mode, adds positional jitter. In Random mode, controls scatter variance.                                                                             | 0% for precise grid. 5--10% for slight organic irregularity.                                                           |
+| **Smoothing**        | Controls how smoothly size transitions between adjacent shapes.                                                                                              | Low for sharp size contrasts. High for gradual size gradients.                                                         |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Three Styles from One Photograph
 
@@ -111,7 +111,7 @@ Hide the previous fills. Add a fresh Halftone fill.
 
 A portrait made entirely of hearts, each sized and coloured by the pixel beneath it. Kitsch or charming, depending on your audience.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -170,7 +170,7 @@ Use Halftone as a background texture behind a subject rendered with a different 
 
 The halftone dots fade in only where the image is light (typically the background), providing subtle texture without competing with the subject.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -181,6 +181,6 @@ The halftone dots fade in only where the image is light (typically the backgroun
 - **Halftone + Trace = comic book.** This combination has its own recipe. See [Combining Fills](214-combining-fills.md) for the full technique.
 - **Interval determines viewing distance.** Tight interval (0.5--1 mm): dots merge at arm's length, creating photographic tone. Medium interval (2--4 mm): dots are visible, creating obvious halftone pattern. Wide interval (6+ mm): each dot is a deliberate graphic element. Choose based on how you want the viewer to experience the piece.
 
----
+______________________________________________________________________
 
 *Previous: [Radial: Exploding Rays](206-radial.md) | Next: [Trace: Finding Edges](208-trace.md)*

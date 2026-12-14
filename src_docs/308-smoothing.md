@@ -31,15 +31,15 @@ Smoothing always trades detail for elegance. The question is where the balance p
 
 ## Smoothing by Use Case
 
-| Use Case | Smoothing Value | Why |
-|----------|----------------|-----|
-| Pixel art conversion | 0–10 | Preserve the pixel grid. Each step in the stroke aligns with the source pixel boundary. |
-| Detailed technical illustration | 10–30 | Retain fine features (bolt threads, circuit traces, anatomical detail) while removing pixel noise. |
-| General illustration | 30–50 | A balanced default. Strokes are smooth enough to look hand-drawn, detailed enough to convey the image. |
-| Laser cutting / vinyl plotting | 40–60 | Smooth enough for clean mechanical execution, detailed enough to capture the design's character. |
-| Artistic line work | 50–70 | Flowing, confident strokes with intentional simplification. Fine art and editorial illustration. |
-| Fine art / gallery prints | 70–90 | Maximally elegant strokes. The fill's pattern and the image's broad tonal structure are the subject, not pixel-level detail. |
-| Calligraphic effects | 85–100 | Long, sweeping curves with minimal inflection. Best paired with wide intervals and bold thickness. |
+| Use Case                        | Smoothing Value | Why                                                                                                                          |
+| ------------------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Pixel art conversion            | 0–10            | Preserve the pixel grid. Each step in the stroke aligns with the source pixel boundary.                                      |
+| Detailed technical illustration | 10–30           | Retain fine features (bolt threads, circuit traces, anatomical detail) while removing pixel noise.                           |
+| General illustration            | 30–50           | A balanced default. Strokes are smooth enough to look hand-drawn, detailed enough to convey the image.                       |
+| Laser cutting / vinyl plotting  | 40–60           | Smooth enough for clean mechanical execution, detailed enough to capture the design's character.                             |
+| Artistic line work              | 50–70           | Flowing, confident strokes with intentional simplification. Fine art and editorial illustration.                             |
+| Fine art / gallery prints       | 70–90           | Maximally elegant strokes. The fill's pattern and the image's broad tonal structure are the subject, not pixel-level detail. |
+| Calligraphic effects            | 85–100          | Long, sweeping curves with minimal inflection. Best paired with wide intervals and bold thickness.                           |
 
 ## Smoothing and Trace Fills
 
@@ -52,12 +52,12 @@ If you are using Trace as the basis for an outline illustration, start at 60 and
 The relationship between smoothing and file size is significant and predictable:
 
 | Smoothing | Relative Point Count | Relative File Size |
-|-----------|---------------------|-------------------|
-| 0 | 1x (baseline) | 1x |
-| 25 | ~0.6x | ~0.6x |
-| 50 | ~0.35x | ~0.4x |
-| 75 | ~0.2x | ~0.25x |
-| 100 | ~0.1x | ~0.15x |
+| --------- | -------------------- | ------------------ |
+| 0         | 1x (baseline)        | 1x                 |
+| 25        | ~0.6x                | ~0.6x              |
+| 50        | ~0.35x               | ~0.4x              |
+| 75        | ~0.2x                | ~0.25x             |
+| 100       | ~0.1x                | ~0.15x             |
 
 These ratios are approximate and vary with the source image's complexity. A smooth studio portrait with soft gradients has fewer raw points to begin with, so smoothing has less impact. A noisy outdoor photo with complex detail has many raw points, and smoothing reduces them sharply.
 
@@ -106,11 +106,11 @@ Similar to laser cutting but even more sensitive to sharp direction changes. Smo
 ## Step-by-Step: Finding the Right Smoothing
 
 1. Start at 40. This is a safe middle ground: smooth enough to look professional, detailed enough to capture the image.
-2. Zoom to 100% and examine a region with fine detail (eyes in a portrait, window frames in a building, leaf edges in a landscape). Check whether the detail survives.
-3. Zoom to 200% and examine a region with simple tonal gradients (a smooth wall, a clear sky, a cheek). Check whether the strokes flow cleanly or jitter.
-4. If detail is being lost, reduce smoothing by 10. If strokes are jittery, increase by 10.
-5. Check file size after export. If it is larger than your delivery requirements allow, increase smoothing in steps of 10 until the file is within budget.
-6. For Trace fills, always check smoothing separately from other fills. Trace is the most smoothing-sensitive fill type.
+1. Zoom to 100% and examine a region with fine detail (eyes in a portrait, window frames in a building, leaf edges in a landscape). Check whether the detail survives.
+1. Zoom to 200% and examine a region with simple tonal gradients (a smooth wall, a clear sky, a cheek). Check whether the strokes flow cleanly or jitter.
+1. If detail is being lost, reduce smoothing by 10. If strokes are jittery, increase by 10.
+1. Check file size after export. If it is larger than your delivery requirements allow, increase smoothing in steps of 10 until the file is within budget.
+1. For Trace fills, always check smoothing separately from other fills. Trace is the most smoothing-sensitive fill type.
 
 ## Further Reading
 

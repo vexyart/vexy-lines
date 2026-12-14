@@ -14,16 +14,16 @@ Some settings (canvas size, DPI, background colour) can also be set during docum
 
 The canvas is the rectangular area where your fills render. Width and height are specified in the current document units.
 
-| Preset | Width | Height | Use Case |
-|--------|-------|--------|----------|
-| A4 Portrait | 210 mm | 297 mm | Standard European print, illustration boards |
-| A4 Landscape | 297 mm | 210 mm | Panoramic compositions, landscape prints |
-| A3 | 297 mm | 420 mm | Large prints, posters |
-| Letter Portrait | 8.5 in | 11 in | Standard US print |
-| Letter Landscape | 11 in | 8.5 in | US landscape format |
-| Square 200 | 200 mm | 200 mm | Instagram, album covers, tile designs |
-| Square 300 | 300 mm | 300 mm | Large square prints |
-| Custom | Any | Any | Enter exact dimensions for your output |
+| Preset           | Width  | Height | Use Case                                     |
+| ---------------- | ------ | ------ | -------------------------------------------- |
+| A4 Portrait      | 210 mm | 297 mm | Standard European print, illustration boards |
+| A4 Landscape     | 297 mm | 210 mm | Panoramic compositions, landscape prints     |
+| A3               | 297 mm | 420 mm | Large prints, posters                        |
+| Letter Portrait  | 8.5 in | 11 in  | Standard US print                            |
+| Letter Landscape | 11 in  | 8.5 in | US landscape format                          |
+| Square 200       | 200 mm | 200 mm | Instagram, album covers, tile designs        |
+| Square 300       | 300 mm | 300 mm | Large square prints                          |
+| Custom           | Any    | Any    | Enter exact dimensions for your output       |
 
 You can type any dimensions. There is no maximum, but very large canvases (above 1000 mm in either dimension) combined with tight fill intervals will generate enormous files. See the performance notes in [Interval and Spacing: Density Control](305-interval-spacing.md).
 
@@ -53,23 +53,23 @@ DPI in Vexy Lines controls one thing: the resolution at which the source image i
 
 ### Recommended DPI by Workflow Stage
 
-| Stage | DPI | Why |
-|-------|-----|-----|
-| Exploration (trying fills, angles, compositions) | 72–100 | Fast rendering, quick iteration |
-| Refinement (adjusting parameters, fine-tuning) | 150–200 | Good detail without excessive render time |
-| Final export preparation | 300 | Maximum source image fidelity in the generated strokes |
-| Fine art / large format | 300–600 | Captures the finest tonal detail in high-resolution source images |
+| Stage                                            | DPI     | Why                                                               |
+| ------------------------------------------------ | ------- | ----------------------------------------------------------------- |
+| Exploration (trying fills, angles, compositions) | 72–100  | Fast rendering, quick iteration                                   |
+| Refinement (adjusting parameters, fine-tuning)   | 150–200 | Good detail without excessive render time                         |
+| Final export preparation                         | 300     | Maximum source image fidelity in the generated strokes            |
+| Fine art / large format                          | 300–600 | Captures the finest tonal detail in high-resolution source images |
 
 ## Units
 
 Vexy Lines supports four unit systems:
 
-| Unit | Abbreviation | When to Use |
-|------|-------------|-------------|
-| **Millimetres** | mm | Default for European users, metric print workflows, laser cutting |
-| **Inches** | in | US print workflows, American paper sizes |
-| **Pixels** | px | Screen-first work, web output, matching source image dimensions |
-| **Points** | pt | Typography-adjacent work, matching Illustrator/InDesign values |
+| Unit            | Abbreviation | When to Use                                                       |
+| --------------- | ------------ | ----------------------------------------------------------------- |
+| **Millimetres** | mm           | Default for European users, metric print workflows, laser cutting |
+| **Inches**      | in           | US print workflows, American paper sizes                          |
+| **Pixels**      | px           | Screen-first work, web output, matching source image dimensions   |
+| **Points**      | pt           | Typography-adjacent work, matching Illustrator/InDesign values    |
 
 ### Switching Units
 
@@ -99,14 +99,14 @@ If a fill's Thickness Min is set lower than the global minimum, the global minim
 
 ### Setting Limits for Your Workflow
 
-| Workflow | Recommended Interval Min | Recommended Thickness Min | Why |
-|----------|--------------------------|---------------------------|-----|
-| General illustration | 0.3 mm | 0.05 mm | Prevents extreme density while allowing fine work |
-| Laser cutting | 0.5 mm | 0.1 mm | Laser kerf prevents thinner lines from cutting cleanly |
-| Screen printing | 0.8 mm | 0.2 mm | Ink flow through mesh requires minimum width and spacing |
-| Pen plotter | 0.5 mm | Pen width (e.g., 0.3 mm) | Plotter cannot draw thinner than its pen |
-| Web SVG | 0.5 mm | 0.1 mm | Prevents enormous file sizes from over-dense fills |
-| Fine art (giclée) | 0.1 mm | 0.02 mm | High-resolution print can render the finest detail |
+| Workflow             | Recommended Interval Min | Recommended Thickness Min | Why                                                      |
+| -------------------- | ------------------------ | ------------------------- | -------------------------------------------------------- |
+| General illustration | 0.3 mm                   | 0.05 mm                   | Prevents extreme density while allowing fine work        |
+| Laser cutting        | 0.5 mm                   | 0.1 mm                    | Laser kerf prevents thinner lines from cutting cleanly   |
+| Screen printing      | 0.8 mm                   | 0.2 mm                    | Ink flow through mesh requires minimum width and spacing |
+| Pen plotter          | 0.5 mm                   | Pen width (e.g., 0.3 mm)  | Plotter cannot draw thinner than its pen                 |
+| Web SVG              | 0.5 mm                   | 0.1 mm                    | Prevents enormous file sizes from over-dense fills       |
+| Fine art (giclée)    | 0.1 mm                   | 0.02 mm                   | High-resolution print can render the finest detail       |
 
 ## Background Colour
 
@@ -147,18 +147,18 @@ Backups accumulate over time. Vexy Lines does not automatically prune old backup
 If your working file becomes corrupted or you need to revert to an earlier state:
 
 1. Open the backup folder next to your .lines file.
-2. Sort by date. Find the backup from before the problem occurred.
-3. Copy it to a new location and open it. Do not open backups in place, because the auto-save might overwrite them.
+1. Sort by date. Find the backup from before the problem occurred.
+1. Copy it to a new location and open it. Do not open backups in place, because the auto-save might overwrite them.
 
 ## Rendering Quality
 
 Document Settings may include a rendering quality preference that controls how fills are calculated during interactive editing:
 
-| Quality | Behaviour | When to Use |
-|---------|-----------|-------------|
-| **Draft** | Fills are calculated at reduced resolution and with simplified algorithms. Fast, approximate. | Initial exploration with many fills or tight intervals |
-| **Normal** | Full calculation with standard precision. | General working |
-| **High** | Maximum precision calculation. Slower but produces the most accurate stroke placement. | Final verification before export |
+| Quality    | Behaviour                                                                                     | When to Use                                            |
+| ---------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| **Draft**  | Fills are calculated at reduced resolution and with simplified algorithms. Fast, approximate. | Initial exploration with many fills or tight intervals |
+| **Normal** | Full calculation with standard precision.                                                     | General working                                        |
+| **High**   | Maximum precision calculation. Slower but produces the most accurate stroke placement.        | Final verification before export                       |
 
 Rendering quality affects the on-screen preview only. Export always uses the highest quality regardless of this setting.
 
@@ -173,14 +173,14 @@ If you find yourself changing the same document settings for every new file (alw
 ## Step-by-Step: Setting Up a New Document for Print
 
 1. **File > New.** Choose Custom dimensions.
-2. Set Width to 210 mm, Height to 297 mm (A4). Or match your actual print output size.
-3. Set DPI to 150 for working, with the intention of increasing to 300 before final export.
-4. Set Units to mm (or your preferred unit).
-5. Open Document Settings. Set Global Interval Minimum to 0.5 mm. Set Global Thickness Minimum to 0.1 mm.
-6. Set Background to white (#FFFFFF) or your paper colour.
-7. Enable Auto-Save at 5-minute intervals. Enable Backup.
-8. Drop your source image onto the canvas.
-9. Begin adding fills. Your safety limits are in place, your auto-save is protecting your work, and your canvas matches your output dimensions.
+1. Set Width to 210 mm, Height to 297 mm (A4). Or match your actual print output size.
+1. Set DPI to 150 for working, with the intention of increasing to 300 before final export.
+1. Set Units to mm (or your preferred unit).
+1. Open Document Settings. Set Global Interval Minimum to 0.5 mm. Set Global Thickness Minimum to 0.1 mm.
+1. Set Background to white (#FFFFFF) or your paper colour.
+1. Enable Auto-Save at 5-minute intervals. Enable Backup.
+1. Drop your source image onto the canvas.
+1. Begin adding fills. Your safety limits are in place, your auto-save is protecting your work, and your canvas matches your output dimensions.
 
 ## Further Reading
 

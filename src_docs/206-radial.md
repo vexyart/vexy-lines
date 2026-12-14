@@ -4,7 +4,7 @@ Picture a flashlight beam caught on film: rays shooting outward from a single br
 
 Where [Circular](204-circular.md) draws rings and [Spiral](205-spiral.md) draws coils, Radial draws rays. Same center point concept, completely different geometry, completely different emotional register. Circular is meditative. Spiral is hypnotic. Radial is explosive.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ Straight lines extend outward from a single origin, evenly distributed around 36
 
 At the default density, the effect resembles a woodcut sunburst: bold radiating lines that carry tonal information in their weight variations. At high density, the rays pack tight enough to reproduce the photograph closely near the center, fading to loose strokes at the edges. At low density, each ray is a distinct bold slash from center to periphery.
 
----
+______________________________________________________________________
 
 ## When to Use Radial
 
@@ -23,25 +23,25 @@ At the default density, the effect resembles a woodcut sunburst: bold radiating 
 - **Religious and spiritual iconography:** Halos, auras, divine light.
 - **Eye and iris close-ups:** The natural radial structure of the iris aligns with radial rays.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Center X** | Horizontal origin of the rays, in pixels from the left. | Click the canvas to place. For sunbursts: the light source. For portraits: the dominant eye or the face center. |
-| **Center Y** | Vertical origin of the rays, in pixels from the top. | Click the canvas to place. |
-| **Distance** | Radius of empty space around the center point, in mm. Creates a clear circle at the origin where no rays are drawn. | 0 mm for rays starting at the center. 5--10 mm for a visible "pupil" or hub. 20+ mm for a wide open core. |
-| **Auto Distance** | When enabled, Vexy Lines calculates the optimal empty-center radius to prevent extreme density where rays converge. | Enable for most uses. Disable when you want rays packed tight at the origin. |
-| **Random Distance** | Varies the starting position of each ray randomly, so rays do not all begin at the same radius. | 0 for uniform starts. 5--15 for organic, staggered ray origins. 30+ for dramatically varied starts. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Thick mode works well for dramatic subjects. Linear for balanced rendering. |
-| **Smoothing** | Reduces abrupt weight changes along each ray. | 20--40 for general use. Higher for smooth gradients. |
-| **Image Threshold** | Histogram handles for brightness range. | Full range default. Narrow to target specific tones. |
-| **Randomization** | Adds angular jitter to ray placement, breaking the even distribution. | 0% for precise, mechanical rays. 5--15% for natural scatter. 40%+ for explosive chaos. |
-| **Dynamic Color** | Rays sample source image colours. Segment length controls fidelity. | On with 3--5 mm segments for colour work. Off for monochrome. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. 1.5--2.0 for poster-bold rays. |
+| Parameter            | What It Does                                                                                                        | Recommended Starting Values                                                                                     |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Center X**         | Horizontal origin of the rays, in pixels from the left.                                                             | Click the canvas to place. For sunbursts: the light source. For portraits: the dominant eye or the face center. |
+| **Center Y**         | Vertical origin of the rays, in pixels from the top.                                                                | Click the canvas to place.                                                                                      |
+| **Distance**         | Radius of empty space around the center point, in mm. Creates a clear circle at the origin where no rays are drawn. | 0 mm for rays starting at the center. 5--10 mm for a visible "pupil" or hub. 20+ mm for a wide open core.       |
+| **Auto Distance**    | When enabled, Vexy Lines calculates the optimal empty-center radius to prevent extreme density where rays converge. | Enable for most uses. Disable when you want rays packed tight at the origin.                                    |
+| **Random Distance**  | Varies the starting position of each ray randomly, so rays do not all begin at the same radius.                     | 0 for uniform starts. 5--15 for organic, staggered ray origins. 30+ for dramatically varied starts.             |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.                                                         | Thick mode works well for dramatic subjects. Linear for balanced rendering.                                     |
+| **Smoothing**        | Reduces abrupt weight changes along each ray.                                                                       | 20--40 for general use. Higher for smooth gradients.                                                            |
+| **Image Threshold**  | Histogram handles for brightness range.                                                                             | Full range default. Narrow to target specific tones.                                                            |
+| **Randomization**    | Adds angular jitter to ray placement, breaking the even distribution.                                               | 0% for precise, mechanical rays. 5--15% for natural scatter. 40%+ for explosive chaos.                          |
+| **Dynamic Color**    | Rays sample source image colours. Segment length controls fidelity.                                                 | On with 3--5 mm segments for colour work. Off for monochrome.                                                   |
+| **Multiplier**       | Scales overall stroke width.                                                                                        | 1.0 default. 1.5--2.0 for poster-bold rays.                                                                     |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Portrait with Light-Source Origin
 
@@ -86,7 +86,7 @@ Zoom out. The rays should emanate from the light source direction, thickening th
 
 If the background is distracting, add a second fill: a [Linear](202-linear.md) fill at a contrasting angle with a wide interval (5 mm) and its threshold narrowed to just the background tones. Mask it to exclude the face. The background gets a different texture, separating the subject from the environment.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -137,7 +137,7 @@ Apply Radial to a macro photograph of an eye, centered directly on the pupil. Th
 
 Maximum energy. Randomization at 40%. Random Distance at 30. Multiplier at 2.5. Apply to a high-contrast action photograph. The rays scatter and vary wildly, creating an explosion of line emanating from the center. More expression than representation: the image is there, encoded in the ray weights, but the dominant impression is kinetic energy.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -148,6 +148,6 @@ Maximum energy. Randomization at 40%. Random Distance at 30. Multiplier at 2.5. 
 - **Radial rays thin toward the edges.** Because rays fan apart as they travel outward, edge areas of the canvas naturally receive less ink coverage than areas near the center. This is physically accurate (light falls off with distance) but can leave canvas corners looking empty. If that bothers you, add a subtle secondary fill (Linear or Wave) to fill the sparse edges.
 - **Combine with masks for dramatic reveals.** Mask the Radial fill to only appear in the background behind a subject. The subject itself gets a different fill (Trace for outlines, Linear for shading). The radial rays become a dramatic halo or backdrop.
 
----
+______________________________________________________________________
 
 *Previous: [Spiral: The Continuous Wind](205-spiral.md) | Next: [Halftone: Dots and Shapes](207-halftone.md)*

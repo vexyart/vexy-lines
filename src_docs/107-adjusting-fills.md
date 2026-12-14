@@ -14,13 +14,14 @@ This article covers the universal parameters. For fill-specific parameters, see 
 
 **Why it matters:** Interval is the most powerful single parameter. It determines the overall density and fineness of your vector artwork. Nothing else changes the visual impact as dramatically.
 
-| Value | Effect |
-|-------|--------|
-| Small (0.3–0.5 mm) | Dense, fine detail. Approaches photographic fidelity. |
-| Medium (1–2 mm) | Balanced detail and graphic presence. The sweet spot for most work. |
-| Large (3–10 mm) | Bold, abstracted. Strong graphic character. |
+| Value              | Effect                                                              |
+| ------------------ | ------------------------------------------------------------------- |
+| Small (0.3–0.5 mm) | Dense, fine detail. Approaches photographic fidelity.               |
+| Medium (1–2 mm)    | Balanced detail and graphic presence. The sweet spot for most work. |
+| Large (3–10 mm)    | Bold, abstracted. Strong graphic character.                         |
 
 **Tips:**
+
 - Match Interval to your intended viewing distance. Fine intervals read well up close but merge into flat grey from across a room. Larger intervals read clearly from a distance.
 - Two fills at the same Interval produce even crosshatching. Two fills at different Intervals create a primary/secondary hierarchy: the coarser fill dominates while the finer fill adds subtle tonal detail.
 - Very small Interval values on large documents produce enormous numbers of paths, which can slow rendering and make exports heavy. See [Controlling When Vexy Recalculates](112-refresh-controls.md) if performance becomes an issue.
@@ -31,14 +32,15 @@ This article covers the universal parameters. For fill-specific parameters, see 
 
 **Why it matters:** Angle changes the visual character without changing the density or tone. Horizontal lines feel calm. Diagonal lines feel dynamic. Vertical lines feel solemn. Same image, same interval: a 45-degree rotation changes the mood.
 
-| Value | Effect |
-|-------|--------|
-| 0° | Horizontal lines. Calm, wide, restful. |
-| 45° | Classic engraving diagonal. Dynamic and conventional. |
-| 90° | Vertical lines. Tall, solemn, rain-like. |
-| Any other angle | Unconventional. Can feel fresh or unsettling. |
+| Value           | Effect                                                |
+| --------------- | ----------------------------------------------------- |
+| 0°              | Horizontal lines. Calm, wide, restful.                |
+| 45°             | Classic engraving diagonal. Dynamic and conventional. |
+| 90°             | Vertical lines. Tall, solemn, rain-like.              |
+| Any other angle | Unconventional. Can feel fresh or unsettling.         |
 
 **Tips:**
+
 - 45 degrees is the "safe" angle: it avoids visual interference with the horizontal and vertical edges of rectangular images.
 - For crosshatching, use two fills 90 degrees apart (e.g., 45° and 135°, or 0° and 90°).
 - Angle wraps at 180°: a fill at 0° and a fill at 180° look identical, since lines have orientation but no direction.
@@ -57,16 +59,17 @@ This article covers the universal parameters. For fill-specific parameters, see 
 
 **Practical examples:**
 
-| Adjustment | Result |
-|-----------|--------|
-| Default (full range) | Strokes everywhere: darks are thick, lights are thin |
-| Pull highlights handle left | Bright areas go completely blank. High-contrast look. |
-| Pull shadows handle right | Dark areas go blank. Ethereal, highlight-only rendering. |
+| Adjustment                          | Result                                                                       |
+| ----------------------------------- | ---------------------------------------------------------------------------- |
+| Default (full range)                | Strokes everywhere: darks are thick, lights are thin                         |
+| Pull highlights handle left         | Bright areas go completely blank. High-contrast look.                        |
+| Pull shadows handle right           | Dark areas go blank. Ethereal, highlight-only rendering.                     |
 | Narrow both handles toward midtones | Only mid-brightness areas get strokes. Shadows and highlights both go blank. |
-| Shift midtone handle left | Overall lighter rendering. More white space. |
-| Shift midtone handle right | Overall darker rendering. Heavier coverage. |
+| Shift midtone handle left           | Overall lighter rendering. More white space.                                 |
+| Shift midtone handle right          | Overall darker rendering. Heavier coverage.                                  |
 
 **Tips:**
+
 - If your fill looks too dark and muddy, pull the highlights handle leftward. The white space you create adds contrast and clarity.
 - If your fill looks washed out, push the shadows handle rightward or shift the midtone handle to the right.
 - The histogram shape tells you about your source image. A peak on the left means lots of dark pixels. A peak on the right means lots of light pixels. Adjust accordingly.
@@ -81,13 +84,14 @@ This article covers the universal parameters. For fill-specific parameters, see 
 - **Thick**: Biased toward heavy strokes. Dark areas become very dark; mid-tones are rendered with more weight than Linear would give them. The overall effect is richer, inkier, more dramatic.
 - **Thin**: Biased toward fine strokes. Light areas stay light; mid-tones render with less weight. The effect is airier, more delicate, with more visible white space.
 
-| Mode | Character | Best For |
-|------|-----------|----------|
-| **Linear** | Neutral, even tonal range | Technical illustration, balanced portraits |
-| **Thick** | Rich, heavy, dramatic | Bold graphics, high-contrast art, dark subjects |
-| **Thin** | Light, airy, delicate | Bright subjects, watercolour-like effects, minimalism |
+| Mode       | Character                 | Best For                                              |
+| ---------- | ------------------------- | ----------------------------------------------------- |
+| **Linear** | Neutral, even tonal range | Technical illustration, balanced portraits            |
+| **Thick**  | Rich, heavy, dramatic     | Bold graphics, high-contrast art, dark subjects       |
+| **Thin**   | Light, airy, delicate     | Bright subjects, watercolour-like effects, minimalism |
 
 **Tips:**
+
 - Try all three modes on the same fill. The difference is immediately visible and you'll develop a preference quickly.
 - Thick mode on a dark source image can produce nearly solid black areas. Combine with Image Threshold adjustments to keep things open.
 - Thin mode on a bright source image may produce barely visible strokes. Increase Interval to compensate, or shift the midtone handle toward shadows.
@@ -99,6 +103,7 @@ This article covers the universal parameters. For fill-specific parameters, see 
 **Why it matters:** At low Interval values, individual strokes follow fine brightness variations in the source image. Without smoothing, these strokes can look jagged: their edges jitter as they respond to pixel-level brightness changes. Smoothing averages these variations into fluid curves.
 
 **Tips:**
+
 - Higher Smoothing produces more elegant strokes but may lose fine detail. It's a trade-off between smoothness and fidelity.
 - For organic subjects (portraits, landscapes), higher Smoothing usually looks better.
 - For technical subjects (architecture, machinery), lower Smoothing preserves hard edges.
@@ -110,14 +115,15 @@ This article covers the universal parameters. For fill-specific parameters, see 
 
 **Why it matters:** Perfectly regular patterns can look mechanical: too precise, too digital. A small amount of randomisation introduces the kind of organic variation that makes output look hand-made rather than computed.
 
-| Value | Effect |
-|-------|--------|
-| 0% | Perfect regularity. Every stroke exactly where the algorithm places it. |
-| 5–15% | Subtle variation. Looks hand-drawn without being messy. The sweet spot for most work. |
-| 25–50% | Noticeable disorder. Strokes shift and jitter visibly. Energetic, sketchy feel. |
-| 75–100% | Heavy chaos. Pattern structure nearly dissolves. Useful for abstract textures. |
+| Value   | Effect                                                                                |
+| ------- | ------------------------------------------------------------------------------------- |
+| 0%      | Perfect regularity. Every stroke exactly where the algorithm places it.               |
+| 5–15%   | Subtle variation. Looks hand-drawn without being messy. The sweet spot for most work. |
+| 25–50%  | Noticeable disorder. Strokes shift and jitter visibly. Energetic, sketchy feel.       |
+| 75–100% | Heavy chaos. Pattern structure nearly dissolves. Useful for abstract textures.        |
 
 **Tips:**
+
 - Even 5% Randomization makes a surprising difference. Try toggling between 0% and 5% on a Linear fill to see it.
 - Randomization interacts with Interval: at large Intervals, small percentages produce bigger absolute shifts (because the spacing is larger to begin with).
 - High Randomization with Scribble fills can produce genuinely chaotic, expressive textures. High Randomization with Linear fills tends to look messy rather than expressive: the contrast between "supposed to be straight lines" and "they're not" reads as error rather than style. Know which fill types benefit.
@@ -129,6 +135,7 @@ This article covers the universal parameters. For fill-specific parameters, see 
 **Why it matters:** When stacking multiple fills, Shift lets you prevent exact alignment between layers. Two Linear fills at the same Angle but different Shifts produce a moiré-like optical effect that can be beautiful or distracting. Shift gives you control.
 
 **Tips:**
+
 - If two fills at similar angles produce visual interference (moiré patterns), nudge one with Shift to break the alignment.
 - Shift is also useful for precisely positioning a pattern relative to a specific feature in the source image, such as centring a ring pattern over an eye.
 
@@ -139,6 +146,7 @@ This article covers the universal parameters. For fill-specific parameters, see 
 **Why it matters:** This single toggle transforms monochrome vector artwork into full-colour illustration. A Linear fill with Dynamic Color produces a striped colour rendering of your photo. A Halftone fill with Dynamic Color produces coloured dots. Every fill type gains a colour dimension.
 
 **Tips:**
+
 - Dynamic Color requires a colour source image (obviously). If your source is greyscale, Dynamic Color produces greyscale strokes: functional but visually identical to choosing a grey fill colour manually.
 - The colour is sampled at the stroke's position, so fine Intervals produce more colour fidelity (more strokes = more samples). At large Intervals, colour becomes impressionistic: broad swaths of the average colour in each region.
 - Dynamic Color increases visual complexity. For clean, graphic looks, monochrome fills often work better. For illustration and artistic expression, Dynamic Color opens a wide creative range.

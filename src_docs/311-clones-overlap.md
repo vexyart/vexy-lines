@@ -13,27 +13,27 @@ But the clone's colour, stroke thickness, and other visual parameters are indepe
 ### Creating a Clone
 
 1. Select a fill in the Layers Panel.
-2. Click the **Clone** button in the Properties Panel (or use the context menu: right-click > Clone Fill).
-3. A new fill appears above the original, linked to it.
+1. Click the **Clone** button in the Properties Panel (or use the context menu: right-click > Clone Fill).
+1. A new fill appears above the original, linked to it.
 
 The clone appears in the Layers Panel with a link icon indicating its parent relationship. The parent fill shows no special indicator: it does not "know" it has children.
 
 ### What Is Inherited
 
-| Parameter | Inherited? | Notes |
-|-----------|-----------|-------|
-| Fill type | Yes | Clone is always the same algorithm as parent |
-| Angle | Yes | Changes with parent |
-| Interval | Yes | Changes with parent |
-| Colour | No | Independent. This is the main reason to clone |
-| Stroke Thickness (mode, min, max) | No | Independent |
-| Image Threshold | No | Independent |
-| Smoothing | No | Independent |
-| Randomisation | No | Independent |
-| Shift | No | Independent |
-| Dash patterns | No | Independent |
-| Emboss | No | Independent |
-| Mask | No | Independent. A clone can have its own mask |
+| Parameter                         | Inherited? | Notes                                         |
+| --------------------------------- | ---------- | --------------------------------------------- |
+| Fill type                         | Yes        | Clone is always the same algorithm as parent  |
+| Angle                             | Yes        | Changes with parent                           |
+| Interval                          | Yes        | Changes with parent                           |
+| Colour                            | No         | Independent. This is the main reason to clone |
+| Stroke Thickness (mode, min, max) | No         | Independent                                   |
+| Image Threshold                   | No         | Independent                                   |
+| Smoothing                         | No         | Independent                                   |
+| Randomisation                     | No         | Independent                                   |
+| Shift                             | No         | Independent                                   |
+| Dash patterns                     | No         | Independent                                   |
+| Emboss                            | No         | Independent                                   |
+| Mask                              | No         | Independent. A clone can have its own mask    |
 
 ### Why Clone Instead of Duplicate
 
@@ -59,25 +59,25 @@ Parent fill in a medium tone covering the full threshold range. Clone it. Set th
 Every fill in Vexy Lines has two overlap checkboxes:
 
 1. **Can cut other fills**: when enabled, this fill's strokes interrupt (remove segments from) the strokes of other fills that have "Can be cut" enabled.
-2. **Can be cut by other fills**: when enabled, other fills that have "Can cut" enabled will interrupt this fill's strokes.
+1. **Can be cut by other fills**: when enabled, other fills that have "Can cut" enabled will interrupt this fill's strokes.
 
 The third state, both enabled, creates mutual cutting, which is the basis for weaving effects.
 
-| This Fill | Other Fill | Interaction |
-|-----------|-----------|-------------|
-| Can cut: On, Can be cut: Off | Can cut: Off, Can be cut: On | This fill dominates. Its strokes are uninterrupted. The other fill's strokes are cut where they cross. |
-| Can cut: Off, Can be cut: On | Can cut: On, Can be cut: Off | The other fill dominates. Same relationship, reversed. |
-| Can cut: On, Can be cut: On | Can cut: On, Can be cut: On | Mutual cutting. Both fills interrupt each other. Combined with dash offsets, this produces weaving. |
-| Can cut: Off, Can be cut: Off | Any | No interaction. Both fills render independently. This is the default. |
+| This Fill                     | Other Fill                   | Interaction                                                                                            |
+| ----------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Can cut: On, Can be cut: Off  | Can cut: Off, Can be cut: On | This fill dominates. Its strokes are uninterrupted. The other fill's strokes are cut where they cross. |
+| Can cut: Off, Can be cut: On  | Can cut: On, Can be cut: Off | The other fill dominates. Same relationship, reversed.                                                 |
+| Can cut: On, Can be cut: On   | Can cut: On, Can be cut: On  | Mutual cutting. Both fills interrupt each other. Combined with dash offsets, this produces weaving.    |
+| Can cut: Off, Can be cut: Off | Any                          | No interaction. Both fills render independently. This is the default.                                  |
 
 ### How Cutting Works
 
 When Fill A cuts Fill B:
 
 1. Vexy Lines identifies every point where Fill A's strokes cross Fill B's strokes.
-2. At each crossing point, Fill B's stroke is interrupted: a segment is removed.
-3. The length of the removed segment is determined by Fill A's dash and gap pattern. If Fill A has no dash pattern (continuous strokes), the cut is continuous along the crossing: Fill B is interrupted for the entire width of Fill A's stroke at that point.
-4. If Fill A has a dash pattern, the cuts occur only where Fill A's dashes fall. Where Fill A's gaps fall, Fill B's strokes remain intact.
+1. At each crossing point, Fill B's stroke is interrupted: a segment is removed.
+1. The length of the removed segment is determined by Fill A's dash and gap pattern. If Fill A has no dash pattern (continuous strokes), the cut is continuous along the crossing: Fill B is interrupted for the entire width of Fill A's stroke at that point.
+1. If Fill A has a dash pattern, the cuts occur only where Fill A's dashes fall. Where Fill A's gaps fall, Fill B's strokes remain intact.
 
 The visual result: Fill A appears to pass over Fill B. Fill B's strokes disappear behind Fill A's strokes at every crossing.
 
@@ -85,12 +85,12 @@ The visual result: Fill A appears to pass over Fill B. Fill B's strokes disappea
 
 The **Cut Orientation** dropdown controls the axis along which cuts are calculated:
 
-| Mode | Behaviour | When to Use |
-|------|-----------|-------------|
-| **Auto** | Vexy Lines determines the cut direction based on the angle difference between the two fills. | Default. Works for most perpendicular or near-perpendicular fill pairs. |
-| **Horizontal** | Cuts are calculated only along the horizontal axis. | When two fills have similar angles and Auto produces incorrect cuts. |
-| **Vertical** | Cuts are calculated only along the vertical axis. | Same as Horizontal but for vertically-oriented fill pairs. |
-| **Both** | Cuts are calculated along both axes simultaneously. | When you want maximum cutting at every possible crossing point. Can produce excessive fragmentation on complex fills. |
+| Mode           | Behaviour                                                                                    | When to Use                                                                                                           |
+| -------------- | -------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| **Auto**       | Vexy Lines determines the cut direction based on the angle difference between the two fills. | Default. Works for most perpendicular or near-perpendicular fill pairs.                                               |
+| **Horizontal** | Cuts are calculated only along the horizontal axis.                                          | When two fills have similar angles and Auto produces incorrect cuts.                                                  |
+| **Vertical**   | Cuts are calculated only along the vertical axis.                                            | Same as Horizontal but for vertically-oriented fill pairs.                                                            |
+| **Both**       | Cuts are calculated along both axes simultaneously.                                          | When you want maximum cutting at every possible crossing point. Can produce excessive fragmentation on complex fills. |
 
 For the standard cross-hatching scenario (two fills at perpendicular angles), Auto is correct. Switch to a specific mode only when the automatic detection produces results you do not want.
 
@@ -162,20 +162,20 @@ The overlap system works between any two fill types, not just Linear pairs. A Ha
 Clones and overlap are natural partners. A common workflow:
 
 1. Create a parent fill with your desired geometry.
-2. Clone it twice, producing three fills with synchronised angle and interval.
-3. Set each fill to a different colour and threshold range (shadow, midtone, highlight).
-4. Enable overlap between the shadow and midtone fills so the shadow fill appears to pass over the midtone fill in the darkest regions.
-5. The result: a tonal rendering where the visual layering reflects the tonal depth: darker fills are literally on top of lighter fills.
+1. Clone it twice, producing three fills with synchronised angle and interval.
+1. Set each fill to a different colour and threshold range (shadow, midtone, highlight).
+1. Enable overlap between the shadow and midtone fills so the shadow fill appears to pass over the midtone fill in the darkest regions.
+1. The result: a tonal rendering where the visual layering reflects the tonal depth: darker fills are literally on top of lighter fills.
 
 ## Troubleshooting Overlap
 
-| Problem | Cause | Solution |
-|---------|-------|----------|
-| No cutting visible | Overlap checkboxes not set on both fills | Enable "Can cut" on the cutting fill AND "Can be cut" on the victim fill |
-| Cuts in wrong direction | Auto orientation chose incorrectly | Switch to Horizontal, Vertical, or Both manually |
-| Weave looks like a grid with holes, not over-under | Dash offsets not applied | Shift one fill by exactly the dash length |
-| Excessive fragmentation | "Both" orientation on dense fills | Switch to Auto or a single axis |
-| Embossed fills have cut artefacts | Emboss offset strokes also being cut | Reduce Emboss Rise or widen Interval |
+| Problem                                            | Cause                                    | Solution                                                                 |
+| -------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
+| No cutting visible                                 | Overlap checkboxes not set on both fills | Enable "Can cut" on the cutting fill AND "Can be cut" on the victim fill |
+| Cuts in wrong direction                            | Auto orientation chose incorrectly       | Switch to Horizontal, Vertical, or Both manually                         |
+| Weave looks like a grid with holes, not over-under | Dash offsets not applied                 | Shift one fill by exactly the dash length                                |
+| Excessive fragmentation                            | "Both" orientation on dense fills        | Switch to Auto or a single axis                                          |
+| Embossed fills have cut artefacts                  | Emboss offset strokes also being cut     | Reduce Emboss Rise or widen Interval                                     |
 
 ## Further Reading
 

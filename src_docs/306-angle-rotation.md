@@ -20,20 +20,20 @@ You can type an exact value into the field or drag the angle dial. For fine-tuni
 
 Not every fill type uses the Angle parameter. Here is the breakdown:
 
-| Fill | Responds to Angle | Notes |
-|------|-------------------|-------|
-| **Linear** | Yes | Rotates the parallel lines |
-| **Wave** | Yes | Rotates the wave propagation direction |
-| **Halftone** | Yes | Rotates the dot grid |
-| **Wireframe** | Yes | Rotates the mesh lattice |
-| **Fractal** | Yes | Rotates the space-filling curve |
-| **Text** | Yes | Rotates the text baseline |
-| **Circular** | No | Concentric rings have no orientation |
-| **Spiral** | No | Radial symmetry: angle is meaningless |
-| **Radial** | No | Rays emanate from center in all directions |
-| **Trace** | No | Follows image contours, not a fixed grid |
-| **Scribble** | No | Randomised by nature: angle has no stable effect |
-| **Handmade** | No | Follows your drawn strokes, not a grid |
+| Fill          | Responds to Angle | Notes                                            |
+| ------------- | ----------------- | ------------------------------------------------ |
+| **Linear**    | Yes               | Rotates the parallel lines                       |
+| **Wave**      | Yes               | Rotates the wave propagation direction           |
+| **Halftone**  | Yes               | Rotates the dot grid                             |
+| **Wireframe** | Yes               | Rotates the mesh lattice                         |
+| **Fractal**   | Yes               | Rotates the space-filling curve                  |
+| **Text**      | Yes               | Rotates the text baseline                        |
+| **Circular**  | No                | Concentric rings have no orientation             |
+| **Spiral**    | No                | Radial symmetry: angle is meaningless            |
+| **Radial**    | No                | Rays emanate from center in all directions       |
+| **Trace**     | No                | Follows image contours, not a fixed grid         |
+| **Scribble**  | No                | Randomised by nature: angle has no stable effect |
+| **Handmade**  | No                | Follows your drawn strokes, not a grid           |
 
 For fills that do not respond to Angle, orientation effects come from the source image itself or from layer-level transforms (see below).
 
@@ -63,13 +63,13 @@ Stack two fills at different angles and you get cross-hatching, one of the oldes
 
 ### Classic Pairs
 
-| Fill 1 Angle | Fill 2 Angle | Difference | Character |
-|-------------|-------------|------------|-----------|
-| 0° | 90° | 90° | Grid. Clean, formal, architectural. The intersection of horizontal and vertical creates a precise mesh. |
-| 0° | 45° | 45° | Classic engraving cross-hatch. Dense but airy. The most common pair in traditional illustration. |
-| 15° | 75° | 60° | Open, elegant. The oblique angles avoid the stiffness of 0/90 while maintaining visual structure. |
-| 0° | 60° | 60° | Triangular intersections. Less common, more distinctive. Creates a woven, textile-like texture. |
-| 30° | 120° | 90° | Rotated grid. Same geometric relationship as 0/90 but tilted, adding dynamism. |
+| Fill 1 Angle | Fill 2 Angle | Difference | Character                                                                                               |
+| ------------ | ------------ | ---------- | ------------------------------------------------------------------------------------------------------- |
+| 0°           | 90°          | 90°        | Grid. Clean, formal, architectural. The intersection of horizontal and vertical creates a precise mesh. |
+| 0°           | 45°          | 45°        | Classic engraving cross-hatch. Dense but airy. The most common pair in traditional illustration.        |
+| 15°          | 75°          | 60°        | Open, elegant. The oblique angles avoid the stiffness of 0/90 while maintaining visual structure.       |
+| 0°           | 60°          | 60°        | Triangular intersections. Less common, more distinctive. Creates a woven, textile-like texture.         |
+| 30°          | 120°         | 90°        | Rotated grid. Same geometric relationship as 0/90 but tilted, adding dynamism.                          |
 
 ### Three-Angle Compositions
 
@@ -113,11 +113,11 @@ For most purposes, use Fill Angle. Use Layer Transform Rotation only when you wa
 ## Step-by-Step: Choosing the Right Angle for a Portrait
 
 1. Start at 0° (horizontal). This is neutral and lets you evaluate the fill's thickness, interval, and threshold without angular distraction.
-2. Try 45°. Does the diagonal energy suit the portrait's mood? For a casual, dynamic subject, it might. For a formal, quiet subject, it will fight the tone.
-3. Try 90° (vertical). Does the formality suit the subject? Vertical lines often work well for standing figures and architectural elements in the background.
-4. Consider the light direction in your source image. If the light comes from the upper left, try 135° (perpendicular to the light) and notice whether the thickness variation feels more convincing.
-5. If cross-hatching, add a second fill at an angle 45–90° away from the first. Evaluate the intersection pattern at 100% zoom.
-6. For a third fill, choose an angle that divides the remaining gap roughly equally. If fills 1 and 2 are at 0° and 60°, try 120° for the third.
+1. Try 45°. Does the diagonal energy suit the portrait's mood? For a casual, dynamic subject, it might. For a formal, quiet subject, it will fight the tone.
+1. Try 90° (vertical). Does the formality suit the subject? Vertical lines often work well for standing figures and architectural elements in the background.
+1. Consider the light direction in your source image. If the light comes from the upper left, try 135° (perpendicular to the light) and notice whether the thickness variation feels more convincing.
+1. If cross-hatching, add a second fill at an angle 45–90° away from the first. Evaluate the intersection pattern at 100% zoom.
+1. For a third fill, choose an angle that divides the remaining gap roughly equally. If fills 1 and 2 are at 0° and 60°, try 120° for the third.
 
 ## Further Reading
 

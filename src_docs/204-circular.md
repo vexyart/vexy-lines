@@ -2,7 +2,7 @@
 
 Drop a stone into still water. Watch the ripples expand outward in perfect circles, each ring carrying the energy of the impact. Circular fill does the same thing to your photograph: it reads pixel brightness and draws concentric rings radiating from a center point, with stroke thickness responding to the tones beneath. Dark regions produce thick, heavy rings. Light regions produce thin, delicate ones. The result looks like a topographic map, a cross-section of a tree trunk, or a vinyl record, depending on where you place the center and how tight you set the spacing.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -10,7 +10,7 @@ Imagine your photograph printed on the surface of a pond, then watching ripples 
 
 The visual effect is inherently focal. The viewer's eye is pulled toward the center point, then guided outward along the expanding rings. This makes Circular a strong choice for portraits, where the center sits on an eye, or for compositions where you want to emphasise a single point of interest.
 
----
+______________________________________________________________________
 
 ## When to Use Circular
 
@@ -21,23 +21,23 @@ The visual effect is inherently focal. The viewer's eye is pulled toward the cen
 - **Vinyl record and retro music art:** Tight interval, center on a round subject, monochrome palette.
 - **Target and bullseye compositions:** The rings suggest a target. Lean into it or subvert it.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Center X** | Horizontal position of the ring origin, in pixels from the left edge. | Click the canvas to place interactively. For portraits: the pupil of the dominant eye. |
-| **Center Y** | Vertical position of the ring origin, in pixels from the top edge. | Click the canvas to place interactively. |
-| **Interval** | Distance between adjacent concentric rings, in mm. | 0.5 mm for fine ripples. 2 mm for visible rings. 5--8 mm for bold, graphic circles. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Linear for balanced rendering. Thick to punch up shadows. |
-| **Smoothing** | Reduces jagged weight transitions around each ring. | 20--40 for general use. Higher for smooth gradients across the face. |
-| **Image Threshold** | Histogram handles controlling which brightness range the fill responds to. | Full range default. Narrow to isolate specific tonal regions. |
-| **Randomization** | Adds irregularity to ring spacing. | 0% for perfect circles. 5--10% for organic wobble. 30%+ for distressed texture. |
-| **Dynamic Color** | Strokes sample source image colours. Segment length controls fidelity. | On with 3--5 mm segments for colour portraits. Off for monochrome. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. Increase for bolder rings. |
+| Parameter            | What It Does                                                               | Recommended Starting Values                                                            |
+| -------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Center X**         | Horizontal position of the ring origin, in pixels from the left edge.      | Click the canvas to place interactively. For portraits: the pupil of the dominant eye. |
+| **Center Y**         | Vertical position of the ring origin, in pixels from the top edge.         | Click the canvas to place interactively.                                               |
+| **Interval**         | Distance between adjacent concentric rings, in mm.                         | 0.5 mm for fine ripples. 2 mm for visible rings. 5--8 mm for bold, graphic circles.    |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.                | Linear for balanced rendering. Thick to punch up shadows.                              |
+| **Smoothing**        | Reduces jagged weight transitions around each ring.                        | 20--40 for general use. Higher for smooth gradients across the face.                   |
+| **Image Threshold**  | Histogram handles controlling which brightness range the fill responds to. | Full range default. Narrow to isolate specific tonal regions.                          |
+| **Randomization**    | Adds irregularity to ring spacing.                                         | 0% for perfect circles. 5--10% for organic wobble. 30%+ for distressed texture.        |
+| **Dynamic Color**    | Strokes sample source image colours. Segment length controls fidelity.     | On with 3--5 mm segments for colour portraits. Off for monochrome.                     |
+| **Multiplier**       | Scales overall stroke width.                                               | 1.0 default. Increase for bolder rings.                                                |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Portrait with Rings Radiating from the Eye
 
@@ -79,7 +79,7 @@ If the face lacks definition, tighten the interval to 0.7 mm. If individual ring
 
 Turn on Dynamic Color. Set segment length to 4 mm. Each ring now transitions through the skin tones, eye colour, and hair as it sweeps across the face. The effect is subtle but adds warmth.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -114,7 +114,7 @@ Same as the eye-centered portrait, but with wide interval (4--6 mm) and Randomiz
 
 Interval at 0.3--0.5 mm. Center placed precisely on a round subject (a face, a clock, a ball). The rings pack so tightly that from normal viewing distance they merge into a smooth tonal reproduction, but zoom in and every ring is a distinct vector path. Export at high resolution for large-format prints where viewers will approach closely and discover the concentric structure.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -125,6 +125,6 @@ Interval at 0.3--0.5 mm. Center placed precisely on a round subject (a face, a c
 - **Circular works better than Linear for round subjects.** Faces, eyes, clocks, wheels, balls: anything with circular geometry suits the concentric ring pattern. Linear would fight the subject's natural curves. Circular follows them.
 - **The center does not have to be visible.** Place it behind a masked area, under another fill, or off-canvas. The rings still radiate from that hidden origin, creating structure without revealing the source.
 
----
+______________________________________________________________________
 
 *Previous: [Wave: Rivers of Line](203-wave.md) | Next: [Spiral: The Continuous Wind](205-spiral.md)*

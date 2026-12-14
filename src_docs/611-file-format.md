@@ -4,7 +4,7 @@ Open a `.lines` file in a text editor and you will find XML. Not especially pret
 
 This article is a reference for the technically curious. You do not need any of this information to use Vexy Lines. But if you want to build tools that read or write `.lines` files, debug a corrupted document, or simply understand what the parser from [Reading .lines Files with Python](604-python-parser.md) is actually parsing, this is the map.
 
----
+______________________________________________________________________
 
 ## File Structure Overview
 
@@ -31,26 +31,26 @@ A `.lines` file is a plain-text XML document. The top-level structure:
 
 The root element. Its attributes store document-level metadata.
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `caption` | String | The document's title, shown in the title bar |
-| `version` | String | File format version (e.g., "4.2") |
-| `dpi` | Integer | Dots per inch. Determines the physical size of the canvas. |
+| Attribute | Type    | Description                                                |
+| --------- | ------- | ---------------------------------------------------------- |
+| `caption` | String  | The document's title, shown in the title bar               |
+| `version` | String  | File format version (e.g., "4.2")                          |
+| `dpi`     | Integer | Dots per inch. Determines the physical size of the canvas. |
 
 ### `<Document>` Element
 
 Contains the canvas dimensions and the layer tree.
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `width` | Integer | Canvas width in pixels |
-| `height` | Integer | Canvas height in pixels |
+| Attribute | Type    | Description             |
+| --------- | ------- | ----------------------- |
+| `width`   | Integer | Canvas width in pixels  |
+| `height`  | Integer | Canvas height in pixels |
 
 ### `<Objects>` Element
 
 The root of the layer tree. Contains a flat or nested sequence of groups (`<LrSection>`) and layers (`<FreeMesh>`).
 
----
+______________________________________________________________________
 
 ## The Layer Tree
 
@@ -66,10 +66,10 @@ A group is a folder that contains layers and other groups.
 </LrSection>
 ```
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `name` | String | Group name, shown in the Layers Panel |
-| `visible` | `0` or `1` | Whether the group is visible |
+| Attribute | Type       | Description                           |
+| --------- | ---------- | ------------------------------------- |
+| `name`    | String     | Group name, shown in the Layers Panel |
+| `visible` | `0` or `1` | Whether the group is visible          |
 
 Groups can nest inside other groups to any depth.
 
@@ -84,12 +84,12 @@ A layer contains one or more fills. Each fill is a child element whose tag name 
 </FreeMesh>
 ```
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `name` | String | Layer name |
+| Attribute | Type       | Description                  |
+| --------- | ---------- | ---------------------------- |
+| `name`    | String     | Layer name                   |
 | `visible` | `0` or `1` | Whether the layer is visible |
 
----
+______________________________________________________________________
 
 ## Fill Elements
 
@@ -97,19 +97,19 @@ Each fill type has its own XML tag. The tag name determines the algorithm. All f
 
 ### Fill Type Tag Mapping
 
-| XML Tag | Fill Type | GUI Name |
-|---------|-----------|----------|
-| `LinearStrokesTmpl` | Linear | Linear |
-| `SigmoidStrokesTmpl` | Sigmoid / Wave | Wave |
-| `CircleStrokesTmpl` | Circle | Circular |
-| `RadialStrokesTmpl` | Radial | Radial |
-| `SpiralStrokesTmpl` | Spiral | Spiral |
-| `ScribbleStrokesTmpl` | Scribble | Scribble |
-| `HalftoneStrokesTmpl` | Halftone | Halftone |
-| `FreeCurveStrokesTmpl` | Free Curve | Handmade / Trace |
-| `PeanoStrokesTmpl` | Peano | Fractal |
-| `TracedAreaTmpl` | Traced Area | Trace (area) |
-| `SourceStrokes` | Source | Source Strokes |
+| XML Tag                | Fill Type      | GUI Name         |
+| ---------------------- | -------------- | ---------------- |
+| `LinearStrokesTmpl`    | Linear         | Linear           |
+| `SigmoidStrokesTmpl`   | Sigmoid / Wave | Wave             |
+| `CircleStrokesTmpl`    | Circle         | Circular         |
+| `RadialStrokesTmpl`    | Radial         | Radial           |
+| `SpiralStrokesTmpl`    | Spiral         | Spiral           |
+| `ScribbleStrokesTmpl`  | Scribble       | Scribble         |
+| `HalftoneStrokesTmpl`  | Halftone       | Halftone         |
+| `FreeCurveStrokesTmpl` | Free Curve     | Handmade / Trace |
+| `PeanoStrokesTmpl`     | Peano          | Fractal          |
+| `TracedAreaTmpl`       | Traced Area    | Trace (area)     |
+| `SourceStrokes`        | Source         | Source Strokes   |
 
 The `FreeCurveStrokesTmpl` tag covers two fills: the Handmade fill (user-drawn strokes) and the Trace fill (edge-detected contours), distinguished by internal attributes.
 
@@ -117,23 +117,23 @@ The `FreeCurveStrokesTmpl` tag covers two fills: the Handmade fill (user-drawn s
 
 Most fill elements share a common set of attributes:
 
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| `interval` | Float | Spacing between strokes, in mm |
-| `angle` | Float | Rotation of the fill pattern, in degrees |
-| `randomization` | Float | Random displacement of strokes (0--100) |
-| `smoothing` | Float | Smoothing applied to stroke thickness transitions |
-| `shift` | Float | Perpendicular offset of the pattern origin, in mm |
-| `color` | String | Stroke colour in `#AARRGGBB` format |
-| `strokeThicknessMode` | String | Thickness mapping: `"linear"`, `"thick"`, or `"thin"` |
-| `multiplier` | Float | Scales overall stroke width (default 1.0) |
-| `dispersion` | Float | Random perpendicular offset on individual strokes |
-| `dynamicColor` | `0` or `1` | Whether strokes sample colour from the source image |
-| `dynamicColorSegmentLength` | Float | Length of each colour segment in dynamic mode |
+| Attribute                   | Type       | Description                                           |
+| --------------------------- | ---------- | ----------------------------------------------------- |
+| `interval`                  | Float      | Spacing between strokes, in mm                        |
+| `angle`                     | Float      | Rotation of the fill pattern, in degrees              |
+| `randomization`             | Float      | Random displacement of strokes (0--100)               |
+| `smoothing`                 | Float      | Smoothing applied to stroke thickness transitions     |
+| `shift`                     | Float      | Perpendicular offset of the pattern origin, in mm     |
+| `color`                     | String     | Stroke colour in `#AARRGGBB` format                   |
+| `strokeThicknessMode`       | String     | Thickness mapping: `"linear"`, `"thick"`, or `"thin"` |
+| `multiplier`                | Float      | Scales overall stroke width (default 1.0)             |
+| `dispersion`                | Float      | Random perpendicular offset on individual strokes     |
+| `dynamicColor`              | `0` or `1` | Whether strokes sample colour from the source image   |
+| `dynamicColorSegmentLength` | Float      | Length of each colour segment in dynamic mode         |
 
 Additional attributes vary by fill type. The Halftone fill has `shape`, `dotSize`, and `dotGap`. The Spiral fill has `centerX` and `centerY`. Consult the fill's Properties Panel in the GUI for a complete list: each property maps to an XML attribute with the same or a similar name.
 
----
+______________________________________________________________________
 
 ## Image Filters
 
@@ -151,22 +151,22 @@ Recent Vexy Lines files can store a source-image filter chain inside each fill. 
 
 The filter order matters. Vexy Lines applies them before the fill samples the source image.
 
-| `type` | Filter | Parameters |
-|--------|--------|------------|
-| `0` | Brightness | `value` |
-| `1` | Contrast | `value` |
-| `2` | Blur | `value` |
-| `3` | Sharpen / Unsharp Mask | `amount`, `radius` |
-| `4` | Levels | `left`, `right` |
-| `5` | Shadows / Highlights | `shadows`, `highlights` |
-| `6` | Invert | `inverted` |
-| `7` | Remove Background | `strength` |
-| `8` | Colour Filter | `color`, `tolerance` |
-| `9` | Linear Gradient | `direction`, `opacity` |
+| `type` | Filter                 | Parameters              |
+| ------ | ---------------------- | ----------------------- |
+| `0`    | Brightness             | `value`                 |
+| `1`    | Contrast               | `value`                 |
+| `2`    | Blur                   | `value`                 |
+| `3`    | Sharpen / Unsharp Mask | `amount`, `radius`      |
+| `4`    | Levels                 | `left`, `right`         |
+| `5`    | Shadows / Highlights   | `shadows`, `highlights` |
+| `6`    | Invert                 | `inverted`              |
+| `7`    | Remove Background      | `strength`              |
+| `8`    | Colour Filter          | `color`, `tolerance`    |
+| `9`    | Linear Gradient        | `direction`, `opacity`  |
 
 Parameter typing follows the app loader: `inverted` is boolean, `color` is a string, `left`, `right`, and `direction` are integers, and the remaining numeric values are floating-point numbers. Older files have no `<image_filters>` element; that means an empty filter chain.
 
----
+______________________________________________________________________
 
 ## Colour Format: `#AARRGGBB`
 
@@ -183,15 +183,15 @@ Vexy Lines uses an eight-character hex colour format with alpha first, not last:
 
 This differs from the more common `#RRGGBBAA` or `#RRGGBB` formats used in CSS and most design tools. When reading or writing colour values in `.lines` files, remember: **alpha comes first**.
 
-| Vexy Lines | CSS Equivalent | Description |
-|------------|---------------|-------------|
-| `#FF000000` | `#000000` (fully opaque) | Solid black |
-| `#FFFFFFFF` | `#FFFFFF` | Solid white |
-| `#FFFF0000` | `#FF0000` | Solid red |
-| `#80FF0000` | `rgba(255, 0, 0, 0.5)` | 50% transparent red |
-| `#00FF0000` | `rgba(255, 0, 0, 0)` | Fully transparent red |
+| Vexy Lines  | CSS Equivalent           | Description           |
+| ----------- | ------------------------ | --------------------- |
+| `#FF000000` | `#000000` (fully opaque) | Solid black           |
+| `#FFFFFFFF` | `#FFFFFF`                | Solid white           |
+| `#FFFF0000` | `#FF0000`                | Solid red             |
+| `#80FF0000` | `rgba(255, 0, 0, 0.5)`   | 50% transparent red   |
+| `#00FF0000` | `rgba(255, 0, 0, 0)`     | Fully transparent red |
 
----
+______________________________________________________________________
 
 ## Source Image Encoding
 
@@ -204,22 +204,22 @@ base64( 4-byte-size-prefix + zlib-compressed-JPEG )
 ### Decoding Steps
 
 1. **Base64-decode** the text content of `<SourceImage>`.
-2. **Read the first 4 bytes** as a big-endian unsigned integer. This is the uncompressed size of the JPEG data.
-3. **zlib-decompress** the remaining bytes.
-4. The result is a standard **JPEG file** that can be opened in any image viewer.
+1. **Read the first 4 bytes** as a big-endian unsigned integer. This is the uncompressed size of the JPEG data.
+1. **zlib-decompress** the remaining bytes.
+1. The result is a standard **JPEG file** that can be opened in any image viewer.
 
 ### Encoding Steps (if writing)
 
 1. Start with a standard JPEG file as bytes.
-2. **Record the byte length** of the JPEG data as a 4-byte big-endian unsigned integer.
-3. **zlib-compress** the JPEG bytes.
-4. **Concatenate** the 4-byte size prefix and the compressed data.
-5. **Base64-encode** the result.
-6. Write as the text content of `<SourceImage>`.
+1. **Record the byte length** of the JPEG data as a 4-byte big-endian unsigned integer.
+1. **zlib-compress** the JPEG bytes.
+1. **Concatenate** the 4-byte size prefix and the compressed data.
+1. **Base64-encode** the result.
+1. Write as the text content of `<SourceImage>`.
 
 In Python (using `vexy-lines-py`), the parser handles all of this automatically. The `extract_source_image()` method returns raw JPEG bytes ready to write to a file.
 
----
+______________________________________________________________________
 
 ## Preview Image Encoding
 
@@ -233,7 +233,7 @@ To decode: base64-decode the text, and you have a standard PNG file.
 
 The preview reflects the last rendered state of the document. If you change parameters without re-rendering, the preview will not match the current settings.
 
----
+______________________________________________________________________
 
 ## Mesh Data
 
@@ -253,7 +253,7 @@ Layers that use mesh warping contain additional child elements describing the me
 
 The mesh points define a deformation grid. Each point can be displaced from its default position to warp the fill strokes. The warp templates (Rectangle, Donut, Rising, Falling, Ribbon, etc.) are preset mesh configurations.
 
----
+______________________________________________________________________
 
 ## Clone References
 
@@ -265,7 +265,7 @@ Layers can be clones of other layers. A clone layer does not store its own fill 
 
 The `href` attribute contains the ID of the source layer, prefixed with `#`. When you see a `<FreeMesh>` with no fill children but an `href` attribute, it is a clone.
 
----
+______________________________________________________________________
 
 ## A Complete Example
 
@@ -305,7 +305,7 @@ A minimal `.lines` file with one group, one layer, and one Linear fill:
 
 This is the skeleton that every `.lines` file follows. Real documents have more groups, more layers, more fills, and much longer base64 strings for the embedded images.
 
----
+______________________________________________________________________
 
 ## Editing Files by Hand
 
@@ -323,7 +323,7 @@ You can edit `.lines` files in a text editor. This is occasionally useful for:
 - **Attribute order does not matter.** XML attributes can appear in any order.
 - **Use the parser instead.** For anything beyond trivial edits, the `vexy-lines-py` parser is safer and faster than hand-editing. See [Reading .lines Files with Python](604-python-parser.md).
 
----
+______________________________________________________________________
 
 ## Further Reading
 
@@ -331,6 +331,6 @@ You can edit `.lines` files in a text editor. This is occasionally useful for:
 - [Save, Backup, Recover](111-saving.md): file management and recovery.
 - [Glossary](612-glossary.md): definitions of terms used in this article.
 
----
+______________________________________________________________________
 
 *Previous: [Keyboard Shortcuts Reference](610-shortcuts.md) | Next: [Glossary](612-glossary.md)*

@@ -24,13 +24,13 @@ Push further. Try **5 mm** or even **10 mm**. Now you're in poster territory: ma
 
 **Interval is the parameter that changes the picture most in Vexy Lines.** If you never touch another control, this one alone gives you a range from photographic fineness to bold graphic abstraction. Here's a rough guide to what different values produce:
 
-| Interval | Character | Reminds You Of |
-|----------|-----------|---------------|
-| 0.3–0.5 mm | Ultra-fine, almost photographic | Banknote portraits, security engraving |
-| 0.5–1.0 mm | Fine detail, clear tonal range | Copperplate engraving, book illustrations |
-| 1.0–2.0 mm | Medium weight, readable and bold | Woodcuts, editorial illustration |
-| 2.0–5.0 mm | Bold strokes, simplified forms | Linocuts, poster art |
-| 5.0–15 mm | Very bold, abstract | Graphic design elements, patterns |
+| Interval   | Character                        | Reminds You Of                            |
+| ---------- | -------------------------------- | ----------------------------------------- |
+| 0.3–0.5 mm | Ultra-fine, almost photographic  | Banknote portraits, security engraving    |
+| 0.5–1.0 mm | Fine detail, clear tonal range   | Copperplate engraving, book illustrations |
+| 1.0–2.0 mm | Medium weight, readable and bold | Woodcuts, editorial illustration          |
+| 2.0–5.0 mm | Bold strokes, simplified forms   | Linocuts, poster art                      |
+| 5.0–15 mm  | Very bold, abstract              | Graphic design elements, patterns         |
 
 Set it wherever you like. There's no "correct" Interval. It depends on the size of your document, the detail in your source image, and the look you want. For this first experiment, somewhere around **1.0 mm** gives a satisfying balance of detail and clarity.
 
@@ -69,8 +69,8 @@ Turn it off again for now. We'll come back to it in [Part 4](001-toc.md). Monoch
 By now, you've done three things:
 
 1. Clicked **+** and chose **Linear**.
-2. Dragged **Interval** to taste.
-3. Rotated **Angle** to taste.
+1. Dragged **Interval** to taste.
+1. Rotated **Angle** to taste.
 
 And you have a piece of vector artwork in the manner of a hand-crafted engraving. Those strokes are real vector paths you can open in Illustrator, edit point by point, scale to any size, and print at any resolution.
 
@@ -81,9 +81,9 @@ This is the core of Vexy Lines. Everything else in the application (the eleven o
 Ready for the next leap? Add a second fill on top of the first one.
 
 1. Click **+** in the Layers Panel again.
-2. Choose **Linear** again (yes, the same fill type).
-3. In the Properties Panel, set the new fill's **Angle** to **90 degrees** (or 135 degrees if your first fill is at 45).
-4. Set its **Interval** to the same value as your first fill, or slightly larger.
+1. Choose **Linear** again (yes, the same fill type).
+1. In the Properties Panel, set the new fill's **Angle** to **90 degrees** (or 135 degrees if your first fill is at 45).
+1. Set its **Interval** to the same value as your first fill, or slightly larger.
 
 Now you have two sets of parallel lines crossing each other: classic **crosshatching**. In the dark areas of the image, both sets of lines are thick, creating a dense mesh. In the bright areas, both sets thin out or disappear. In the mid-tones, the intersection of two stroke directions creates a woven texture in the manner of traditional printmaking.
 
@@ -98,10 +98,10 @@ The twelve fill types and the ability to stack them are what make Vexy Lines a c
 Behind the interface, here's what Vexy Lines did when you added that Linear fill:
 
 1. **Read the source image**: every pixel, converted to a luminance (brightness) value from 0 (black) to 255 (white).
-2. **Generated a grid of parallel lines** at the specified Interval and Angle, covering the entire canvas.
-3. **Modulated each line's thickness** based on the luminance of the source image pixels along that line's path. Dark pixels give thick strokes. Bright pixels give thin strokes (or gaps).
-4. **Applied the Image Threshold** settings to decide which luminance values produce strokes at all. The default threshold includes the full range, but you can narrow it (more on this in [Tuning Your Artwork](107-adjusting-fills.md)).
-5. **Rendered the result** as vector paths on the canvas.
+1. **Generated a grid of parallel lines** at the specified Interval and Angle, covering the entire canvas.
+1. **Modulated each line's thickness** based on the luminance of the source image pixels along that line's path. Dark pixels give thick strokes. Bright pixels give thin strokes (or gaps).
+1. **Applied the Image Threshold** settings to decide which luminance values produce strokes at all. The default threshold includes the full range, but you can narrow it (more on this in [Tuning Your Artwork](107-adjusting-fills.md)).
+1. **Rendered the result** as vector paths on the canvas.
 
 This entire computation happens every time you change a parameter, which is why the [refresh controls](112-refresh-controls.md) exist. For complex documents, you may want to control when recalculation happens rather than letting it run continuously.
 

@@ -2,7 +2,7 @@
 
 A fifty-layer document without groups is a filing cabinet with no folders: technically functional, practically unworkable. Groups turn chaos into structure. But they do more than organise: they carry their own source images, create inheritance chains, import entire documents as sub-compositions, and control how masks interact across layer boundaries.
 
----
+______________________________________________________________________
 
 ## Creating Groups
 
@@ -17,7 +17,7 @@ You can also:
 
 To ungroup: select the group, then Cmd+Shift+G (macOS) or Ctrl+Shift+G (Windows). The layers move back to the parent level and the group disappears.
 
----
+______________________________________________________________________
 
 ## Per-Group Source Images
 
@@ -26,8 +26,8 @@ This feature turns groups from organisational folders into compositing tools.
 Every group can have its own **source image**: the photograph or illustration that its fills read brightness (and Dynamic Color) from. To assign one:
 
 1. Select a group in the Layers Panel (click its header, not a layer inside it).
-2. Drag a photo onto the group header. Or use the Properties Panel to browse for an image file.
-3. The group's source image thumbnail appears on the group header.
+1. Drag a photo onto the group header. Or use the Properties Panel to browse for an image file.
+1. The group's source image thumbnail appears on the group header.
 
 From now on, **every fill inside that group reads from the group's source image**, not the document's root source image.
 
@@ -44,16 +44,16 @@ Each of these scenarios requires different fills to read from different images. 
 ### Workflow: Multi-Image Composite
 
 1. **Create the document** with your primary photo (File > New, drag photo).
-2. **Add fills for the background** at the root level. They read from the primary photo.
-3. **Create a new group** (Cmd+G on an empty selection, or right-click > New Group).
-4. **Assign a second photo** to the group by dragging it onto the group header.
-5. **Add fills inside the group.** They read from the group's photo, not the root photo.
-6. **Mask the group's fills** to the region where the second photo should appear.
-7. Repeat for additional source images.
+1. **Add fills for the background** at the root level. They read from the primary photo.
+1. **Create a new group** (Cmd+G on an empty selection, or right-click > New Group).
+1. **Assign a second photo** to the group by dragging it onto the group header.
+1. **Add fills inside the group.** They read from the group's photo, not the root photo.
+1. **Mask the group's fills** to the region where the second photo should appear.
+1. Repeat for additional source images.
 
 The document now contains fills driven by different photographs, all composited on a single canvas.
 
----
+______________________________________________________________________
 
 ## The Inheritance Chain
 
@@ -95,15 +95,15 @@ The Sky Group needs no source of its own: it uses the document's landscape. The 
 
 Inheritance saves repetition. You only assign a source image where you need a change. Everything else flows automatically.
 
----
+______________________________________________________________________
 
 ## Importing .lines Files as Groups
 
 An entire Vexy Lines document can become a sub-component of another document:
 
 1. **File > Import** (or drag a .lines file onto the Layers Panel).
-2. The imported document appears as a new group, complete with all its layers, fills, masks, meshes, and sub-groups.
-3. The imported group retains its own source image if it had one.
+1. The imported document appears as a new group, complete with all its layers, fills, masks, meshes, and sub-groups.
+1. The imported group retains its own source image if it had one.
 
 ### Why import?
 
@@ -113,7 +113,7 @@ An entire Vexy Lines document can become a sub-component of another document:
 
 Imported groups behave like any other group. You can move layers in and out, change the source image, add fills, and nest them further.
 
----
+______________________________________________________________________
 
 ## Overlay Mode
 
@@ -130,24 +130,24 @@ By default, a group's masks only affect layers *inside* that group. Fills outsid
 ### How to enable
 
 1. Select the group in the Layers Panel.
-2. In the Properties Panel, toggle **Overlay** on.
+1. In the Properties Panel, toggle **Overlay** on.
 
----
+______________________________________________________________________
 
 ## Lock and Visibility
 
 Two simple toggles on every group header:
 
-| Toggle | Icon | What It Does |
-|--------|------|-------------|
-| **Visibility** | Eye icon | Hides all layers inside the group (and sub-groups). The fills don't render, don't export, and don't affect performance. |
-| **Lock** | Lock icon | Prevents editing of all layers inside the group. You can't paint masks, move nodes, or change parameters. Useful for protecting finished work while editing other areas. |
+| Toggle         | Icon      | What It Does                                                                                                                                                             |
+| -------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Visibility** | Eye icon  | Hides all layers inside the group (and sub-groups). The fills don't render, don't export, and don't affect performance.                                                  |
+| **Lock**       | Lock icon | Prevents editing of all layers inside the group. You can't paint masks, move nodes, or change parameters. Useful for protecting finished work while editing other areas. |
 
 Both cascade: toggling visibility or lock on a parent group affects all children, grandchildren, and so on.
 
 **Tip:** Temporarily hide complex groups while working on other parts of the document. This speeds up rendering and reduces visual clutter. Show them again when you need to see the full composition.
 
----
+______________________________________________________________________
 
 ## Group Strategies for Complex Documents
 
@@ -191,7 +191,7 @@ For screen printing or colour separation, each colour gets its own group:
 
 Export each group separately for individual colour plates. See [Preparing for Screen Printing](504-screen-printing.md).
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -203,20 +203,20 @@ Export each group separately for individual colour plates. See [Preparing for Sc
 
 **Import conservatively.** Importing a large .lines file into a complex document can make things unwieldy. If you only need one or two fills from the imported document, consider copying just those layers instead of importing the entire file.
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | How |
-|--------|-----|
-| Create group | Select layers → Cmd+G |
-| Ungroup | Select group → Cmd+Shift+G |
-| Assign source image | Drag photo onto group header |
-| Remove source image | Select group → Properties Panel → Remove Source |
+| Action                 | How                                                 |
+| ---------------------- | --------------------------------------------------- |
+| Create group           | Select layers → Cmd+G                               |
+| Ungroup                | Select group → Cmd+Shift+G                          |
+| Assign source image    | Drag photo onto group header                        |
+| Remove source image    | Select group → Properties Panel → Remove Source     |
 | Import .lines as group | File > Import or drag .lines file onto Layers Panel |
-| Enable overlay | Select group → Properties Panel → Overlay On |
-| Lock group | Click lock icon on group header |
-| Toggle visibility | Click eye icon on group header |
-| Rename group | Double-click group header |
+| Enable overlay         | Select group → Properties Panel → Overlay On        |
+| Lock group             | Click lock icon on group header                     |
+| Toggle visibility      | Click eye icon on group header                      |
+| Rename group           | Double-click group header                           |
 
 *Next: [Layer Order and Stacking Strategy](408-layer-ordering.md)*

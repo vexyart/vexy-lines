@@ -36,15 +36,15 @@ The workspace divides into five zones. From left to right, top to bottom:
 
 Seven tools live in the toolbar. Each has a single-letter keyboard shortcut. Press the letter (no modifier keys needed) and you've switched tools.
 
-| Icon | Tool | Shortcut | What It Does |
-|------|------|----------|-------------|
-| Arrow | **Editor** | **V** | Select, move, and transform fills and mask regions. Your default tool. |
-| Pen tip | **Pencil** | **P** | Draw precise vector paths point by point. |
-| Blade | **Knife** | **K** | Cut through paths to split them. |
-| Brush | **Brush** | **B** | Paint masks freehand. White reveals, black hides. |
-| Rectangle | **Rectangle Mask** | **I** | Draw rectangular mask areas. |
-| Ellipse | **Ellipse Mask** | **O** | Draw elliptical mask areas. |
-| Lasso | **Freeform Mask** | **S** | Click point by point to draw irregular mask boundaries. |
+| Icon      | Tool               | Shortcut | What It Does                                                           |
+| --------- | ------------------ | -------- | ---------------------------------------------------------------------- |
+| Arrow     | **Editor**         | **V**    | Select, move, and transform fills and mask regions. Your default tool. |
+| Pen tip   | **Pencil**         | **P**    | Draw precise vector paths point by point.                              |
+| Blade     | **Knife**          | **K**    | Cut through paths to split them.                                       |
+| Brush     | **Brush**          | **B**    | Paint masks freehand. White reveals, black hides.                      |
+| Rectangle | **Rectangle Mask** | **I**    | Draw rectangular mask areas.                                           |
+| Ellipse   | **Ellipse Mask**   | **O**    | Draw elliptical mask areas.                                            |
+| Lasso     | **Freeform Mask**  | **S**    | Click point by point to draw irregular mask boundaries.                |
 
 The Editor and Brush are the workhorses. You'll spend most of your time switching between **V** (to select and adjust fills) and **B** (to paint masks that control where fills appear). The mask tools (**I**, **O**, **S**) are for geometric precision when freehand painting isn't appropriate.
 
@@ -136,13 +136,13 @@ You navigate the canvas with keyboard shortcuts and gestures. See [Zoom, Pan, an
 
 ## Summary
 
-| Zone | Location | Purpose |
-|------|----------|---------|
-| Canvas | Centre | View and interact with your artwork |
-| Toolbar | Left edge | Seven tools, single-key shortcuts |
-| Properties Panel | Right side | Context-sensitive parameter controls |
-| Layers Panel | Right side, below Properties | Document structure, layer ordering, add fills |
-| Menu Bar | Top | File operations, undo/redo, view options |
-| Refresh Controls | Toolbar area | Control when vector recalculation happens |
+| Zone             | Location                     | Purpose                                       |
+| ---------------- | ---------------------------- | --------------------------------------------- |
+| Canvas           | Centre                       | View and interact with your artwork           |
+| Toolbar          | Left edge                    | Seven tools, single-key shortcuts             |
+| Properties Panel | Right side                   | Context-sensitive parameter controls          |
+| Layers Panel     | Right side, below Properties | Document structure, layer ordering, add fills |
+| Menu Bar         | Top                          | File operations, undo/redo, view options      |
+| Refresh Controls | Toolbar area                 | Control when vector recalculation happens     |
 
 This is the map. Now let's learn to [move around it](104-navigating.md).

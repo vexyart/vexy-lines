@@ -2,7 +2,7 @@
 
 Vexy Lines turns photographs into thousands of mathematically precise vector strokes. That is computationally expensive work, and at some point (a dense fill on a large canvas, a complex multi-layer composition, a batch export of fifty files) you will bump into the limits of your hardware. This article explains why things get slow, how to keep them fast, and what to do when something goes wrong.
 
----
+______________________________________________________________________
 
 ## Why Rendering Gets Slow
 
@@ -13,12 +13,12 @@ Every fill in your document generates strokes by sampling the source image pixel
 The single biggest performance factor. An interval of 2 mm on a 200 mm canvas produces roughly 100 strokes. An interval of 0.2 mm produces 1,000 strokes. Each stroke is an independent path that must be generated, smoothed, and rendered. Cutting the interval in half roughly quadruples the workload (more strokes, and each is longer because the canvas is unchanged).
 
 | Interval | Strokes on 200 mm Canvas | Relative Cost |
-|----------|--------------------------|---------------|
-| 5.0 mm | ~40 | Baseline |
-| 2.0 mm | ~100 | 2.5x |
-| 1.0 mm | ~200 | 5x |
-| 0.5 mm | ~400 | 10x |
-| 0.2 mm | ~1,000 | 25x |
+| -------- | ------------------------ | ------------- |
+| 5.0 mm   | ~40                      | Baseline      |
+| 2.0 mm   | ~100                     | 2.5x          |
+| 1.0 mm   | ~200                     | 5x            |
+| 0.5 mm   | ~400                     | 10x           |
+| 0.2 mm   | ~1,000                   | 25x           |
 
 ### 2. Source Image Resolution
 
@@ -32,7 +32,7 @@ Each fill renders independently. Five fills means five times the rendering work.
 
 Mesh warping deforms every stroke through a mathematical transformation. Hidden Stroke Removal (HSR) simulates 3D occlusion, testing each stroke against every other stroke to determine visibility. Both features add significant computation on top of the base fill rendering. Mesh + HSR together is the most expensive combination in the application.
 
----
+______________________________________________________________________
 
 ## Keeping Things Fast
 
@@ -60,15 +60,16 @@ If you are designing a look that will eventually use a 0.5 mm interval, start at
 Your source image does not need to be 8000 pixels wide while you are working. Resize it to 1500--2000 pixels on the long edge for the working phase. The tonal information that fills read from is preserved at that resolution. When you are ready for final export, swap in the full-resolution source.
 
 To swap source images without rebuilding your fill stack:
+
 1. Keep a high-res and a low-res version of the same photo.
-2. Work with the low-res version.
-3. Before final export, use the Visual > set source image option (via [the API](605-mcp-api.md) or the GUI) to replace it.
+1. Work with the low-res version.
+1. Before final export, use the Visual > set source image option (via [the API](605-mcp-api.md) or the GUI) to replace it.
 
 ### Simplify During Composition
 
 Turn off fills you are not actively editing. Click the eye icon next to a fill in the Layers Panel to hide it. Hidden fills are not rendered, so the remaining fills update faster. Re-enable them when you need to see the full composition.
 
----
+______________________________________________________________________
 
 ## Memory
 
@@ -88,7 +89,7 @@ Vexy Lines keeps the document, all source images, all rendered strokes, and the 
 - **Use smaller source images.** A 50-megapixel camera produces images that contain far more data than Vexy Lines needs for stroke generation.
 - **Restart the app periodically.** During long sessions, memory can accumulate from cached renders and undo states. Closing and reopening the app clears this.
 
----
+______________________________________________________________________
 
 ## Crash Recovery
 
@@ -103,15 +104,16 @@ The auto-save interval is configurable in Preferences. The default is every few 
 When you manually save a document, Vexy Lines creates a backup of the previous version with a `.~lines` extension in the same folder. If your save somehow corrupts the file (extremely rare, but not impossible), the `.~lines` backup contains the last known-good version.
 
 To restore from a backup:
+
 1. Find the `.~lines` file next to your `.lines` file.
-2. Rename it to have a `.lines` extension.
-3. Open it in Vexy Lines.
+1. Rename it to have a `.lines` extension.
+1. Open it in Vexy Lines.
 
 ### Job Folders
 
 Batch operations (export, style transfer, video processing) create job folders that track progress. If a batch is interrupted, restarting the same operation resumes from where it stopped. See [Video to Vector Video](607-video-processing.md) for details.
 
----
+______________________________________________________________________
 
 ## Common Errors and Solutions
 
@@ -120,9 +122,10 @@ Batch operations (export, style transfer, video processing) create job folders t
 This is macOS Gatekeeper protecting you from unsigned software.
 
 **Fix:**
+
 1. Open **System Preferences > Security & Privacy > General**.
-2. You should see a message about the blocked app. Click **Open Anyway**.
-3. Alternatively, right-click (or Ctrl+click) the app icon and select **Open** from the context menu. Click **Open** in the dialog.
+1. You should see a message about the blocked app. Click **Open Anyway**.
+1. Alternatively, right-click (or Ctrl+click) the app icon and select **Open** from the context menu. Click **Open** in the dialog.
 
 You only need to do this once. After the first launch, macOS remembers your choice.
 
@@ -131,8 +134,9 @@ You only need to do this once. After the first launch, macOS remembers your choi
 Windows may show a blue "Windows protected your PC" screen when you first run the installer.
 
 **Fix:**
+
 1. Click **More info** in the warning dialog.
-2. Click **Run anyway**.
+1. Click **Run anyway**.
 
 This is a one-time prompt. Windows Defender learns to trust the application after the first run.
 
@@ -141,10 +145,11 @@ This is a one-time prompt. Windows Defender learns to trust the application afte
 The CLI and API commands talk to the running Vexy Lines app over a local network connection. This error means the app is not listening.
 
 **Fix:**
+
 1. Make sure Vexy Lines is launched and running.
-2. Check that no firewall is blocking `localhost:47384`. On macOS, the built-in firewall rarely causes issues. On Windows, you may need to add an exception.
-3. Try restarting the app.
-4. Run `vexy-lines-cli mcp-status` to check the connection.
+1. Check that no firewall is blocking `localhost:47384`. On macOS, the built-in firewall rarely causes issues. On Windows, you may need to add an exception.
+1. Try restarting the app.
+1. Run `vexy-lines-cli mcp-status` to check the connection.
 
 ### Display Scaling Issues
 
@@ -153,16 +158,18 @@ On high-DPI displays (Retina on macOS, scaled displays on Windows), the canvas m
 **Fix on macOS:** This is rare on macOS. If it occurs, ensure your display settings in **System Preferences > Displays** use the default (Retina) scaling.
 
 **Fix on Windows:**
+
 1. Right-click the Vexy Lines shortcut or executable.
-2. Select **Properties > Compatibility > Change high DPI settings**.
-3. Check **Override high DPI scaling behavior** and set **Scaling performed by:** to **Application**.
-4. Restart the app.
+1. Select **Properties > Compatibility > Change high DPI settings**.
+1. Check **Override high DPI scaling behavior** and set **Scaling performed by:** to **Application**.
+1. Restart the app.
 
 ### Export Produces an Empty File
 
 The exported SVG or PDF is 0 bytes or contains no visible strokes.
 
 **Possible causes:**
+
 - No fills are visible. Check that at least one fill's visibility (eye icon) is on.
 - The Image Threshold is set to exclude all tones. Open the histogram and ensure the shadow and highlight handles are not both pushed to the same position.
 - The fill's colour matches the background. A white fill on a white background is invisible. Check the fill colour in the Properties Panel.
@@ -172,6 +179,7 @@ The exported SVG or PDF is 0 bytes or contains no visible strokes.
 The fill is added but nothing appears on the canvas.
 
 **Possible causes:**
+
 - No source image loaded. Fills need a source image to read brightness from. Add one via File > New or by dragging a photo onto the canvas.
 - The interval is too large. An interval of 50 mm on a 100 mm canvas produces only two strokes. Reduce the interval.
 - The layer or group is hidden. Check the eye icon in the Layers Panel.
@@ -183,7 +191,7 @@ The fill is added but nothing appears on the canvas.
 
 **If it is not rendering:** Force-quit (Cmd+Q on macOS, Alt+F4 on Windows, or via the task manager/force-quit dialog). Relaunch. The auto-saved version should be offered for recovery.
 
----
+______________________________________________________________________
 
 ## Performance Checklist
 
@@ -204,7 +212,7 @@ Before final export:
 - [ ] Check all fills are **visible** as intended.
 - [ ] Export.
 
----
+______________________________________________________________________
 
 ## Further Reading
 
@@ -212,6 +220,6 @@ Before final export:
 - [Video to Vector Video](607-video-processing.md): performance considerations specific to video processing.
 - [The Command Line Tool](602-cli-basics.md): `mcp-status` for connection diagnostics.
 
----
+______________________________________________________________________
 
 *Previous: [AI-Assisted Workflows](608-ai-workflows.md) | Next: [Keyboard Shortcuts Reference](610-shortcuts.md)*

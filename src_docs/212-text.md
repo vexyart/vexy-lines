@@ -4,7 +4,7 @@ What if every stroke were a letter? What if the shadow under a chin were built f
 
 This is ASCII art reborn as vector graphics: scalable, printable, and far more precise than anything a monospaced terminal could produce.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ Characters from your chosen set distribute across the canvas. In dark regions, l
 
 The effect varies dramatically depending on the font and character set. A monospaced typeface produces a rigid, terminal-inspired grid. A serif font produces something closer to calligraphic texture. A decorative font becomes pure pattern. The content of the text, what letters and words appear, adds a semantic layer that no other fill type carries.
 
----
+______________________________________________________________________
 
 ## When to Use Text
 
@@ -23,24 +23,24 @@ The effect varies dramatically depending on the font and character set. A monosp
 - **Novelty and gift artwork:** A photo formed from a personal message, a poem, or repeated significant words.
 - **Data visualisation crossover:** The text content carries information (names, dates, statistics) while the visual arrangement carries the image.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Character Set** | The characters used to form the image. Can be a single character, a word, a sentence, or any string. | Single character (e.g., "X") for pure pattern. A name or word for semantic content. The full alphabet for variety. |
-| **Font** | The typeface used to render each character. | Monospaced (Courier, Menlo) for ASCII aesthetic. Serif (Times, Georgia) for literary character. Sans-serif (Helvetica, Arial) for clean modern look. |
-| **Interval** | Spacing between character placement points, in mm. Controls overall density. | 1 mm for dense text mass. 3 mm for readable individual characters. 6+ mm for large, isolated glyphs. |
-| **Angle** | Rotation of the text layout grid. | 0° for horizontal reading direction. 90° for vertical columns. Other angles for dynamic orientation. |
-| **Stroke Thickness** | Controls the weight of the character outlines (when characters are rendered as outlines rather than filled shapes). | Thin for delicate letterforms. Medium for balanced. Thick for bold stamp-like characters. |
-| **Image Threshold** | Histogram handles controlling which brightness range generates text. | Full range for complete tonal reproduction. Narrow to shadows for text-in-dark-areas-only. |
-| **Dynamic Color** | Characters sample the source image colour at their position. | Off for monochrome text. On for characters coloured by the image beneath them. |
-| **Smoothing** | Controls the outline quality of character paths. | Low for crisp, precise letterforms. High for softened, slightly rounded characters. |
-| **Randomization** | Adds positional and rotational jitter to character placement. | 0% for precise grid alignment. 10--20% for subtle organic scatter. 50%+ for scattered, collaged effect. |
-| **Multiplier** | Scales overall character size. | 1.0 default. 0.5 for small, dense characters. 2.0 for large, prominent glyphs. |
+| Parameter            | What It Does                                                                                                        | Recommended Starting Values                                                                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Character Set**    | The characters used to form the image. Can be a single character, a word, a sentence, or any string.                | Single character (e.g., "X") for pure pattern. A name or word for semantic content. The full alphabet for variety.                                   |
+| **Font**             | The typeface used to render each character.                                                                         | Monospaced (Courier, Menlo) for ASCII aesthetic. Serif (Times, Georgia) for literary character. Sans-serif (Helvetica, Arial) for clean modern look. |
+| **Interval**         | Spacing between character placement points, in mm. Controls overall density.                                        | 1 mm for dense text mass. 3 mm for readable individual characters. 6+ mm for large, isolated glyphs.                                                 |
+| **Angle**            | Rotation of the text layout grid.                                                                                   | 0° for horizontal reading direction. 90° for vertical columns. Other angles for dynamic orientation.                                                 |
+| **Stroke Thickness** | Controls the weight of the character outlines (when characters are rendered as outlines rather than filled shapes). | Thin for delicate letterforms. Medium for balanced. Thick for bold stamp-like characters.                                                            |
+| **Image Threshold**  | Histogram handles controlling which brightness range generates text.                                                | Full range for complete tonal reproduction. Narrow to shadows for text-in-dark-areas-only.                                                           |
+| **Dynamic Color**    | Characters sample the source image colour at their position.                                                        | Off for monochrome text. On for characters coloured by the image beneath them.                                                                       |
+| **Smoothing**        | Controls the outline quality of character paths.                                                                    | Low for crisp, precise letterforms. High for softened, slightly rounded characters.                                                                  |
+| **Randomization**    | Adds positional and rotational jitter to character placement.                                                       | 0% for precise grid alignment. 10--20% for subtle organic scatter. 50%+ for scattered, collaged effect.                                              |
+| **Multiplier**       | Scales overall character size.                                                                                      | 1.0 default. 0.5 for small, dense characters. 2.0 for large, prominent glyphs.                                                                       |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Portrait Formed from the Subject's Name
 
@@ -96,7 +96,7 @@ If the face lacks definition, tighten the interval to 1.5 mm. If the text is unr
 
 Enable Dynamic Color. Each character takes the skin tone, hair colour, or background hue of the pixel beneath it. The monochrome text portrait gains warmth and dimensionality. Particularly striking when the name appears in skin tones across the cheeks and forehead, in dark tones through the hair, and in background colours around the edges.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -152,7 +152,7 @@ If your font includes emoji or special symbols, use them as the character set. H
 
 The semantic content of the symbols adds a layer of meaning to the image that letterforms alone cannot provide.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -163,6 +163,6 @@ The semantic content of the symbols adds a layer of meaning to the image that le
 - **The character set length affects rhythm.** A single character ("X") creates monotonous regularity. A five-character name ("ALICE") creates a 5-beat rhythm. A full sentence creates pseudo-random variety. Longer character sets look more natural; shorter ones look more deliberate. Neither is better: they serve different purposes.
 - **Text + Trace = annotated illustration.** Use [Trace](208-trace.md) for outlines and Text for interior fill. The traced edges define shapes. The text fills them with content. The combination is particularly effective for editorial illustration where the text content is relevant to the subject.
 
----
+______________________________________________________________________
 
 *Previous: [Fractal: Space-Filling Curves](211-fractal.md) | Next: [Handmade: Your Strokes, Your Rules](213-handmade.md)*

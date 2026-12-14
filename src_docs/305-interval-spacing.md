@@ -10,14 +10,14 @@ The value is specified in the document's current units: millimetres, pixels, inc
 
 ## The Density Spectrum
 
-| Interval | Character | Rendering Speed | File Size |
-|----------|-----------|-----------------|-----------|
-| 0.3–0.8 mm | Ultra-dense. Individual strokes barely visible. Approaches photographic tone. | Slow | Large |
-| 0.8–1.5 mm | Dense. Individual strokes visible on close inspection. The classic engraving range. | Moderate | Moderate |
-| 1.5–3.0 mm | Medium. Clear line pattern with generous white space. Graphic and readable. | Fast | Small |
-| 3.0–6.0 mm | Sparse. Bold, widely spaced elements. Sketch-like or diagrammatic. | Very fast | Very small |
-| 6.0–15.0 mm | Decorative. Elements function as independent marks rather than image rendering. | Instant | Tiny |
-| 15.0+ mm | Extreme. Only a handful of elements across the canvas. Useful for grids or guides. | Instant | Minimal |
+| Interval    | Character                                                                           | Rendering Speed | File Size  |
+| ----------- | ----------------------------------------------------------------------------------- | --------------- | ---------- |
+| 0.3–0.8 mm  | Ultra-dense. Individual strokes barely visible. Approaches photographic tone.       | Slow            | Large      |
+| 0.8–1.5 mm  | Dense. Individual strokes visible on close inspection. The classic engraving range. | Moderate        | Moderate   |
+| 1.5–3.0 mm  | Medium. Clear line pattern with generous white space. Graphic and readable.         | Fast            | Small      |
+| 3.0–6.0 mm  | Sparse. Bold, widely spaced elements. Sketch-like or diagrammatic.                  | Very fast       | Very small |
+| 6.0–15.0 mm | Decorative. Elements function as independent marks rather than image rendering.     | Instant         | Tiny       |
+| 15.0+ mm    | Extreme. Only a handful of elements across the canvas. Useful for grids or guides.  | Instant         | Minimal    |
 
 These ranges assume a canvas size of roughly A4 (210 x 297 mm). On a business-card-sized canvas, 3 mm is medium. On a billboard, 3 mm is microscopically dense. Always think of interval relative to your output size.
 
@@ -41,13 +41,13 @@ Strokes are always thin relative to the space around them. Even the darkest area
 
 A useful rule of thumb: **Thickness Max / Interval = coverage ratio**. At 1.0, you get solid tone in the darks. At 0.5, you get classic engraving density. At 0.25, you get open hatching. Decide on the look you want, then set the ratio accordingly.
 
-| Desired Look | Coverage Ratio | Example: Interval 2 mm | Thickness Max |
-|-------------|----------------|------------------------|---------------|
-| Solid darks | 1.0 | 2.0 mm | 2.0 mm |
-| Rich engraving | 0.6 | 2.0 mm | 1.2 mm |
-| Classic hatching | 0.5 | 2.0 mm | 1.0 mm |
-| Open sketch | 0.25 | 2.0 mm | 0.5 mm |
-| Delicate tracery | 0.1 | 2.0 mm | 0.2 mm |
+| Desired Look     | Coverage Ratio | Example: Interval 2 mm | Thickness Max |
+| ---------------- | -------------- | ---------------------- | ------------- |
+| Solid darks      | 1.0            | 2.0 mm                 | 2.0 mm        |
+| Rich engraving   | 0.6            | 2.0 mm                 | 1.2 mm        |
+| Classic hatching | 0.5            | 2.0 mm                 | 1.0 mm        |
+| Open sketch      | 0.25           | 2.0 mm                 | 0.5 mm        |
+| Delicate tracery | 0.1            | 2.0 mm                 | 0.2 mm        |
 
 ## Interval and Image Threshold
 
@@ -63,27 +63,35 @@ A useful rule of thumb: **Thickness Max / Interval = coverage ratio**. At 1.0, y
 While interval means "distance between elements" in every fill type, the visual effect of a given interval value varies:
 
 ### Linear, Wave, Wireframe
+
 Interval is the perpendicular distance between adjacent lines. Visually intuitive: double the interval, half the line density.
 
 ### Circular
+
 Interval is the radial distance between concentric rings. Near the center, rings are close together regardless of interval because the circumference is small. Near the edges, the same radial interval produces wider-spaced arcs. The result: circular fills always look denser near their center.
 
 ### Spiral
+
 Similar to Circular, but the single continuous path means interval is the gap between successive turns. Tight interval produces a densely wound spring. Wide interval produces an open coil.
 
 ### Radial
+
 Interval controls the angular spacing between rays, converted to distance at a reference radius. More rays = denser = more coverage. Fewer rays = sparser = more starburst.
 
 ### Halftone
+
 Interval is the center-to-center distance of the dot grid. Tight interval means many small dots packed closely: a fine screen. Wide interval means fewer, larger dots: a coarse screen. The dot size itself is controlled by [Stroke Thickness](303-stroke-thickness.md), so interval and thickness together define the halftone's frequency and amplitude.
 
 ### Trace
+
 Interval controls the distance between contour levels. Tight interval produces many closely spaced contour lines, like a detailed topographic map. Wide interval produces fewer contours, like a simplified elevation diagram.
 
 ### Scribble
+
 Interval influences the density of scribble clusters. Tight interval means the chaotic strokes are packed close together, producing dark, energetic regions. Wide interval spaces them out, producing a looser, more casual scribble.
 
 ### Fractal
+
 Interval controls the recursion density of the space-filling curve. Tight interval produces a dense, tightly woven pattern. Wide interval produces a simpler curve with fewer turns.
 
 ## Performance and File Size
@@ -91,11 +99,11 @@ Interval controls the recursion density of the space-filling curve. Tight interv
 Interval has a direct, roughly quadratic relationship with both rendering time and file size. Halving the interval approximately quadruples the number of strokes (twice as many rows, each with proportionally more strokes), which quadruples the rendering time and the file size.
 
 | Interval | Relative Stroke Count | Relative Render Time | Relative File Size |
-|----------|----------------------|---------------------|--------------------|
-| 4.0 mm | 1x (baseline) | 1x | 1x |
-| 2.0 mm | ~4x | ~4x | ~4x |
-| 1.0 mm | ~16x | ~16x | ~16x |
-| 0.5 mm | ~64x | ~64x | ~64x |
+| -------- | --------------------- | -------------------- | ------------------ |
+| 4.0 mm   | 1x (baseline)         | 1x                   | 1x                 |
+| 2.0 mm   | ~4x                   | ~4x                  | ~4x                |
+| 1.0 mm   | ~16x                  | ~16x                 | ~16x               |
+| 0.5 mm   | ~64x                  | ~64x                 | ~64x               |
 
 These numbers are approximate; the actual count depends on canvas size, threshold range, and fill type. But the growth is real. Going from 2 mm to 0.5 mm interval on a large canvas can turn a 200 KB SVG into a 12 MB SVG and a 2-second render into a 2-minute render.
 
@@ -108,16 +116,16 @@ A density bomb happens when you set a very tight interval (below 0.5 mm) on a la
 Prevention:
 
 1. Turn off **Auto Refresh** before tightening interval below 1 mm. See [Controlling When Vexy Recalculates](112-refresh-controls.md).
-2. Use **Refresh Fill** (not Refresh All) to regenerate only the fill you are adjusting.
-3. Narrow the [Image Threshold](304-image-threshold.md) range first, so fewer pixels produce strokes.
-4. Check the document's global interval minimum in [Document and Canvas Settings](312-document-settings.md). Setting a floor of 0.3 mm prevents accidental sub-millimetre values.
+1. Use **Refresh Fill** (not Refresh All) to regenerate only the fill you are adjusting.
+1. Narrow the [Image Threshold](304-image-threshold.md) range first, so fewer pixels produce strokes.
+1. Check the document's global interval minimum in [Document and Canvas Settings](312-document-settings.md). Setting a floor of 0.3 mm prevents accidental sub-millimetre values.
 
 ## Step-by-Step: Finding the Right Interval
 
 1. Start at 3.0 mm. This renders quickly and gives you an immediate sense of whether the fill type and angle work for your image.
-2. Halve it to 1.5 mm. The fill becomes noticeably denser. Individual strokes are still clearly visible. Evaluate whether the tonal rendering is improving or just getting busier.
-3. If you want more density, halve again to 0.75 mm. At this point, rendering may take a few seconds. Check whether the added strokes reveal new detail or just fill space.
-4. For final output, choose the widest interval that still renders the tonal detail you need. Every unnecessary stroke costs time and bytes.
+1. Halve it to 1.5 mm. The fill becomes noticeably denser. Individual strokes are still clearly visible. Evaluate whether the tonal rendering is improving or just getting busier.
+1. If you want more density, halve again to 0.75 mm. At this point, rendering may take a few seconds. Check whether the added strokes reveal new detail or just fill space.
+1. For final output, choose the widest interval that still renders the tonal detail you need. Every unnecessary stroke costs time and bytes.
 
 ## Further Reading
 

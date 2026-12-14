@@ -45,12 +45,12 @@ The Properties Panel shows additional brush settings when the Brush tool is sele
 A typical masking workflow looks like this:
 
 1. Add two fill layers, say a Linear fill and a Halftone fill.
-2. Select the top fill (Halftone) in the Layers Panel.
-3. Add a mask to it (if one doesn't exist yet, right-click the layer and choose **Add Mask**, or use the mask button in the Layers Panel).
-4. Press **B** to activate the Brush tool.
-5. Paint black over the areas where you want the Halftone fill hidden (revealing the Linear fill beneath).
-6. Switch to white and paint over any areas you want to bring the Halftone back.
-7. Use **Alt + drag** to quickly erase mistakes.
+1. Select the top fill (Halftone) in the Layers Panel.
+1. Add a mask to it (if one doesn't exist yet, right-click the layer and choose **Add Mask**, or use the mask button in the Layers Panel).
+1. Press **B** to activate the Brush tool.
+1. Paint black over the areas where you want the Halftone fill hidden (revealing the Linear fill beneath).
+1. Switch to white and paint over any areas you want to bring the Halftone back.
+1. Use **Alt + drag** to quickly erase mistakes.
 
 The result: two different fill types covering different regions of the same image, blending at their boundaries.
 
@@ -64,6 +64,7 @@ Press **I** to activate the Rectangle Mask tool. Click and drag on the canvas to
 This is faster than painting a rectangular area freehand with the Brush. Use it for architectural compositions, grid layouts, or any time you need a crisp rectangular boundary.
 
 **Tips:**
+
 - Draw multiple rectangles to create complex geometric masks.
 - Combine Rectangle masks with Brush painting for shapes that are mostly rectangular but need organic edges in some areas.
 
@@ -83,6 +84,7 @@ Press **S** for the Freeform Mask tool. Click point by point on the canvas to de
 The Freeform tool is for shapes that aren't rectangles or ellipses: a silhouette outline, a country border, an irregular region that follows the contours of your subject. It's more precise than the Brush for hard-edged complex shapes, but less fluid for organic forms.
 
 **Tips:**
+
 - Use fewer points for smoother boundaries. Each point creates a straight edge between it and the next point. For curves, place points closer together along the curve.
 - The Freeform mask and the Pencil tool (**P**) serve different purposes: the Freeform tool creates mask shapes; the Pencil creates vector paths. Don't confuse them.
 

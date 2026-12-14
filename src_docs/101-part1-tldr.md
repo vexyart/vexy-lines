@@ -30,7 +30,7 @@ In the **Properties Panel** on the right:
 
 1. **Interval**: Drag left for finer detail (try 0.5 mm), right for bolder strokes (try 3 mm). This single parameter changes the picture more than any other control in the application.
 
-2. **Angle**: Rotate the line pattern. 0 is horizontal, 45 gives a classic diagonal engraving look, 90 is vertical. Try different values and watch the character of the image change completely.
+1. **Angle**: Rotate the line pattern. 0 is horizontal, 45 gives a classic diagonal engraving look, 90 is vertical. Try different values and watch the character of the image change completely.
 
 That's two sliders, and you already have something worth printing.
 

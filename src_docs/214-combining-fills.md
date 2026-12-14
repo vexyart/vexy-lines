@@ -2,7 +2,7 @@
 
 A single fill is a technique. Multiple fills are a composition. This is where Vexy Lines stops being a clever filter and becomes an instrument: where you move from "I applied an effect" to "I built an illustration." Finished Vexy Lines artwork usually uses more than one fill. The fills interact: they layer, they mask each other, they cut through each other, they divide the tonal range between them. Understanding how to combine fills is the difference between using the software and mastering it.
 
----
+______________________________________________________________________
 
 ## The Stacking Principle
 
@@ -10,7 +10,7 @@ Fills in Vexy Lines stack vertically, like transparent sheets. The fill at the t
 
 This independence is what makes combinations work. Each fill can target a different aspect of the image. One handles shadows. Another handles midtones. A third handles highlights. One provides outlines. Another provides shading. A third provides texture. The division of labour creates results that no single fill could achieve.
 
----
+______________________________________________________________________
 
 ## Five Combination Strategies
 
@@ -20,11 +20,11 @@ The simplest and most classical combination. Two or more [Linear](202-linear.md)
 
 **The recipe:**
 
-| Fill | Type | Angle | Interval | Threshold |
-|------|------|-------|----------|-----------|
-| Fill 1 | Linear | 15° | 1.2 mm | Full range |
-| Fill 2 | Linear | 75° | 1.5 mm | Shadows + midtones only (drag highlight handle left to ~60%) |
-| Fill 3 (optional) | Linear | 135° | 1.5 mm | Shadows only (drag highlight handle left to ~30%) |
+| Fill              | Type   | Angle | Interval | Threshold                                                    |
+| ----------------- | ------ | ----- | -------- | ------------------------------------------------------------ |
+| Fill 1            | Linear | 15°   | 1.2 mm   | Full range                                                   |
+| Fill 2            | Linear | 75°   | 1.5 mm   | Shadows + midtones only (drag highlight handle left to ~60%) |
+| Fill 3 (optional) | Linear | 135°  | 1.5 mm   | Shadows only (drag highlight handle left to ~30%)            |
 
 **How it works:** Fill 1 covers the entire tonal range with primary-direction lines. Fill 2 adds cross-lines in the mid-to-dark tones, creating the diamond-shaped crosshatch pattern. Fill 3 (if used) adds a third direction in the deepest shadows only. The buildup creates rich tonal gradation:
 
@@ -36,7 +36,7 @@ The simplest and most classical combination. Two or more [Linear](202-linear.md)
 
 This approach works with [Wave](203-wave.md) fills too. Two Wave fills at different angles with different Phase Shift values create flowing crosshatch with moiré interference patterns.
 
----
+______________________________________________________________________
 
 ### Strategy 2: Mixed Media (Different Fill Types for Structure + Texture)
 
@@ -44,34 +44,34 @@ Combine fill types that serve different visual roles. The most powerful version:
 
 **The classic Trace + Linear recipe:**
 
-| Fill | Type | Role | Key Settings |
-|------|------|------|-------------|
-| Fill 1 (bottom) | Linear | Shading / tonal rendering | Interval 1.5 mm, Angle 45°, threshold excluding brightest 20% |
-| Fill 2 (top) | Trace | Outlines / structural definition | Smoothing 50, Min Spot Size 20, Multiplier 2.0, black colour |
+| Fill            | Type   | Role                             | Key Settings                                                  |
+| --------------- | ------ | -------------------------------- | ------------------------------------------------------------- |
+| Fill 1 (bottom) | Linear | Shading / tonal rendering        | Interval 1.5 mm, Angle 45°, threshold excluding brightest 20% |
+| Fill 2 (top)    | Trace  | Outlines / structural definition | Smoothing 50, Min Spot Size 20, Multiplier 2.0, black colour  |
 
 The Linear fill renders the photograph's tones as parallel strokes. The Trace fill draws bold outlines around every major shape. Together, they produce an illustration that looks like an inker and a shading artist collaborated.
 
 **Variations on mixed media:**
 
-| Outline Fill | Shading Fill | Result |
-|-------------|-------------|--------|
-| Trace | Linear | Classic illustration |
-| Trace | Halftone | Comic book / pop art |
-| Trace | Scribble | Expressive sketch with clean edges |
-| Trace | Wave | Art Nouveau illustration |
-| Trace | Text | Editorial illustration with typographic fill |
+| Outline Fill | Shading Fill | Result                                       |
+| ------------ | ------------ | -------------------------------------------- |
+| Trace        | Linear       | Classic illustration                         |
+| Trace        | Halftone     | Comic book / pop art                         |
+| Trace        | Scribble     | Expressive sketch with clean edges           |
+| Trace        | Wave         | Art Nouveau illustration                     |
+| Trace        | Text         | Editorial illustration with typographic fill |
 
 **The Trace + Linear + Halftone triple:**
 
-| Fill | Type | Role | Key Settings |
-|------|------|------|-------------|
-| Fill 1 | Linear | Shadow shading | Interval 1 mm, Angle 0°, threshold: shadows only |
+| Fill   | Type     | Role            | Key Settings                                           |
+| ------ | -------- | --------------- | ------------------------------------------------------ |
+| Fill 1 | Linear   | Shadow shading  | Interval 1 mm, Angle 0°, threshold: shadows only       |
 | Fill 2 | Halftone | Midtone texture | Grid, circles, Interval 2 mm, threshold: midtones only |
-| Fill 3 | Trace | Outlines | Smoothing 50, bold weight |
+| Fill 3 | Trace    | Outlines        | Smoothing 50, bold weight                              |
 
 Shadows get dense parallel lines. Midtones get halftone dots. Highlights get nothing (white space). Outlines tie everything together. The result is a multi-technique illustration.
 
----
+______________________________________________________________________
 
 ### Strategy 3: Tonal Stacking (Same or Different Types Targeting Different Brightness Bands)
 
@@ -81,11 +81,11 @@ Divide the image into tonal bands and assign a separate fill to each. This is th
 
 **Three-band portrait recipe:**
 
-| Fill | Targets | Type | Settings |
-|------|---------|------|----------|
-| Shadow fill | Darkest 30% | Linear | Interval 0.8 mm, Angle 30°, colour black |
-| Midtone fill | Middle 40% | Wave | Interval 1.2 mm, Wave Height 5, colour dark grey |
-| Highlight fill | Lightest 30% | Halftone | Grid, circles, Interval 2 mm, colour light grey |
+| Fill           | Targets      | Type     | Settings                                         |
+| -------------- | ------------ | -------- | ------------------------------------------------ |
+| Shadow fill    | Darkest 30%  | Linear   | Interval 0.8 mm, Angle 30°, colour black         |
+| Midtone fill   | Middle 40%   | Wave     | Interval 1.2 mm, Wave Height 5, colour dark grey |
+| Highlight fill | Lightest 30% | Halftone | Grid, circles, Interval 2 mm, colour light grey  |
 
 Each fill renders only its tonal band. Shadows become dense linear strokes. Midtones become flowing waves. Highlights become scattered dots. The three textures coexist without overlapping, creating a composition that reads differently at every tonal level.
 
@@ -97,7 +97,7 @@ Each fill renders only its tonal band. Shadows become dense linear strokes. Midt
 
 Overlap the bands slightly (by 5--10%) for smoother transitions. Sharply separated bands create visible tonal "steps."
 
----
+______________________________________________________________________
 
 ### Strategy 4: Colour Separation for Screen Printing
 
@@ -105,12 +105,12 @@ Each fill becomes a separate colour plate. This is the professional workflow for
 
 **CMYK separation recipe:**
 
-| Fill | Colour | Type | Angle | Notes |
-|------|--------|------|-------|-------|
-| Cyan plate | Cyan | Halftone (Grid, circles) | 15° | |
-| Magenta plate | Magenta | Halftone (Grid, circles) | 75° | |
-| Yellow plate | Yellow | Halftone (Grid, circles) | 0° | |
-| Black plate | Black | Halftone (Grid, circles) | 45° | |
+| Fill          | Colour  | Type                     | Angle | Notes |
+| ------------- | ------- | ------------------------ | ----- | ----- |
+| Cyan plate    | Cyan    | Halftone (Grid, circles) | 15°   |       |
+| Magenta plate | Magenta | Halftone (Grid, circles) | 75°   |       |
+| Yellow plate  | Yellow  | Halftone (Grid, circles) | 0°    |       |
+| Black plate   | Black   | Halftone (Grid, circles) | 45°   |       |
 
 The different angles prevent moiré patterns when the plates overlap in printing. These are the traditional screen angles used in commercial printing for decades.
 
@@ -118,14 +118,14 @@ The different angles prevent moiré patterns when the plates overlap in printing
 
 **Spot colour variation:** For screen printing with custom spot colours (not CMYK), replace the Halftone fills with Linear fills:
 
-| Fill | Colour | Type | Angle |
-|------|--------|------|-------|
-| Dark ink | Navy blue | Linear | 30° |
-| Light ink | Gold | Linear | 120° |
+| Fill      | Colour    | Type   | Angle |
+| --------- | --------- | ------ | ----- |
+| Dark ink  | Navy blue | Linear | 30°   |
+| Light ink | Gold      | Linear | 120°  |
 
 Set each fill's threshold to target the tonal range appropriate for that ink. The dark ink covers shadows and midtones. The light ink covers midtones and highlights. Where they overlap, the inks mix on the print.
 
----
+______________________________________________________________________
 
 ### Strategy 5: Overlap Control Weaving
 
@@ -140,10 +140,10 @@ Overlap Control is the most sophisticated combination technique. It allows fills
 
 **Basic weave recipe:**
 
-| Fill | Type | Angle | Can Cut Others | Can Be Cut |
-|------|------|-------|----------------|------------|
-| Fill 1 (bottom) | Linear | 0° | Yes | Yes |
-| Fill 2 (top) | Linear | 90° | Yes | Yes |
+| Fill            | Type   | Angle | Can Cut Others | Can Be Cut |
+| --------------- | ------ | ----- | -------------- | ---------- |
+| Fill 1 (bottom) | Linear | 0°    | Yes            | Yes        |
+| Fill 2 (top)    | Linear | 90°   | Yes            | Yes        |
 
 Horizontal lines and vertical lines cross each other. At each intersection, one line passes "over" and the other passes "under," creating a woven fabric effect. The over/under alternation is determined by the stacking order and the dash/gap parameters.
 
@@ -156,7 +156,7 @@ Short dashes with short gaps create a dense, tightly woven pattern. Long dashes 
 
 **Four orientation modes** control the angle at which cuts happen relative to the strokes. The default works for most situations. Experiment with alternatives when the cut angles do not align with your composition.
 
----
+______________________________________________________________________
 
 ## Complete Walkthrough: Multi-Technique Portrait
 
@@ -235,7 +235,7 @@ Adjust each fill's threshold handles to control the tonal boundaries. If the cro
 
 Enable Dynamic Color on the Linear fills (both of them). Set segment length to 4 mm. The shading strokes now carry the source image's colours (skin tones, hair colours, background hues) while the Trace outlines remain solid black and the Halftone dots remain light grey. The result: a colour illustration with black outlines, reminiscent of a hand-coloured engraving.
 
----
+______________________________________________________________________
 
 ## Additional Recipes
 
@@ -272,7 +272,7 @@ The Scribble fill provides chaotic, energetic texture throughout the image. The 
 
 The fractal space-filling curve provides maze-like interior texture. The traced outlines contain the maze within recognisable shapes. The face is a maze. The outlines tell you it is a face.
 
----
+______________________________________________________________________
 
 ## Principles for Effective Combinations
 
@@ -297,9 +297,9 @@ When two fills of the same type share similar parameters, their strokes can land
 Start with the broadest, lowest fill. Add refinements on top. A typical build order:
 
 1. Base shading fill (Linear or Wave, full tonal range).
-2. Secondary shading (crosshatch fill, shadows only).
-3. Texture fill (Halftone or Scribble, highlights or midtones).
-4. Outline fill (Trace, on top of everything).
+1. Secondary shading (crosshatch fill, shadows only).
+1. Texture fill (Halftone or Scribble, highlights or midtones).
+1. Outline fill (Trace, on top of everything).
 
 ### 6. Toggle fills on and off while working
 
@@ -309,7 +309,7 @@ Evaluate each fill's contribution independently. If hiding a fill does not notic
 
 Outline fills need bold weight and low density. Shading fills need moderate weight and moderate density. Texture fills need light weight and high density. If every fill is dense and bold, the composition becomes a dark, illegible mass.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -320,7 +320,7 @@ Outline fills need bold weight and low density. Shading fills need moderate weig
 - **Fewer fills, better tuned, beat more fills, poorly tuned.** Three fills with carefully adjusted thresholds, intervals, and weights look better than six fills thrown together. Quality over quantity.
 - **Save your best combinations as .lines templates.** Once you develop a combination you like, save the document (without the source image) as a template. Apply different source images to the same fill stack for consistent results across a series.
 
----
+______________________________________________________________________
 
 *Previous: [Handmade: Your Strokes, Your Rules](213-handmade.md)*
 

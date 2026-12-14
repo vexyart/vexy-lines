@@ -4,7 +4,7 @@ Every other fill in Vexy Lines asks the same question: "How bright is this pixel
 
 The result is closer to auto-tracing than to engraving. But unlike generic auto-tracers, Trace is designed to work *alongside* other Vexy Lines fills. Use it alone for silhouettes and logo vectorisation. Combine it with Linear or Halftone for outline-plus-shading compositions.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ Clean vector outlines following the contours of your source image. High-contrast
 
 At low sensitivity, Trace captures only the strongest edges: the outline of a face, the border of a building. At high sensitivity, it captures everything: wrinkles, hair strands, fabric folds, background noise. The skill lies in finding the right balance for your subject.
 
----
+______________________________________________________________________
 
 ## When to Use Trace
 
@@ -23,21 +23,21 @@ At low sensitivity, Trace captures only the strongest edges: the outline of a fa
 - **Cutting and plotting paths:** Trace output suits vinyl cutters, laser cutters, and pen plotters that follow paths rather than filling areas.
 - **Edge-plus-fill compositions:** Trace for structure, [Linear](202-linear.md) or [Halftone](207-halftone.md) for tonal rendering. See [Combining Fills](214-combining-fills.md).
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Smoothing** | Controls path smoothness, from pixel-precise staircase edges to flowing organic curves. 0--100. | 0 for pixel-art aesthetic (every staircase preserved). 30--50 for general use. 80--100 for flowing, simplified contours. |
-| **Min Spot Size** | Minimum area (in pixels) for a detected region to generate a path. Eliminates noise and small artifacts. | 5 px for basic cleanup (removes dust and single-pixel noise). 20 px for medium cleanup. 50 px for capturing only major shapes. 200+ px for extreme simplification. |
-| **Image Threshold** | Controls which brightness boundaries count as edges. Low values trace everything; high values trace only strong contrasts. | Full range to trace all visible edges. Narrow the shadow handle for high-contrast-only detection. Pull both handles inward for a specific brightness band. |
-| **Stroke Thickness** | Weight of the traced outlines. Can be uniform or brightness-mapped. | Uniform 0.5--1 pt for clean technical outlines. Brightness-mapped (Linear mode) for artistic weight variation. |
-| **Smoothness** | Curve fitting quality. Higher values produce fewer control points and smoother curves. | Low (10--20) for detailed, accurate tracing. High (60--80) for simplified, illustrative outlines. |
-| **Dynamic Color** | Traced paths sample the source colour at each edge point. | Off for monochrome outlines. On for outlines that carry the colours of the boundaries they trace. |
-| **Multiplier** | Scales overall outline weight. | 1.0 default. 2.0--3.0 for bold comic-book outlines. 0.5 for delicate tracing. |
+| Parameter            | What It Does                                                                                                               | Recommended Starting Values                                                                                                                                        |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Smoothing**        | Controls path smoothness, from pixel-precise staircase edges to flowing organic curves. 0--100.                            | 0 for pixel-art aesthetic (every staircase preserved). 30--50 for general use. 80--100 for flowing, simplified contours.                                           |
+| **Min Spot Size**    | Minimum area (in pixels) for a detected region to generate a path. Eliminates noise and small artifacts.                   | 5 px for basic cleanup (removes dust and single-pixel noise). 20 px for medium cleanup. 50 px for capturing only major shapes. 200+ px for extreme simplification. |
+| **Image Threshold**  | Controls which brightness boundaries count as edges. Low values trace everything; high values trace only strong contrasts. | Full range to trace all visible edges. Narrow the shadow handle for high-contrast-only detection. Pull both handles inward for a specific brightness band.         |
+| **Stroke Thickness** | Weight of the traced outlines. Can be uniform or brightness-mapped.                                                        | Uniform 0.5--1 pt for clean technical outlines. Brightness-mapped (Linear mode) for artistic weight variation.                                                     |
+| **Smoothness**       | Curve fitting quality. Higher values produce fewer control points and smoother curves.                                     | Low (10--20) for detailed, accurate tracing. High (60--80) for simplified, illustrative outlines.                                                                  |
+| **Dynamic Color**    | Traced paths sample the source colour at each edge point.                                                                  | Off for monochrome outlines. On for outlines that carry the colours of the boundaries they trace.                                                                  |
+| **Multiplier**       | Scales overall outline weight.                                                                                             | 1.0 default. 2.0--3.0 for bold comic-book outlines. 0.5 for delicate tracing.                                                                                      |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: High-Contrast Logo Vectorisation
 
@@ -78,7 +78,7 @@ For a clean black-on-white logo, the Image Threshold should capture only the bou
 
 Export as SVG. The traced paths are clean vector outlines suitable for scaling to any size. Open in Illustrator or Affinity Designer for further refinement if needed.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -127,7 +127,7 @@ Push the threshold to capture only the strongest contrast boundary: the outline 
 
 The result: a clean silhouette path around your subject. Export as SVG for use as a cutting path (vinyl cutters, laser cutters) or as a mask in other design software. If you need a filled silhouette rather than just an outline, use the traced path as a mask for a solid fill.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -138,6 +138,6 @@ The result: a clean silhouette path around your subject. Export as SVG for use a
 - **Trace works on any image, but high contrast works best.** Photographs with crisp edges (architecture, text, objects on white backgrounds) trace cleanly. Photographs with soft gradients (foggy landscapes, soft-lit portraits) produce ambiguous edges. Increase contrast in your image before importing if Trace is not finding the edges you want.
 - **Use Trace as a structural skeleton.** In complex compositions, Trace provides the visual framework: the outlines that tell the viewer what they are looking at. Other fills provide texture, tone, and colour within that framework. This division of labour produces results that neither fill could achieve alone.
 
----
+______________________________________________________________________
 
 *Previous: [Halftone: Dots and Shapes](207-halftone.md) | Next: [Wireframe: Dimensional Lattice](209-wireframe.md)*

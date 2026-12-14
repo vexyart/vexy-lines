@@ -35,21 +35,21 @@ this_file: src_docs/PLAN.md
 - Omit needless words (Strunk via King). "The reason for this is that" becomes "because."
 - Avoid adverbs. "The slider responds quickly" becomes "the slider responds in real time."
 
----
+______________________________________________________________________
 
 ## 3. Numbering and File Naming
 
-| Range | Part | Pattern |
-|-------|------|---------|
-| 001-003 | Front matter | `00X-slug.md` |
-| 101-112 | Part 1: Getting Started | `1XX-slug.md` |
-| 201-214 | Part 2: The Fill Parade | `2XX-slug.md` |
-| 301-312 | Part 3: Properties and Controls | `3XX-slug.md` |
+| Range   | Part                                   | Pattern       |
+| ------- | -------------------------------------- | ------------- |
+| 001-003 | Front matter                           | `00X-slug.md` |
+| 101-112 | Part 1: Getting Started                | `1XX-slug.md` |
+| 201-214 | Part 2: The Fill Parade                | `2XX-slug.md` |
+| 301-312 | Part 3: Properties and Controls        | `3XX-slug.md` |
 | 401-410 | Part 4: Masks, Meshes, and Composition | `4XX-slug.md` |
-| 501-512 | Part 5: Creative Workflows | `5XX-slug.md` |
-| 601-612 | Part 6: Power Tools | `6XX-slug.md` |
+| 501-512 | Part 5: Creative Workflows             | `5XX-slug.md` |
+| 601-612 | Part 6: Power Tools                    | `6XX-slug.md` |
 
----
+______________________________________________________________________
 
 ## 6. Cross-Cutting Themes
 
@@ -79,7 +79,7 @@ SVG for web and cutting machines. PDF for print shops. EPS for legacy workflows.
 
 Name your layers. Name your groups. Save versions at milestones. Build a style library. These habits save hours later. The manual should model good naming in every example.
 
----
+______________________________________________________________________
 
 ### Image placeholders
 

@@ -42,16 +42,16 @@ The **Thickness Min** and **Thickness Max** fields define the weight range in th
 
 ### Practical Ranges by Use Case
 
-| Use Case | Min | Max | Mode | Why |
-|----------|-----|-----|------|-----|
-| Fine engraving | 0.05 mm | 0.4 mm | Thin | Hairline precision, every stroke individually legible |
-| Classic illustration | 0.15 mm | 1.5 mm | Linear | Full tonal range, balanced weight distribution |
-| Bold poster | 0.3 mm | 3.0 mm | Thick | Heavy ink presence, reads from distance |
-| Dramatic woodcut | 0.5 mm | 5.0 mm | Thick | Near-solid darks, high contrast |
-| Architectural drawing | 0.1 mm | 0.6 mm | Linear | Clean, technical feel with visible line weights |
-| Pen-and-ink sketch | 0.2 mm | 1.0 mm | Linear | Natural variation without extremes |
-| Laser engraving | 0.1 mm | 0.5 mm | Linear | Consistent burn width, no ultra-thins that vanish |
-| Screen print | 0.3 mm | 2.0 mm | Thick | Ink must flow through mesh, thin lines clog |
+| Use Case              | Min     | Max    | Mode   | Why                                                   |
+| --------------------- | ------- | ------ | ------ | ----------------------------------------------------- |
+| Fine engraving        | 0.05 mm | 0.4 mm | Thin   | Hairline precision, every stroke individually legible |
+| Classic illustration  | 0.15 mm | 1.5 mm | Linear | Full tonal range, balanced weight distribution        |
+| Bold poster           | 0.3 mm  | 3.0 mm | Thick  | Heavy ink presence, reads from distance               |
+| Dramatic woodcut      | 0.5 mm  | 5.0 mm | Thick  | Near-solid darks, high contrast                       |
+| Architectural drawing | 0.1 mm  | 0.6 mm | Linear | Clean, technical feel with visible line weights       |
+| Pen-and-ink sketch    | 0.2 mm  | 1.0 mm | Linear | Natural variation without extremes                    |
+| Laser engraving       | 0.1 mm  | 0.5 mm | Linear | Consistent burn width, no ultra-thins that vanish     |
+| Screen print          | 0.3 mm  | 2.0 mm | Thick  | Ink must flow through mesh, thin lines clog           |
 
 ### The Zero Problem
 
@@ -106,11 +106,11 @@ This sounds backwards, but it is exactly right for:
 ## Step-by-Step: Finding the Right Thickness for a Portrait
 
 1. Start with Linear mode, Min 0.15 mm, Max 1.5 mm, Smoothing 40. This is a neutral starting point.
-2. Look at the darkest shadow areas (under the chin, inside nostrils, deep eye sockets). Are the strokes merging into solid black? If yes and you want visible lines, reduce Max or increase Interval.
-3. Look at the lightest areas (forehead highlight, tip of nose). Are strokes visible? If they are too faint, increase Min. If they clutter a region that should be clean paper, narrow the threshold range: see [Image Threshold](304-image-threshold.md).
-4. Switch to Thick mode. Does the added drama suit the subject? Thick mode is flattering for strong-featured faces and high-contrast lighting.
-5. Switch to Thin mode. Does the delicacy suit the subject? Thin mode is flattering for soft lighting and detailed textures like hair or fabric.
-6. Adjust Smoothing last. Zoom to 100% and watch the stroke edges as you drag the slider. Find the point where noise disappears but detail survives.
+1. Look at the darkest shadow areas (under the chin, inside nostrils, deep eye sockets). Are the strokes merging into solid black? If yes and you want visible lines, reduce Max or increase Interval.
+1. Look at the lightest areas (forehead highlight, tip of nose). Are strokes visible? If they are too faint, increase Min. If they clutter a region that should be clean paper, narrow the threshold range: see [Image Threshold](304-image-threshold.md).
+1. Switch to Thick mode. Does the added drama suit the subject? Thick mode is flattering for strong-featured faces and high-contrast lighting.
+1. Switch to Thin mode. Does the delicacy suit the subject? Thin mode is flattering for soft lighting and detailed textures like hair or fabric.
+1. Adjust Smoothing last. Zoom to 100% and watch the stroke edges as you drag the slider. Find the point where noise disappears but detail survives.
 
 ## Further Reading
 

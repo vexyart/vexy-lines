@@ -4,7 +4,7 @@ Every other fill in Vexy Lines is algorithmic. You set parameters. The software 
 
 This is the fill for artists who think, "I like what Vexy Lines does, but I want my own line quality." Calligraphers who want their brush strokes distributed across a portrait. Illustrators who want a signature mark language repeated at scale. Designers who have a specific SVG pattern and want it to respond to image tone. Handmade is the blank canvas within the canvas.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ That depends entirely on what you draw. A wavy line produces flowing undulations
 
 The brightness rule still applies: your strokes cluster densely in dark areas and space out in light areas. The weight of each stroke instance may also vary with brightness, thickening in shadows and thinning in highlights. But the fundamental *shape* of the mark is yours.
 
----
+______________________________________________________________________
 
 ## When to Use Handmade
 
@@ -23,7 +23,7 @@ The brightness rule still applies: your strokes cluster densely in dark areas an
 - **Mixed organic/algorithmic compositions:** Handmade strokes for certain areas (hair, foliage) combined with algorithmic fills for others (skin, background).
 - **Total creative control:** When no algorithmic fill produces the exact look you want, draw it yourself.
 
----
+______________________________________________________________________
 
 ## The Three Modes
 
@@ -47,23 +47,23 @@ Your source strokes are duplicated and distributed to maintain even density acro
 
 Balanced is the most "automatic" mode. Draw one or a few strokes, switch to Balanced, and the software fills the image with brightness-modulated copies. This is the mode most similar to how other fills (Linear, Wave) work, except that the stroke shape is yours rather than algorithmic.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Mode** | Manual, Blend, or Balanced. Controls how strokes are distributed. | Manual for precise placement. Blend for brightness-driven morphing. Balanced for even distribution. |
-| **Interval** | Spacing between stroke instances in Balanced mode, in mm. (Not applicable to Manual mode.) | 1 mm for dense texture. 3 mm for visible individual marks. 6+ mm for sparse, prominent marks. |
-| **Angle** | Rotation applied to all distributed stroke instances. | 0° default. Match to the natural angle of your drawn strokes, or rotate for dynamic effect. |
-| **Stroke Thickness** | Brightness-to-weight mapping for distributed instances. | Linear for proportional brightness response. Thick for heavy shadows. |
-| **Image Threshold** | Histogram handles for brightness range. | Full range for complete tonal rendering. Narrow to restrict strokes to specific tonal regions. |
-| **Randomization** | Positional and rotational jitter applied to distributed instances. | 0% for precise tiling. 10--20% for organic scatter. 40%+ for loose, collaged arrangement. |
-| **Dynamic Color** | Distributed strokes sample source image colours at their positions. | Off for monochrome. On for colour-responsive distribution. |
-| **Smoothing** | Controls the smoothness of the path curves in your source strokes. | Depends on your input. Low to preserve sharp angles. High to smooth rough input. |
-| **Multiplier** | Scales overall instance size. | 1.0 default. Increase to enlarge copies of your stroke. Decrease to shrink them. |
+| Parameter            | What It Does                                                                               | Recommended Starting Values                                                                         |
+| -------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| **Mode**             | Manual, Blend, or Balanced. Controls how strokes are distributed.                          | Manual for precise placement. Blend for brightness-driven morphing. Balanced for even distribution. |
+| **Interval**         | Spacing between stroke instances in Balanced mode, in mm. (Not applicable to Manual mode.) | 1 mm for dense texture. 3 mm for visible individual marks. 6+ mm for sparse, prominent marks.       |
+| **Angle**            | Rotation applied to all distributed stroke instances.                                      | 0° default. Match to the natural angle of your drawn strokes, or rotate for dynamic effect.         |
+| **Stroke Thickness** | Brightness-to-weight mapping for distributed instances.                                    | Linear for proportional brightness response. Thick for heavy shadows.                               |
+| **Image Threshold**  | Histogram handles for brightness range.                                                    | Full range for complete tonal rendering. Narrow to restrict strokes to specific tonal regions.      |
+| **Randomization**    | Positional and rotational jitter applied to distributed instances.                         | 0% for precise tiling. 10--20% for organic scatter. 40%+ for loose, collaged arrangement.           |
+| **Dynamic Color**    | Distributed strokes sample source image colours at their positions.                        | Off for monochrome. On for colour-responsive distribution.                                          |
+| **Smoothing**        | Controls the smoothness of the path curves in your source strokes.                         | Depends on your input. Low to preserve sharp angles. High to smooth rough input.                    |
+| **Multiplier**       | Scales overall instance size.                                                              | 1.0 default. Increase to enlarge copies of your stroke. Decrease to shrink them.                    |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Draw a Wavy Stroke, Fill the Image
 
@@ -112,7 +112,7 @@ If the texture feels too uniform, increase Randomization. If it feels too chaoti
 
 Not happy with your stroke? Draw another one. In Balanced mode, the fill regenerates using your latest input. Iterate: draw, evaluate, draw again. The feedback loop is fast.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -133,9 +133,9 @@ The portrait is built from hundreds of calligraphic marks, each one carrying you
 Instead of drawing on the canvas, import an SVG element:
 
 1. Create a decorative motif in Illustrator, Affinity Designer, or Inkscape: a leaf, a star, a geometric tessellation unit.
-2. Save as SVG.
-3. In Vexy Lines, with a Handmade fill selected, import the SVG as your source stroke.
-4. Switch to Balanced mode.
+1. Save as SVG.
+1. In Vexy Lines, with a Handmade fill selected, import the SVG as your source stroke.
+1. Switch to Balanced mode.
 
 The imported motif distributes across the image, sized and weighted by brightness. A leaf motif on a landscape creates a "painting made of leaves" effect. A geometric pattern on an abstract composition creates mathematical texture with imported precision.
 
@@ -159,7 +159,7 @@ Draw three to five different strokes: a straight line, a wave, a zigzag, a spira
 - **Randomization:** 20--30% for each stroke to have slightly different placement and rotation.
 - **Interval:** 1.5 mm.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -170,6 +170,6 @@ Draw three to five different strokes: a straight line, a wave, a zigzag, a spira
 - **Handmade + mask = localised texture.** Draw a specific stroke for a specific area. Hair gets a loose, flowing Handmade stroke. Skin gets [Linear](202-linear.md). Background gets [Halftone](207-halftone.md). Handmade is most powerful when used selectively, providing custom texture where algorithmic fills fall short.
 - **Experiment with unexpected imported SVGs.** A company logo. A letter of the alphabet. A leaf outline. A gear icon. The Balanced distribution algorithm treats any shape as a repeatable mark. The creative possibilities are limited only by what you can draw or import.
 
----
+______________________________________________________________________
 
 *Previous: [Text: Painting with Letters](212-text.md) | Next: [Combining Fills: The Art of the Stack](214-combining-fills.md)*

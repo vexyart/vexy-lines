@@ -15,13 +15,13 @@ from vexy_lines_api import (
 )
 ```
 
-| Function | Purpose |
-|---|---|
-| `extract_style(path)` | Parse a `.lines` file into a `Style` |
+| Function                                           | Purpose                                              |
+| -------------------------------------------------- | ---------------------------------------------------- |
+| `extract_style(path)`                              | Parse a `.lines` file into a `Style`                 |
 | `apply_style(client, style, source_image, dpi=72)` | Apply a style to an image through MCP and return SVG |
-| `interpolate_style(a, b, t)` | Blend two compatible `Style` objects |
-| `styles_compatible(a, b)` | Check whether two styles have matching structure |
-| `interpolate_lines(start, end, output, t)` | Write one offline intermediate `.lines` file |
+| `interpolate_style(a, b, t)`                       | Blend two compatible `Style` objects                 |
+| `styles_compatible(a, b)`                          | Check whether two styles have matching structure     |
+| `interpolate_lines(start, end, output, t)`         | Write one offline intermediate `.lines` file         |
 
 ## Apply A Style To An Image
 

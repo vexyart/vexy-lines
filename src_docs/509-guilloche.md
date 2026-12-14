@@ -4,7 +4,7 @@ Before software, guilloche patterns were cut by rose engine lathes: mechanical d
 
 Vexy Lines includes a Guilloche plugin that generates these ornamental patterns algorithmically. The lathes weighed hundreds of kilograms. The plugin weighs a few megabytes. The output follows the same geometry.
 
----
+______________________________________________________________________
 
 ## What the Guilloche Plugin Produces
 
@@ -30,7 +30,7 @@ A stripe is a filled band: not individual lines, but a solid or near-solid regio
 
 Components are the decorative elements placed at intersections, corners, or focal points: rosettes, medallions, corner ornaments, and geometric motifs. You can build them from the same wavy-line parameters as ribbons but arranged in circular or radial patterns.
 
----
+______________________________________________________________________
 
 ## Certificate Border: A Complete Recipe
 
@@ -97,7 +97,7 @@ For an anti-counterfeiting background texture, add a very subtle ribbon pattern 
 
 This background pattern is nearly invisible in normal viewing but becomes apparent when photocopied (the copier either drops it or moirés it, and both indicate reproduction).
 
----
+______________________________________________________________________
 
 ## Security Features
 
@@ -105,29 +105,29 @@ Guilloche patterns on banknotes and official documents serve as anti-counterfeit
 
 1. **Complexity.** The interlocking wave patterns are extremely difficult to reproduce by hand or with standard design software. Each parameter combination produces a unique pattern: changing the frequency by 0.1 creates a visibly different design.
 
-2. **Line precision.** The lines within a ribbon must keep perfectly even spacing along their entire length. Any variation reveals a forgery.
+1. **Line precision.** The lines within a ribbon must keep perfectly even spacing along their entire length. Any variation reveals a forgery.
 
-3. **Overlap weaving.** When two ribbons cross, one passes in front of the other. Getting this overlap correct requires exact phase alignment. The Guilloche plugin handles this automatically; a forger must reproduce it manually.
+1. **Overlap weaving.** When two ribbons cross, one passes in front of the other. Getting this overlap correct requires exact phase alignment. The Guilloche plugin handles this automatically; a forger must reproduce it manually.
 
-4. **Micro-text integration.** Ribbons can contain micro-text, words readable only under magnification, woven into the wave pattern. The Vexy Lines Text fill can approximate this when combined with guilloche ribbons.
+1. **Micro-text integration.** Ribbons can contain micro-text, words readable only under magnification, woven into the wave pattern. The Vexy Lines Text fill can approximate this when combined with guilloche ribbons.
 
----
+______________________________________________________________________
 
 ## Parameter Combinations for Banknote Aesthetics
 
 The difference between "decorative border" and "this looks like it belongs on money" is specific parameter ranges:
 
-| Element | Amplitude | Frequency | Line Count | Colour |
-|---------|-----------|-----------|------------|--------|
-| Primary ribbon | 6–10 mm | 10–15 waves/100 mm | 15–25 | Dark (navy, dark green, deep brown) |
-| Secondary ribbon | 3–6 mm | 15–25 waves/100 mm | 8–15 | Medium tone of the primary |
-| Background wash | 1–3 mm | 25–40 waves/100 mm | 5–10 | 5–15% tint of the primary |
-| Rosette | — | — | 30–50 radial lines | Match primary |
-| Fine detail ribbon | 2–4 mm | 30–50 waves/100 mm | 20–30 | Darkest value in the palette |
+| Element            | Amplitude | Frequency          | Line Count         | Colour                              |
+| ------------------ | --------- | ------------------ | ------------------ | ----------------------------------- |
+| Primary ribbon     | 6–10 mm   | 10–15 waves/100 mm | 15–25              | Dark (navy, dark green, deep brown) |
+| Secondary ribbon   | 3–6 mm    | 15–25 waves/100 mm | 8–15               | Medium tone of the primary          |
+| Background wash    | 1–3 mm    | 25–40 waves/100 mm | 5–10               | 5–15% tint of the primary           |
+| Rosette            | —         | —                  | 30–50 radial lines | Match primary                       |
+| Fine detail ribbon | 2–4 mm    | 30–50 waves/100 mm | 20–30              | Darkest value in the palette        |
 
 The key insight: **more lines per ribbon and higher frequency create the "money" look.** Twenty-five parallel wavy lines at high frequency produce the dense, almost hypnotic quality of banknote engraving. Ten lines at low frequency look more like a decorative border: pleasant, but not security-grade.
 
----
+______________________________________________________________________
 
 ## Overlap: Weaving Ribbons
 
@@ -136,20 +136,20 @@ When two ribbons cross, the visual question is: which one is in front? The Guill
 ### Basic Weave
 
 1. Create Ribbon A running horizontally.
-2. Create Ribbon B running diagonally across Ribbon A.
-3. At the intersection, set Ribbon A to pass in front (its lines render on top, and Ribbon B's lines are hidden behind).
+1. Create Ribbon B running diagonally across Ribbon A.
+1. At the intersection, set Ribbon A to pass in front (its lines render on top, and Ribbon B's lines are hidden behind).
 
 ### Alternating Weave
 
 For a more complex effect, with Ribbon A in front at the first crossing and Ribbon B in front at the second:
 
 1. Split each ribbon into segments at each crossing point.
-2. Alternate which ribbon is on top at each crossing.
-3. The result is a genuine over-under weave, like woven fabric.
+1. Alternate which ribbon is on top at each crossing.
+1. The result is a genuine over-under weave, like woven fabric.
 
 The plugin can automate alternating weaves for ribbons that cross multiple times. The ribbons appear to thread through each other, which reads as three-dimensional.
 
----
+______________________________________________________________________
 
 ## Combining Guilloche with Standard Fills
 
@@ -167,7 +167,7 @@ The guilloche plugin generates vector paths just like any fill. They stack, mask
 - Text fill with the awardee's name (standard)
 - Guilloche background wash (plugin)
 
----
+______________________________________________________________________
 
 ## Historical Context
 
@@ -179,16 +179,16 @@ Today, computerised guilloche has largely replaced mechanical lathes, but the ae
 
 That said: if you design a certificate border in Vexy Lines, don't be surprised when people assume it came from professional security-printing software.
 
----
+______________________________________________________________________
 
 ## Export for Guilloche
 
-| Destination | Format | Key Settings |
-|-------------|--------|-------------|
-| Print (certificates, awards) | PDF | High smoothing (90+), spot colours if required |
-| Further editing | SVG | Preserves all paths for manipulation in Illustrator/Affinity |
-| Embossing / foil stamp | SVG with single colour | Convert to outlines for die-cutting |
-| Web display | PNG at 300 DPI | Transparent background if layering over other content |
+| Destination                  | Format                 | Key Settings                                                 |
+| ---------------------------- | ---------------------- | ------------------------------------------------------------ |
+| Print (certificates, awards) | PDF                    | High smoothing (90+), spot colours if required               |
+| Further editing              | SVG                    | Preserves all paths for manipulation in Illustrator/Affinity |
+| Embossing / foil stamp       | SVG with single colour | Convert to outlines for die-cutting                          |
+| Web display                  | PNG at 300 DPI         | Transparent background if layering over other content        |
 
 **Smoothing: set to maximum (90–100).** Guilloche patterns demand perfectly smooth curves. Any angular artefact in a wave pattern is immediately visible because the pattern's regularity makes irregularities obvious.
 

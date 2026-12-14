@@ -64,13 +64,13 @@ JPEG doesn't support transparency: empty areas export as white (or whatever your
 
 ## Export Formats Comparison
 
-| Format | Type | Transparency | Scalable | Editable | Best For |
-|--------|------|-------------|----------|----------|----------|
-| **SVG** | Vector | Yes | Yes | Yes | Web, design apps, general use |
-| **PDF** | Vector | Yes | Yes | Limited | Print, sharing, archival |
-| **EPS** | Vector | No | Yes | Yes | Legacy print |
-| **PNG** | Raster | Yes | No | No | Web, social media, compositing |
-| **JPEG** | Raster | No | No | No | Web, email, small file size |
+| Format   | Type   | Transparency | Scalable | Editable | Best For                       |
+| -------- | ------ | ------------ | -------- | -------- | ------------------------------ |
+| **SVG**  | Vector | Yes          | Yes      | Yes      | Web, design apps, general use  |
+| **PDF**  | Vector | Yes          | Yes      | Limited  | Print, sharing, archival       |
+| **EPS**  | Vector | No           | Yes      | Yes      | Legacy print                   |
+| **PNG**  | Raster | Yes          | No       | No       | Web, social media, compositing |
+| **JPEG** | Raster | No           | No       | No       | Web, email, small file size    |
 
 ## Exporting Layers Separately
 
@@ -91,9 +91,9 @@ To export a group: hide everything outside the group, then export. All visible l
 This is the fastest path from Vexy Lines to another design application.
 
 1. Select the layers you want to copy (or ensure the right layers are visible).
-2. Press **Cmd+C** (macOS) / **Ctrl+C** (Windows).
-3. Switch to Illustrator, Affinity Designer, or another application.
-4. Press **Cmd+V** / **Ctrl+V** to paste.
+1. Press **Cmd+C** (macOS) / **Ctrl+C** (Windows).
+1. Switch to Illustrator, Affinity Designer, or another application.
+1. Press **Cmd+V** / **Ctrl+V** to paste.
 
 The clipboard contains vector data. Pasted strokes arrive as editable vector paths in the destination application. You can then edit individual strokes, apply different styles, or integrate them into a larger composition.
 
@@ -108,11 +108,11 @@ Vexy Lines is well suited to screen printing because each fill layer is already 
 **Basic separation workflow:**
 
 1. Create your document with multiple fill layers, each in a different colour.
-2. For each layer:
+1. For each layer:
    a. Hide all other layers.
    b. Export as SVG.
    c. Name the file by its colour: `portrait-black.svg`, `portrait-red.svg`, etc.
-3. Send the set of SVGs to your screen printer. Each file is one plate.
+1. Send the set of SVGs to your screen printer. Each file is one plate.
 
 For more elaborate separation, including halftone screens, registration marks, and overprint simulation, see Part 5 of this manual.
 

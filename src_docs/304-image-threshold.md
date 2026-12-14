@@ -44,9 +44,9 @@ This is one of the most useful techniques in Vexy Lines, and it relies entirely 
 
 1. **Fill 1: Shadows.** Linear fill, Angle 0°, Interval 0.8 mm, Thickness Max 2.0 mm. Threshold: left 0, right 85. Black colour. This fill produces dense, heavy horizontal lines in the darkest regions.
 
-2. **Fill 2: Midtones.** Linear fill, Angle 45°, Interval 1.2 mm, Thickness Max 1.0 mm. Threshold: left 85, right 170. Dark grey colour (#444444). Diagonal lines of moderate weight fill the midtone areas without competing with the shadow fill.
+1. **Fill 2: Midtones.** Linear fill, Angle 45°, Interval 1.2 mm, Thickness Max 1.0 mm. Threshold: left 85, right 170. Dark grey colour (#444444). Diagonal lines of moderate weight fill the midtone areas without competing with the shadow fill.
 
-3. **Fill 3: Highlights.** Linear fill, Angle 90°, Interval 2.0 mm, Thickness Max 0.4 mm. Threshold: left 170, right 255. Light grey colour (#999999). Faint vertical lines provide a whisper of texture in the brightest zones.
+1. **Fill 3: Highlights.** Linear fill, Angle 90°, Interval 2.0 mm, Thickness Max 0.4 mm. Threshold: left 170, right 255. Light grey colour (#999999). Faint vertical lines provide a whisper of texture in the brightest zones.
 
 The result is a trichromatic engraving where shadows, midtones, and highlights are rendered by separate fills at different angles, weights, and densities. Each fill does one job. The composite reads as a rich, layered image with the depth of a 19th-century steel engraving.
 
@@ -92,11 +92,11 @@ When [Dynamic Colour](302-colour.md) is enabled, the threshold determines not ju
 ## Step-by-Step: Setting Threshold for a High-Contrast Portrait
 
 1. Add a Linear fill. Leave threshold at the full 0–255 range initially.
-2. Look at the histogram. A high-contrast portrait will show a bimodal distribution: peaks near the dark end and near the bright end, with a dip in between.
-3. Identify the shadow peak. Drag the left handle to just before the peak begins, perhaps position 10–15. This trims the deepest crushed blacks, which often contain sensor noise rather than image detail.
-4. Identify the highlight peak. Drag the right handle to just after the peak ends, perhaps position 230–240. This removes the blown-out highlights, which contain no useful detail.
-5. Check the canvas. Strokes should now cover the meaningful tonal range without wasting effort on pure-black noise or pure-white blowout.
-6. Decide whether to split. If the midtone dip is deep, consider splitting into two fills, one for shadows (0–120) and one for midtones/highlights (120–240), with different angles or fill types.
+1. Look at the histogram. A high-contrast portrait will show a bimodal distribution: peaks near the dark end and near the bright end, with a dip in between.
+1. Identify the shadow peak. Drag the left handle to just before the peak begins, perhaps position 10–15. This trims the deepest crushed blacks, which often contain sensor noise rather than image detail.
+1. Identify the highlight peak. Drag the right handle to just after the peak ends, perhaps position 230–240. This removes the blown-out highlights, which contain no useful detail.
+1. Check the canvas. Strokes should now cover the meaningful tonal range without wasting effort on pure-black noise or pure-white blowout.
+1. Decide whether to split. If the midtone dip is deep, consider splitting into two fills, one for shadows (0–120) and one for midtones/highlights (120–240), with different angles or fill types.
 
 ## Further Reading
 

@@ -7,8 +7,8 @@ Flat vector strokes live in two dimensions. Emboss lifts them into the illusion 
 The bas-relief effect works by tripling each stroke:
 
 1. **The original stroke** remains at its calculated position, drawn in the fill's assigned colour.
-2. **A highlight stroke** is offset in the direction of the simulated light source, drawn in a lighter value.
-3. **A shadow stroke** is offset in the opposite direction, drawn in a darker value.
+1. **A highlight stroke** is offset in the direction of the simulated light source, drawn in a lighter value.
+1. **A shadow stroke** is offset in the opposite direction, drawn in a darker value.
 
 The eye reads the light-dark pair as evidence of a raised surface catching directional light. The stronger the offset and the greater the value contrast, the deeper the apparent relief.
 
@@ -26,12 +26,12 @@ A simple toggle. Off by default. Turn it on to activate the effect for the selec
 
 Controls the apparent depth of the relief: the distance between the highlight and shadow offset strokes. At 0, the offsets are negligible and the effect is invisible. At 100, the offsets are at their maximum, producing a dramatically sculpted appearance.
 
-| Rise Value | Apparent Depth | Best For |
-|------------|---------------|----------|
-| 5–15 | Subtle. A hint of dimension, like lightly pressed paper. | Elegant stationery, background texture, fine engraving with depth |
-| 20–40 | Moderate. Clearly three-dimensional but not overwhelming. | Coin and medal effects, architectural ornament, classical portraits |
-| 50–70 | Strong. The relief dominates the visual impression. | Dramatic bas-relief panels, bold decorative work |
-| 80–100 | Extreme. The offsets are wide enough to interfere with adjacent strokes. | Experimental, abstract, or when the emboss effect itself is the subject |
+| Rise Value | Apparent Depth                                                           | Best For                                                                |
+| ---------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| 5–15       | Subtle. A hint of dimension, like lightly pressed paper.                 | Elegant stationery, background texture, fine engraving with depth       |
+| 20–40      | Moderate. Clearly three-dimensional but not overwhelming.                | Coin and medal effects, architectural ornament, classical portraits     |
+| 50–70      | Strong. The relief dominates the visual impression.                      | Dramatic bas-relief panels, bold decorative work                        |
+| 80–100     | Extreme. The offsets are wide enough to interfere with adjacent strokes. | Experimental, abstract, or when the emboss effect itself is the subject |
 
 ### Smoothness (bsrf_smoothness): 0–100
 
@@ -39,12 +39,12 @@ Controls how gradually the highlight and shadow strokes transition from their of
 
 Low smoothness produces a chiselled, hard-edged look, like a stamp cut into metal. High smoothness produces a pillowed, inflated look, like a surface pressed into soft leather.
 
-| Smoothness | Character |
-|------------|-----------|
-| 0–20 | Sharp, mechanical. Each stroke's highlight and shadow follow its contours precisely. |
-| 30–50 | Moderate softening. Corners are rounded but the stroke's shape is preserved. |
-| 60–80 | Smooth, organic. The relief looks molded rather than carved. |
-| 90–100 | Very soft. The offset strokes become gentle undulations that barely follow the original path. |
+| Smoothness | Character                                                                                     |
+| ---------- | --------------------------------------------------------------------------------------------- |
+| 0–20       | Sharp, mechanical. Each stroke's highlight and shadow follow its contours precisely.          |
+| 30–50      | Moderate softening. Corners are rounded but the stroke's shape is preserved.                  |
+| 60–80      | Smooth, organic. The relief looks molded rather than carved.                                  |
+| 90–100     | Very soft. The offset strokes become gentle undulations that barely follow the original path. |
 
 ### Random (bsrf_random): 0–100
 
@@ -52,12 +52,12 @@ Adds irregularity to the offset direction and distance. At 0, every stroke's hig
 
 This is the parameter that prevents embossed fills from looking like a Photoshop filter applied uniformly. A random value of 10–20 introduces the kind of variation you see in actual hammered metalwork, where the craftsman's hand varied the depth from stroke to stroke.
 
-| Random | Character |
-|--------|-----------|
-| 0 | Uniform. Every stroke has identical relief. Clean and mechanical. |
-| 5–15 | Slight variation. The relief looks hand-crafted but controlled. |
-| 20–40 | Noticeable variation. Some strokes are more raised than others. Artisanal quality. |
-| 50+ | Rough, uneven. The surface looks weathered or crudely worked. |
+| Random | Character                                                                          |
+| ------ | ---------------------------------------------------------------------------------- |
+| 0      | Uniform. Every stroke has identical relief. Clean and mechanical.                  |
+| 5–15   | Slight variation. The relief looks hand-crafted but controlled.                    |
+| 20–40  | Noticeable variation. Some strokes are more raised than others. Artisanal quality. |
+| 50+    | Rough, uneven. The surface looks weathered or crudely worked.                      |
 
 ## Subjects That Work
 
@@ -118,14 +118,14 @@ The total visual width of an embossed stroke is approximately: original thicknes
 ## Step-by-Step: Classical Coin Portrait
 
 1. Open a high-contrast portrait photo. Dramatic side lighting works best.
-2. Add a Circular fill. Set the Center to the middle of the face.
-3. Set Interval to 1.2 mm, Thickness Linear mode, Min 0.1 mm, Max 1.0 mm.
-4. Set Colour to a warm bronze tone: #8B6914.
-5. Narrow the [Image Threshold](304-image-threshold.md) to 10–230, trimming the extremes.
-6. Enable Emboss. Set Rise to 30, Smoothness to 40, Random to 10.
-7. Refresh the fill. The concentric rings should now appear to rise from the surface, with the face's features (nose, brow, chin) projecting forward.
-8. Adjust Rise up or down to taste. If the highlight and shadow strokes are interfering with each other, widen Interval to 1.5 mm.
-9. For a more weathered look, increase Random to 25. For a more polished look, decrease it to 0.
+1. Add a Circular fill. Set the Center to the middle of the face.
+1. Set Interval to 1.2 mm, Thickness Linear mode, Min 0.1 mm, Max 1.0 mm.
+1. Set Colour to a warm bronze tone: #8B6914.
+1. Narrow the [Image Threshold](304-image-threshold.md) to 10–230, trimming the extremes.
+1. Enable Emboss. Set Rise to 30, Smoothness to 40, Random to 10.
+1. Refresh the fill. The concentric rings should now appear to rise from the surface, with the face's features (nose, brow, chin) projecting forward.
+1. Adjust Rise up or down to taste. If the highlight and shadow strokes are interfering with each other, widen Interval to 1.5 mm.
+1. For a more weathered look, increase Random to 25. For a more polished look, decrease it to 0.
 
 ## Combining Emboss with Other Effects
 

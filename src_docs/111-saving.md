@@ -21,14 +21,15 @@ Because source images are embedded as base64 data (which is roughly 33% larger t
 
 Typical file sizes:
 
-| Document Complexity | Approximate .lines Size |
-|--------------------|------------------------|
-| Simple (one source image, few fills) | 5–20 MB |
-| Medium (one source image, 10–15 fills with masks) | 20–50 MB |
-| Complex (multiple source images, many fills, detailed masks) | 50–200 MB |
-| Very complex (high-resolution sources, dozens of fills) | 200 MB+ |
+| Document Complexity                                          | Approximate .lines Size |
+| ------------------------------------------------------------ | ----------------------- |
+| Simple (one source image, few fills)                         | 5–20 MB                 |
+| Medium (one source image, 10–15 fills with masks)            | 20–50 MB                |
+| Complex (multiple source images, many fills, detailed masks) | 50–200 MB               |
+| Very complex (high-resolution sources, dozens of fills)      | 200 MB+                 |
 
 If file size becomes a concern:
+
 - **Reduce source image resolution** before importing. Vexy Lines doesn't need a 50-megapixel photo: a 3000-pixel-wide image provides plenty of detail for most projects.
 - **Remove unused source images** from groups that no longer need them.
 - **Avoid unnecessarily high-resolution mask painting.** A mask that's 90% solid white with a small painted region doesn't need to be painted at maximum zoom.
@@ -60,10 +61,10 @@ The `.~lines` backup contains the previous saved state of your document: the ver
 **To recover from a backup:**
 
 1. Close the current document (or quit Vexy Lines).
-2. In Finder (macOS) or File Explorer (Windows), navigate to your document's directory.
-3. The `.~lines` file may be hidden (files starting with `.` or `~` are sometimes hidden by default). Show hidden files if necessary.
-4. Rename the `.~lines` file to give it a `.lines` extension. For example, rename `portrait.~lines` to `portrait-recovered.lines`.
-5. Open the renamed file in Vexy Lines.
+1. In Finder (macOS) or File Explorer (Windows), navigate to your document's directory.
+1. The `.~lines` file may be hidden (files starting with `.` or `~` are sometimes hidden by default). Show hidden files if necessary.
+1. Rename the `.~lines` file to give it a `.lines` extension. For example, rename `portrait.~lines` to `portrait-recovered.lines`.
+1. Open the renamed file in Vexy Lines.
 
 **Important:** The `.~lines` backup is overwritten each time you save. It contains only the *previous* save state, not a full history. If you save twice in quick succession, the backup reflects the state before the first save, not the state before the second.
 
@@ -156,14 +157,14 @@ This structure keeps everything findable and separates works-in-progress from fi
 
 ## Recovery Scenarios
 
-| Situation | Solution |
-|-----------|----------|
-| Changed a parameter and hate it | **Cmd+Z** / **Ctrl+Z** to undo |
-| Saved over a version you wanted to keep | Check the `.~lines` backup file |
-| Application crashed before saving | Check Auto Save: the document may have been saved recently |
-| Deleted a layer by accident | **Cmd+Z** to undo (if same session) |
-| Need to return to a much earlier state | Restore from a versioned copy or cloud service history |
-| .lines file won't open (corrupt) | Try the `.~lines` backup. If that fails, contact support. |
+| Situation                               | Solution                                                   |
+| --------------------------------------- | ---------------------------------------------------------- |
+| Changed a parameter and hate it         | **Cmd+Z** / **Ctrl+Z** to undo                             |
+| Saved over a version you wanted to keep | Check the `.~lines` backup file                            |
+| Application crashed before saving       | Check Auto Save: the document may have been saved recently |
+| Deleted a layer by accident             | **Cmd+Z** to undo (if same session)                        |
+| Need to return to a much earlier state  | Restore from a versioned copy or cloud service history     |
+| .lines file won't open (corrupt)        | Try the `.~lines` backup. If that fails, contact support.  |
 
 ## The Golden Rule
 

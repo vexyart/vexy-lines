@@ -6,32 +6,32 @@ You could rebuild those seven layers from memory for each image. Or you could sa
 
 A **style** in Vexy Lines is the complete set of fill layers, parameters, masks, and groups in a .lines document: everything except the source image. Swap the source image and Vexy Lines reinterprets the new photograph through the same fill recipe. This is style transfer, and it's how you turn a one-off experiment into a repeatable tool.
 
----
+______________________________________________________________________
 
 ## What a Style Contains
 
 When you save a .lines file, it stores:
 
-| Element | Stored | Transferred |
-|---------|--------|------------|
-| Fill layers (type, parameters) | Yes | Yes |
-| Layer order | Yes | Yes |
-| Masks | Yes | Yes (but may need adjustment for different compositions) |
-| Groups and nesting | Yes | Yes |
-| Mesh warping | Yes | Yes |
-| Clone relationships | Yes | Yes |
-| Source image | Yes | Replaced during transfer |
-| Canvas size | Yes | Adjusted to match new source |
+| Element                        | Stored | Transferred                                              |
+| ------------------------------ | ------ | -------------------------------------------------------- |
+| Fill layers (type, parameters) | Yes    | Yes                                                      |
+| Layer order                    | Yes    | Yes                                                      |
+| Masks                          | Yes    | Yes (but may need adjustment for different compositions) |
+| Groups and nesting             | Yes    | Yes                                                      |
+| Mesh warping                   | Yes    | Yes                                                      |
+| Clone relationships            | Yes    | Yes                                                      |
+| Source image                   | Yes    | Replaced during transfer                                 |
+| Canvas size                    | Yes    | Adjusted to match new source                             |
 
 The source image is the only element that changes during style transfer. Everything else, the fill recipe, stays intact.
 
----
+______________________________________________________________________
 
 ## Saving a Style Template
 
 1. Build your composition on any source image. Get every parameter exactly right.
-2. **File > Save As** with a descriptive name: `portrait-engraving-crosshatch.lines`, `landscape-atmospheric-depth.lines`, `pop-art-halftone-bold.lines`.
-3. Store the file in a dedicated folder: `~/Vexy Styles/` or whatever naming convention you prefer.
+1. **File > Save As** with a descriptive name: `portrait-engraving-crosshatch.lines`, `landscape-atmospheric-depth.lines`, `pop-art-halftone-bold.lines`.
+1. Store the file in a dedicated folder: `~/Vexy Styles/` or whatever naming convention you prefer.
 
 That's it. The .lines file *is* the style template. There is no separate "style format": the document itself carries all the information.
 
@@ -76,21 +76,21 @@ Examples:
     └── screenprint-3color-cmyk.lines
 ```
 
----
+______________________________________________________________________
 
 ## Style Transfer: The Manual Method
 
 The simplest way to apply a saved style to a new image:
 
 1. **Open the style template** (.lines file).
-2. **Replace the source image.** Drag your new photo onto the canvas (or use File > Replace Source Image). The fills immediately recalculate against the new photo's brightness data.
-3. **Adjust masks.** The masks from the template were shaped for the original photo. If the new photo has a different composition (subject in a different position, different framing), you'll need to repaint or adjust the masks.
-4. **Fine-tune thresholds.** Different photos have different tonal distributions. A template built on a high-contrast portrait may need threshold adjustments on a low-contrast portrait.
-5. **Save As** with a new name (to preserve the template).
+1. **Replace the source image.** Drag your new photo onto the canvas (or use File > Replace Source Image). The fills immediately recalculate against the new photo's brightness data.
+1. **Adjust masks.** The masks from the template were shaped for the original photo. If the new photo has a different composition (subject in a different position, different framing), you'll need to repaint or adjust the masks.
+1. **Fine-tune thresholds.** Different photos have different tonal distributions. A template built on a high-contrast portrait may need threshold adjustments on a low-contrast portrait.
+1. **Save As** with a new name (to preserve the template).
 
 This takes 2–10 minutes per image depending on how much mask and threshold adjustment is needed.
 
----
+______________________________________________________________________
 
 ## Style Transfer: The SDK/CLI Method
 
@@ -120,7 +120,7 @@ vexy-lines-cli export ./results --format svg --output ./svgs
 
 All `.lines` files in the results directory export to SVG. The export command accepts either one `.lines` file or a directory and uses `--output` for the destination file or directory.
 
----
+______________________________________________________________________
 
 ## Style Interpolation
 
@@ -144,7 +144,7 @@ The interpolation blends **numeric parameters**: intervals, angles, thresholds, 
 
 - **Animation.** For video style transfer, interpolate across frames to create evolving visual textures. The style shifts gradually over time. See the video documentation for details.
 
----
+______________________________________________________________________
 
 ## Your First Five Styles
 
@@ -170,7 +170,7 @@ Linear at 0° and 90° with zero randomization + Trace outlines at max smoothing
 
 Scribble background + Handmade detail + Fractal midlayer. The all-organic style: no straight lines, no grid patterns, no mechanical precision. Works for natural subjects, abstracts, and textures.
 
----
+______________________________________________________________________
 
 ## Sharing Styles
 
@@ -182,7 +182,7 @@ A .lines file is a complete, self-contained style. To share:
 
 The only dependency is Vexy Lines itself. No plugins, no fonts, no external resources: everything is in the .lines file.
 
----
+______________________________________________________________________
 
 ## Maintaining a Library
 
@@ -193,17 +193,17 @@ As your library grows past twenty or thirty styles, maintenance matters:
 - **Add notes.** Keep a text file (`style-notes.md`) alongside your library with one-line descriptions: "Classic engraving for high-contrast portraits, 6 layers, works best with faces lit from upper-left."
 - **Test on diverse images.** A style built on one portrait may not work on all portraits. Test each template on at least 3–5 different source images before considering it "library-ready."
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | How |
-|--------|-----|
-| Save style | File > Save As (the .lines file *is* the style) |
-| Apply style manually | Open template, replace source image, adjust masks, Save As |
-| Apply style via CLI | `vexy-lines-cli style-transfer --style template.lines --images photo.jpg --output-dir ./results` |
-| Batch apply | `vexy-lines-cli style-transfer --style template.lines --input-dir ./photos --output-dir ./results` |
-| Interpolate styles | `vexy-lines-cli style-transfer --style a.lines --end-style b.lines --input-dir ./frames --output-dir ./results` |
-| Export .lines files | `vexy-lines-cli export ./results --format svg --output ./svgs` |
+| Action               | How                                                                                                             |
+| -------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Save style           | File > Save As (the .lines file *is* the style)                                                                 |
+| Apply style manually | Open template, replace source image, adjust masks, Save As                                                      |
+| Apply style via CLI  | `vexy-lines-cli style-transfer --style template.lines --images photo.jpg --output-dir ./results`                |
+| Batch apply          | `vexy-lines-cli style-transfer --style template.lines --input-dir ./photos --output-dir ./results`              |
+| Interpolate styles   | `vexy-lines-cli style-transfer --style a.lines --end-style b.lines --input-dir ./frames --output-dir ./results` |
+| Export .lines files  | `vexy-lines-cli export ./results --format svg --output ./svgs`                                                  |
 
 *Next: [Preparing Files for Print](511-print-preparation.md)*

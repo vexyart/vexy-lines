@@ -37,6 +37,7 @@ Good names cost five seconds and save five minutes of clicking through layers to
 Click the **eye icon** next to a layer to hide it without deleting it. The fill vanishes from the canvas but all its settings (parameters, mask, everything) remain intact. Click the eye again to bring it back.
 
 Use visibility toggles to:
+
 - Compare the document with and without a specific fill.
 - Temporarily hide complex layers while working on simpler ones (this also speeds up rendering).
 - Preview what the export will look like without certain fills.
@@ -92,9 +93,9 @@ Right-click a group in the Layers Panel and look for the source image option (th
 Source images follow an inheritance chain:
 
 1. A fill first looks at its parent group for a source image.
-2. If the parent group doesn't have one, it looks at the grandparent group.
-3. This continues up the hierarchy until it either finds a group with a source image or reaches the document root.
-4. The document root's source image is the one you loaded when you created the document.
+1. If the parent group doesn't have one, it looks at the grandparent group.
+1. This continues up the hierarchy until it either finds a group with a source image or reaches the document root.
+1. The document root's source image is the one you loaded when you created the document.
 
 This means: set a source image at the document level, and everything inherits it. Override at the group level, and only that group's contents change. Override at a nested group level, and only that nested group changes. It's a clean, predictable system.
 
@@ -142,6 +143,7 @@ Shift-click to select a range of layers. Cmd-click (macOS) / Ctrl-click (Windows
 ### Strategy 1: By Subject
 
 Group layers by what they depict:
+
 - "Face" group: all fills covering the face
 - "Hair" group: fills covering the hair
 - "Background" group: fills covering the background
@@ -151,6 +153,7 @@ This is intuitive for figurative work and makes per-group source images easy to 
 ### Strategy 2: By Fill Type
 
 Group layers by technique:
+
 - "Engraving" group: all Linear fills
 - "Textures" group: Scribble and Fractal fills
 - "Accents" group: Halftone and Radial fills
@@ -160,6 +163,7 @@ This is useful when you want to toggle an entire technique on and off to see its
 ### Strategy 3: By Stage
 
 Group layers by refinement stage:
+
 - "Base tones" group: the first rough fills
 - "Detail" group: finer fills added later
 - "Experimental" group: fills you're trying out (hide this group to see the "safe" version)
@@ -179,6 +183,7 @@ If you want a convention:
 ```
 
 Examples:
+
 - "Face — Linear fine 0.5mm"
 - "Face — Linear crosshatch 90°"
 - "Background — Halftone dots"

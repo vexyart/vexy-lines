@@ -1,4 +1,3 @@
-
 [Vexy Lines for Mac & Windows](https://vexy.art/lines/) | [Download](https://www.vexy.art/lines/#buy) | [Buy](https://www.vexy.art/lines/#buy) | [Batch GUI](https://vexy.dev/vexy-lines-run/) | [CLI/MCP](https://vexy.dev/vexy-lines-cli/) | [API](https://vexy.dev/vexy-lines-apy/) | [.lines format](https://vexy.dev/vexy-lines-py/)
 
 [![Vexy Lines](https://i.vexy.art/vl/websiteart/vexy-lines-hero-poster.png)](https://www.vexy.art/lines/)
@@ -25,15 +24,15 @@ Graphic designers, illustrators, printmakers, tattoo artists, laser-cutter opera
 
 ## What's inside
 
-| Part | Articles | What you'll learn |
-|------|----------|-------------------|
-| [Front Matter](001-toc.md) | 3 | Table of contents, one-page summary, introduction |
-| [Part 1: Getting Started](101-part1-tldr.md) | 12 | Install, workspace, first artwork, layers, export |
-| [Part 2: The Fill Parade](201-part2-tldr.md) | 14 | Every fill algorithm explained with walkthroughs |
-| [Part 3: Properties](301-part3-tldr.md) | 12 | Colour, thickness, threshold, interval, angle, emboss |
-| [Part 4: Composition](401-part4-tldr.md) | 10 | Masks, meshes, groups, layer ordering |
-| [Part 5: Workflows](501-part5-tldr.md) | 12 | Portraits, print, tattoo, laser, comics, guilloche |
-| [Part 6: Power Tools](601-part6-tldr.md) | 12 | CLI, Python SDK, MCP API, video, AI workflows |
+| Part                                         | Articles | What you'll learn                                     |
+| -------------------------------------------- | -------- | ----------------------------------------------------- |
+| [Front Matter](001-toc.md)                   | 3        | Table of contents, one-page summary, introduction     |
+| [Part 1: Getting Started](101-part1-tldr.md) | 12       | Install, workspace, first artwork, layers, export     |
+| [Part 2: The Fill Parade](201-part2-tldr.md) | 14       | Every fill algorithm explained with walkthroughs      |
+| [Part 3: Properties](301-part3-tldr.md)      | 12       | Colour, thickness, threshold, interval, angle, emboss |
+| [Part 4: Composition](401-part4-tldr.md)     | 10       | Masks, meshes, groups, layer ordering                 |
+| [Part 5: Workflows](501-part5-tldr.md)       | 12       | Portraits, print, tattoo, laser, comics, guilloche    |
+| [Part 6: Power Tools](601-part6-tldr.md)     | 12       | CLI, Python SDK, MCP API, video, AI workflows         |
 
 75 articles. ~120,000 words. Everything you need to make work people remember.
 

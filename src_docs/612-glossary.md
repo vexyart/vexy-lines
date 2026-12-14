@@ -2,7 +2,7 @@
 
 Every specialised term used in this manual, defined in one or two sentences, with a pointer to where you can learn more. If a slider label, a menu item, or a paragraph in this manual has ever made you pause, start here.
 
----
+______________________________________________________________________
 
 ## A
 
@@ -340,6 +340,6 @@ A compression algorithm used to compress the JPEG source image data inside `.lin
 **Zoom**
 Magnifying or shrinking the canvas view. **Z** zooms in, **X** zooms out, **Alt + scroll wheel** zooms continuously at the cursor. See [Zoom, Pan, and Navigate](104-navigating.md).
 
----
+______________________________________________________________________
 
 *Previous: [The .lines File Format](611-file-format.md) | Back to [Table of Contents](001-toc.md)*

@@ -7,52 +7,63 @@ A perfectly spaced grid of parallel lines is beautiful in its precision, and imm
 The Randomisation slider (0–100%) does not add random noise to the strokes themselves: it does not make straight lines wobbly. Instead, it displaces the position of each stroke element relative to its mathematically perfect grid position. The specific displacement depends on the fill type:
 
 ### Linear, Wave, Wireframe
+
 Vexy Lines shifts each line perpendicular to its direction. At 0%, all lines are evenly spaced. At 50%, each line is offset from its ideal position by up to half the interval distance, in either direction. Lines can bunch together or spread apart, but they remain parallel and straight (or sinusoidal, for Wave).
 
 ### Circular
+
 Each concentric ring is shifted radially: some rings move slightly inward, others slightly outward. The rings remain circular but their spacing becomes irregular, like ripples on water disturbed by a breeze.
 
 ### Spiral
+
 The spiral turn spacing becomes uneven. Some turns are tighter, others looser. The spiral remains continuous but gains an organic, hand-wound quality.
 
 ### Radial
+
 Each ray is shifted angularly from its ideal position. The sunburst pattern becomes irregular: more rays cluster on one side, gaps open on another. This fill also has its own **Random Distance** parameter (separate from the main Randomisation slider) that varies the length of each ray. More on that below.
 
 ### Halftone
+
 Each dot is shifted from its grid position. At low randomisation, the grid is slightly imperfect, like a letterpress impression on soft paper. At high randomisation, the grid dissolves into scattered dots, like spilled confetti.
 
 ### Trace
+
 Contour lines are displaced from their calculated positions. Light randomisation makes contour maps look hand-drawn. Heavy randomisation makes them look like they were traced during an earthquake.
 
 ### Scribble
+
 Scribble is already random by nature. The Randomisation slider amplifies the chaos. At 0%, the scribble follows a loosely defined pattern. At 100%, it is pure entropy.
 
 ### Fractal
+
 The space-filling curve is displaced from its mathematical path. Light randomisation softens the geometric rigidity. Heavy randomisation turns the fractal into abstract mark-making.
 
 ### Text
+
 Character positions are displaced from the baseline grid. Light randomisation looks like typewriter text on rough paper. Heavy randomisation looks like ransom-note letters.
 
 ### Handmade
+
 Your drawn strokes are displaced from their repeat positions. Since Handmade fills already carry the irregularity of your hand, even small randomisation values create visible variation between repeats.
 
 ## The Randomisation Spectrum
 
-| Value | Character | Looks Like |
-|-------|-----------|------------|
-| **0%** | Perfectly mechanical. Zero deviation from the mathematical grid. | Machine engraving, guilloche, banknote patterns, technical drawings. The regularity is the point. |
-| **1–3%** | Imperceptibly imperfect. The grid is not quite perfect, but you cannot say why. | High-quality letterpress, precision hand engraving. The viewer senses craftsmanship without seeing error. |
-| **5–10%** | Handmade feel. Lines drift slightly. Spacing varies just enough to look human. | Skilled illustrator's hatching, careful pen work, architectural sketching. The most broadly useful range. |
-| **15–25%** | Noticeably irregular. The pattern is visible but clearly drawn by hand. | Quick sketching, field illustration, editorial cartooning. Confident and loose. |
-| **30–50%** | Organic. The underlying pattern is suggested rather than stated. | Artistic ink work, expressive mark-making, natural textures (grass, fur, fabric grain). |
-| **60–80%** | Chaotic. The pattern is barely recognisable. Elements scatter freely. | Deliberate disorder, abstract texture, emotional expression, storm effects. |
-| **80–100%** | Near-random. Only the fill type's basic nature (lines vs. dots vs. curves) is identifiable. | Abstract art, noise textures, intentionally deconstructed patterns. |
+| Value       | Character                                                                                   | Looks Like                                                                                                |
+| ----------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **0%**      | Perfectly mechanical. Zero deviation from the mathematical grid.                            | Machine engraving, guilloche, banknote patterns, technical drawings. The regularity is the point.         |
+| **1–3%**    | Imperceptibly imperfect. The grid is not quite perfect, but you cannot say why.             | High-quality letterpress, precision hand engraving. The viewer senses craftsmanship without seeing error. |
+| **5–10%**   | Handmade feel. Lines drift slightly. Spacing varies just enough to look human.              | Skilled illustrator's hatching, careful pen work, architectural sketching. The most broadly useful range. |
+| **15–25%**  | Noticeably irregular. The pattern is visible but clearly drawn by hand.                     | Quick sketching, field illustration, editorial cartooning. Confident and loose.                           |
+| **30–50%**  | Organic. The underlying pattern is suggested rather than stated.                            | Artistic ink work, expressive mark-making, natural textures (grass, fur, fabric grain).                   |
+| **60–80%**  | Chaotic. The pattern is barely recognisable. Elements scatter freely.                       | Deliberate disorder, abstract texture, emotional expression, storm effects.                               |
+| **80–100%** | Near-random. Only the fill type's basic nature (lines vs. dots vs. curves) is identifiable. | Abstract art, noise textures, intentionally deconstructed patterns.                                       |
 
 ## Random Distance (Radial Fills Only)
 
 Radial fills have a second randomisation control: **Random Distance**. While the main Randomisation slider shifts ray angles, Random Distance varies the length of each ray from the center point outward. At 0%, all rays extend to the canvas edge. At higher values, some rays stop short while others extend fully, creating an organic starburst with irregular reach.
 
 Combine both controls:
+
 - **Randomisation 0% + Random Distance 0%:** A perfect sunburst: every ray at equal angles, every ray the same length.
 - **Randomisation 15% + Random Distance 0%:** Rays at irregular angles but all the same length. An imperfect but complete sunburst.
 - **Randomisation 0% + Random Distance 40%:** Rays at perfect angles but varying lengths. Like a dandelion seed head: regular but ragged.
@@ -109,11 +120,11 @@ When [Dynamic Colour](302-colour.md) is enabled, displaced strokes sample colour
 ## Step-by-Step: Dialling in the Right Amount
 
 1. Start at 0% and evaluate the fill's mechanical appearance. Ask whether this perfection serves the image.
-2. Increase to 5%. The change is subtle. Look for it in the evenness of stroke spacing: gaps vary slightly and the pattern feels less rigid.
-3. Increase to 15%. Now the randomisation is visible. The pattern reads as hand-drawn. For most illustration, stop here.
-4. If the subject is organic (landscape, animal, textile), try 30%. Evaluate whether the strokes still read as a coherent pattern or have become scattered noise.
-5. Push to 50% and beyond only if you want the pattern to dissolve. Check for unintentional overlaps and density clusters.
-6. For Radial fills, adjust Random Distance separately after setting the main Randomisation slider. Start at 0% and increase in steps of 10%.
+1. Increase to 5%. The change is subtle. Look for it in the evenness of stroke spacing: gaps vary slightly and the pattern feels less rigid.
+1. Increase to 15%. Now the randomisation is visible. The pattern reads as hand-drawn. For most illustration, stop here.
+1. If the subject is organic (landscape, animal, textile), try 30%. Evaluate whether the strokes still read as a coherent pattern or have become scattered noise.
+1. Push to 50% and beyond only if you want the pattern to dissolve. Check for unintentional overlaps and density clusters.
+1. For Radial fills, adjust Random Distance separately after setting the main Randomisation slider. Start at 0% and increase in steps of 10%.
 
 ## Further Reading
 

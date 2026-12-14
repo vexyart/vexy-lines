@@ -2,7 +2,7 @@
 
 Auto-detection got you 80% of the way. The Brush cleaned up another 15%. That last 5% (the clean curve around a jawline, the precise corner where a building meets the sky, the smooth arc of a wheel rim) requires node editing. This is where masks stop being approximate and start being exact.
 
----
+______________________________________________________________________
 
 ## From Pixels to Paths
 
@@ -12,7 +12,7 @@ The Editor tool (**V**) lets you manipulate these nodes directly. The Knife tool
 
 Brush-painted masks don't have a vector path; they're pure bitmap. If you need node-level control, start with a shape tool or auto-detection, then refine with the Editor. If you've already painted a mask with the Brush, you can convert it to a path (right-click the layer > Trace Mask Outline), though the result may have more nodes than a hand-drawn path.
 
----
+______________________________________________________________________
 
 ## The Editor Tool (V)
 
@@ -63,13 +63,13 @@ Some nodes have **handles**: small lines extending from the node that control th
 
 To convert between types:
 
-| From | To | How |
-|------|----|-----|
+| From                | To           | How                                                 |
+| ------------------- | ------------ | --------------------------------------------------- |
 | Corner (no handles) | Smooth curve | Alt+click the node and drag outward; handles appear |
-| Smooth curve | Corner | Alt+click the node; handles retract |
-| Symmetric | Asymmetric | Hold Cmd and drag one handle independently |
+| Smooth curve        | Corner       | Alt+click the node; handles retract                 |
+| Symmetric           | Asymmetric   | Hold Cmd and drag one handle independently          |
 
----
+______________________________________________________________________
 
 ## The Knife Tool (K)
 
@@ -84,15 +84,15 @@ The Knife cuts paths. Press **K** to activate, then click on a mask path at the 
 ### Cutting workflow
 
 1. Press **K**.
-2. Click the first cut point on the path.
-3. Click the second cut point (if you need to isolate a section).
-4. Press **V** to switch back to the Editor.
-5. Click the segment between the cuts to select it.
-6. Press **Delete** to remove it.
+1. Click the first cut point on the path.
+1. Click the second cut point (if you need to isolate a section).
+1. Press **V** to switch back to the Editor.
+1. Click the segment between the cuts to select it.
+1. Press **Delete** to remove it.
 
 The mask now has an opening. The fill disappears in the area that was bounded by the deleted segment.
 
----
+______________________________________________________________________
 
 ## Smoothing Edges
 
@@ -101,8 +101,8 @@ Rough mask edges (from auto-detection, hasty Brush painting, or too few Freeform
 ### Node-Level Smoothing
 
 1. Select nodes along the rough section (Shift+click or drag-select).
-2. Convert corners to smooth curves (Alt+click and drag to create handles).
-3. Adjust handles until the curve flows naturally.
+1. Convert corners to smooth curves (Alt+click and drag to create handles).
+1. Adjust handles until the curve flows naturally.
 
 This is precise but slow. Best for short sections with 5–10 nodes.
 
@@ -111,8 +111,8 @@ This is precise but slow. Best for short sections with 5–10 nodes.
 If the path has far too many nodes (common after auto-detection or Trace Mask Outline), simplification reduces node count while preserving the general shape:
 
 1. Select all nodes on the path (Cmd+A).
-2. Use Edit > Simplify Path (or the toolbar simplification control).
-3. Adjust the tolerance: higher tolerance removes more nodes (smoother but less accurate), lower tolerance keeps more nodes (rougher but more faithful).
+1. Use Edit > Simplify Path (or the toolbar simplification control).
+1. Adjust the tolerance: higher tolerance removes more nodes (smoother but less accurate), lower tolerance keeps more nodes (rougher but more faithful).
 
 For most masks, a tolerance that reduces node count by 50–70% produces visibly smoother edges without losing the shape's character. Always compare before and after: Cmd+Z undoes the simplification if it went too far.
 
@@ -120,7 +120,7 @@ For most masks, a tolerance that reduces node count by 50–70% produces visibly
 
 After node editing, switch to the Brush (**B**) with a small size and 80–100% hardness. Zoom in and paint or erase along the mask edge to fix any remaining irregularities. The Brush and Editor target the same mask data, so changes made with either tool are immediately visible to the other.
 
----
+______________________________________________________________________
 
 ## Practical Workflow: Auto-Detect Then Refine
 
@@ -148,16 +148,16 @@ Switch to the Brush (**B**). Paint white (reveal) in areas the auto-detection mi
 If the mask boundary needs smooth, professional-quality edges:
 
 1. Right-click the layer > Trace Mask Outline (if not already a vector path).
-2. Switch to Editor (**V**). The path appears with nodes.
-3. Delete excess nodes to simplify.
-4. Convert remaining nodes to smooth curves (Alt+click+drag).
-5. Drag nodes and handles until the boundary flows cleanly.
+1. Switch to Editor (**V**). The path appears with nodes.
+1. Delete excess nodes to simplify.
+1. Convert remaining nodes to smooth curves (Alt+click+drag).
+1. Drag nodes and handles until the boundary flows cleanly.
 
 ### Step 5: Final Brush Pass
 
 Zoom to 400%+. Brush (**B**) with 5–10 px size. Clean up any last pixel-level irregularities. The combination of vector path editing and pixel-level brushwork produces masks that look drawn by hand.
 
----
+______________________________________________________________________
 
 ## Converting Corners to Curves (and Back)
 
@@ -168,16 +168,16 @@ Auto-detected paths and Freeform polygons are made of straight segments with cor
 Converting key corners to curves fixes this:
 
 1. **V** to activate the Editor.
-2. Click a corner node.
-3. **Alt+click** and drag outward. Handles appear. The adjacent segments become curves.
-4. Adjust the handle length and angle until the curve matches the subject's contour.
-5. Repeat for each corner that should be smooth.
+1. Click a corner node.
+1. **Alt+click** and drag outward. Handles appear. The adjacent segments become curves.
+1. Adjust the handle length and angle until the curve matches the subject's contour.
+1. Repeat for each corner that should be smooth.
 
 Leave corners as corners where the subject actually has sharp angles (building edges, table corners, geometric objects). Convert to curves where the subject has organic contours (faces, bodies, natural forms, fabric folds).
 
 A 20-node polygon with 15 corners converted to curves looks far better than the original. Spend two minutes on this step and your masks will look like they were drawn by an illustrator.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -189,20 +189,20 @@ A 20-node polygon with 15 corners converted to curves looks far better than the 
 
 **Combine tools in sequence, not in parallel.** Do all your Brush work, then all your node editing, then a final Brush pass. Switching constantly between tools breaks your rhythm and usually produces worse results.
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | Tool | How |
-|--------|------|-----|
-| Select nodes | Editor (V) | Click, Shift+click, or drag-select |
-| Move node | Editor (V) | Drag selected node |
-| Add node | Editor (V) | Alt+click on a segment |
-| Delete node | Editor (V) | Select → Delete key |
-| Corner → curve | Editor (V) | Alt+click node and drag |
-| Curve → corner | Editor (V) | Alt+click node |
-| Cut path | Knife (K) | Click on path |
-| Simplify path | Editor (V) | Select all → Edit > Simplify Path |
-| Final pixel cleanup | Brush (B) | Paint/erase at high zoom |
+| Action              | Tool       | How                                |
+| ------------------- | ---------- | ---------------------------------- |
+| Select nodes        | Editor (V) | Click, Shift+click, or drag-select |
+| Move node           | Editor (V) | Drag selected node                 |
+| Add node            | Editor (V) | Alt+click on a segment             |
+| Delete node         | Editor (V) | Select → Delete key                |
+| Corner → curve      | Editor (V) | Alt+click node and drag            |
+| Curve → corner      | Editor (V) | Alt+click node                     |
+| Cut path            | Knife (K)  | Click on path                      |
+| Simplify path       | Editor (V) | Select all → Edit > Simplify Path  |
+| Final pixel cleanup | Brush (B)  | Paint/erase at high zoom           |
 
 *Next: [Mesh Warping: Bending Fills in 3D](405-mesh-warping.md)*

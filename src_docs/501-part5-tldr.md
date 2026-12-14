@@ -4,25 +4,25 @@ Knowing what every slider does is not the same as knowing what to make. Parts 1�
 
 Every article in this chapter follows a real project from concept to export, with specific parameter values, specific stacking orders, and specific reasons for every choice. These are not theoretical explorations. They are tested recipes that produce finished artwork, and each one exists because someone actually needed to make the thing described.
 
----
+______________________________________________________________________
 
 ## What Part 5 Covers
 
-| Article | Project Type | You'll Walk Away With |
-|---------|-------------|----------------------|
-| [Portrait Engraving](502-portrait-engraving.md) | Fine-art portrait | A complete copper-plate-style engraving with crosshatch shading and contour outlines |
-| [Landscape and Nature](503-landscape-illustration.md) | Scenic illustration | A multi-layer landscape using atmospheric perspective through fill density |
-| [Preparing for Screen Printing](504-screen-printing.md) | Production output | Colour-separated layers ready for silk-screen or risograph printing |
-| [Tattoo Design](505-tattoo-design.md) | Body art | Clean, scalable vectors that survive skin and time |
-| [Laser Cutting and CNC](506-laser-cutting.md) | Fabrication | Machine-ready SVGs with appropriate stroke settings for physical cutting and engraving |
-| [Botanical Illustration](507-botanical-illustration.md) | Scientific art | Precise, convention-following plant illustrations with structural accuracy |
-| [Comics and Graphic Novels](508-comics-graphics.md) | Sequential art | Bold inking, expressive shading, and panel-by-panel workflow |
-| [Guilloche and Ornamental Patterns](509-guilloche.md) | Security printing / decorative | Complex interlocking ornamental patterns for certificates and banknotes |
-| [Building a Style Library](510-style-libraries.md) | Workflow efficiency | Reusable style templates, style transfer, and style interpolation |
-| [Preparing Files for Print](511-print-preparation.md) | Professional output | Resolution, bleed, colour, and format settings for offset, large-format, and screen printing |
-| [Gallery of Techniques](512-gallery-recipes.md) | Quick reference | 12 concise recipe cards, each reproducible in under 10 minutes |
+| Article                                                 | Project Type                   | You'll Walk Away With                                                                        |
+| ------------------------------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------------- |
+| [Portrait Engraving](502-portrait-engraving.md)         | Fine-art portrait              | A complete copper-plate-style engraving with crosshatch shading and contour outlines         |
+| [Landscape and Nature](503-landscape-illustration.md)   | Scenic illustration            | A multi-layer landscape using atmospheric perspective through fill density                   |
+| [Preparing for Screen Printing](504-screen-printing.md) | Production output              | Colour-separated layers ready for silk-screen or risograph printing                          |
+| [Tattoo Design](505-tattoo-design.md)                   | Body art                       | Clean, scalable vectors that survive skin and time                                           |
+| [Laser Cutting and CNC](506-laser-cutting.md)           | Fabrication                    | Machine-ready SVGs with appropriate stroke settings for physical cutting and engraving       |
+| [Botanical Illustration](507-botanical-illustration.md) | Scientific art                 | Precise, convention-following plant illustrations with structural accuracy                   |
+| [Comics and Graphic Novels](508-comics-graphics.md)     | Sequential art                 | Bold inking, expressive shading, and panel-by-panel workflow                                 |
+| [Guilloche and Ornamental Patterns](509-guilloche.md)   | Security printing / decorative | Complex interlocking ornamental patterns for certificates and banknotes                      |
+| [Building a Style Library](510-style-libraries.md)      | Workflow efficiency            | Reusable style templates, style transfer, and style interpolation                            |
+| [Preparing Files for Print](511-print-preparation.md)   | Professional output            | Resolution, bleed, colour, and format settings for offset, large-format, and screen printing |
+| [Gallery of Techniques](512-gallery-recipes.md)         | Quick reference                | 12 concise recipe cards, each reproducible in under 10 minutes                               |
 
----
+______________________________________________________________________
 
 ## How to Use These Articles
 
@@ -32,7 +32,7 @@ Every article in this chapter follows a real project from concept to export, wit
 
 **If you need something fast:** Skip to [Gallery of Techniques](512-gallery-recipes.md) at the end. It contains twelve recipe cards (name, layer stack, key parameters, export format), each designed to be reproducible in ten minutes or less.
 
----
+______________________________________________________________________
 
 ## The Recurring Principles
 
@@ -58,7 +58,7 @@ SVG for anything that will be further edited, scaled, or machine-processed. PDF 
 
 Every value in these articles, such as "interval 1.5 mm, angle 15°, smoothing 70", is a starting point tested on representative source images. Your photo is different. Your taste is different. Use the given values for your first attempt, then adjust. The articles explain *why* each value was chosen so you can reason about changes rather than guessing.
 
----
+______________________________________________________________________
 
 ## What You Need Before Starting
 
@@ -67,7 +67,7 @@ Every value in these articles, such as "interval 1.5 mm, angle 15°, smoothing 7
 - **An idea of the output.** Where is this going? A gallery wall? A screen-print studio? A laser cutter? A tattoo parlour? A certificate printer? The destination shapes every parameter choice.
 - **Parts 1–4 in your head** (or bookmarked). These articles reference specific techniques and tools without re-explaining them. If you encounter a term you don't recognise, check [The One-Page Manual](002-tldr.md) for a quick refresher or the relevant Part 1–4 article for depth.
 
----
+______________________________________________________________________
 
 ## The Workflow Pattern
 
@@ -97,7 +97,7 @@ Zoom to 100% (actual print size if the piece is headed for print). Check stroke 
 
 Choose the format that matches the destination. The articles recommend specific export settings for each project type: format, resolution, colour mode, and any special considerations for the output medium.
 
----
+______________________________________________________________________
 
 ## From Recipes to Repertoire
 
@@ -105,7 +105,7 @@ The first time you follow a recipe from this chapter, you're learning a techniqu
 
 That's the trajectory these articles are designed to accelerate. Each one is a shortcut through the experimentation phase, the phase where you'd otherwise spend hours trying random parameter combinations, most of which don't work. The recipes narrow the search space to the combinations that *do* work, and explain why, so you can extrapolate confidently.
 
----
+______________________________________________________________________
 
 ## A Note on Style
 

@@ -2,19 +2,19 @@
 
 Three clicks and a drag. That's all it takes to confine a fill to a perfect rectangle, a clean ellipse, or any irregular polygon you can imagine. Where the Brush paints masks with freehand imprecision, the shape tools stamp them with geometric authority.
 
----
+______________________________________________________________________
 
 ## The Three Shape Tools
 
-| Tool | Shortcut | What It Creates |
-|------|----------|----------------|
-| Rectangle | **I** | Rectangular mask regions with straight edges and right angles |
-| Ellipse | **O** | Elliptical mask regions from circles to stretched ovals |
-| Freeform | **S** | Irregular polygons defined by clicked points |
+| Tool      | Shortcut | What It Creates                                               |
+| --------- | -------- | ------------------------------------------------------------- |
+| Rectangle | **I**    | Rectangular mask regions with straight edges and right angles |
+| Ellipse   | **O**    | Elliptical mask regions from circles to stretched ovals       |
+| Freeform  | **S**    | Irregular polygons defined by clicked points                  |
 
 All three tools write to the same mask data as the Brush. You can draw a rectangle, refine its edge with the Brush, and cut a hole in it with the Freeform tool: they're interchangeable at the mask-pixel level. The only difference is the *drawing interface*.
 
----
+______________________________________________________________________
 
 ## Rectangle Mask (I)
 
@@ -28,7 +28,7 @@ Press **I** to activate. Click on the canvas where you want one corner, then dra
 - **Create panel layouts.** Multiple fills, each masked to a different rectangle, create a comic-panel or grid composition.
 - **Quick crop for testing.** While experimenting with fill parameters, draw a small rectangle mask so the fill only renders in that region. This speeds up refresh considerably on large canvases.
 
----
+______________________________________________________________________
 
 ## Ellipse Mask (O)
 
@@ -42,7 +42,7 @@ Press **O** to activate. Click and drag to define the bounding box of the ellips
 - **Medallion compositions.** Circular masks are natural frames for portrait engravings, coin designs, and seal illustrations.
 - **Spotlights.** Mask a highlight fill (wide interval, subtle) to an ellipse centred on a focal point. The fill creates a pool-of-light effect.
 
----
+______________________________________________________________________
 
 ## Freeform Mask (S)
 
@@ -56,7 +56,7 @@ The Freeform tool draws straight-edged polygons by default. For curves, place po
 - **Multi-region masks.** Draw several freeform shapes on the same layer to create a mask with multiple isolated regions.
 - **Precise geometric shapes.** Triangles, hexagons, stars: anything you can define with straight edges and corner points.
 
----
+______________________________________________________________________
 
 ## Compound Masks: Union and Subtraction
 
@@ -79,15 +79,15 @@ Hold **Alt** and draw a new shape. The new shape *subtracts from* the existing m
 You can chain these operations:
 
 1. Draw a rectangle (the base).
-2. Shift+draw a circle extending beyond one edge (adds a rounded end).
-3. Shift+draw another circle on the opposite edge (adds the other rounded end).
-4. Alt+draw a small rectangle in the centre (punches a window).
+1. Shift+draw a circle extending beyond one edge (adds a rounded end).
+1. Shift+draw another circle on the opposite edge (adds the other rounded end).
+1. Alt+draw a small rectangle in the centre (punches a window).
 
 The result is a stadium shape with a rectangular cutout, and you built it without touching a vector editor.
 
 **Tip:** If you accidentally add or subtract the wrong shape, **Cmd+Z** undoes the last operation without losing the rest of the compound mask.
 
----
+______________________________________________________________________
 
 ## Auto-Detection: One-Click Masking
 
@@ -98,10 +98,10 @@ With any mask tool active (Rectangle, Ellipse, Freeform, or even the Brush), **c
 ### How it works
 
 1. Select a fill layer.
-2. Activate a mask tool (B, I, O, or S).
-3. Click inside a visually distinct area: a white shirt against a dark background, a bright sky above a treeline, a coloured object on a neutral surface.
-4. Vexy Lines floods outward from your click point, stopping at colour or brightness boundaries.
-5. A mask appears that roughly isolates the shape.
+1. Activate a mask tool (B, I, O, or S).
+1. Click inside a visually distinct area: a white shirt against a dark background, a bright sky above a treeline, a coloured object on a neutral surface.
+1. Vexy Lines floods outward from your click point, stopping at colour or brightness boundaries.
+1. A mask appears that roughly isolates the shape.
 
 ### Adjusting tolerance
 
@@ -122,9 +122,9 @@ Auto-detection respects Shift and Alt modifiers:
 This is the fastest way to build complex masks:
 
 1. Click the subject's face → auto-detects the skin area.
-2. Shift+click the neck → adds the neck to the mask.
-3. Shift+click the ear → adds the ear.
-4. Alt+click the nostril → subtracts the dark nostril interior that got included.
+1. Shift+click the neck → adds the neck to the mask.
+1. Shift+click the ear → adds the ear.
+1. Alt+click the nostril → subtracts the dark nostril interior that got included.
 
 Each click takes a fraction of a second. In thirty seconds you can rough out a mask that would take three minutes with the Brush.
 
@@ -138,23 +138,23 @@ The auto-detected mask is rarely perfect. Common issues:
 
 Auto-detection is a starting point, not an ending point. Use it to get 80% of the mask in seconds, then spend your time refining the remaining 20%. See [Editing Mask Paths](404-refining-masks.md) for detailed refinement techniques.
 
----
+______________________________________________________________________
 
 ## Shape Tools vs. Brush: When to Use What
 
-| Situation | Best Tool |
-|-----------|-----------|
-| Geometric region (card, panel, frame) | Rectangle (I) or Ellipse (O) |
-| Irregular but angular region | Freeform (S) |
-| Distinct shape in photo | Auto-detection (click with any mask tool) |
-| Organic, curved boundary | Brush (B): see [Painting Masks with the Brush](402-brush-mask.md) |
-| Soft, feathered edge | Brush (B) with low hardness |
-| Quick compound shape | Shape tools with Shift/Alt |
-| Precise node-level control | Freeform (S) → Editor (V): see [Editing Mask Paths](404-refining-masks.md) |
+| Situation                             | Best Tool                                                                  |
+| ------------------------------------- | -------------------------------------------------------------------------- |
+| Geometric region (card, panel, frame) | Rectangle (I) or Ellipse (O)                                               |
+| Irregular but angular region          | Freeform (S)                                                               |
+| Distinct shape in photo               | Auto-detection (click with any mask tool)                                  |
+| Organic, curved boundary              | Brush (B): see [Painting Masks with the Brush](402-brush-mask.md)          |
+| Soft, feathered edge                  | Brush (B) with low hardness                                                |
+| Quick compound shape                  | Shape tools with Shift/Alt                                                 |
+| Precise node-level control            | Freeform (S) → Editor (V): see [Editing Mask Paths](404-refining-masks.md) |
 
 In practice, most masks use a combination. Auto-detect the subject, add missed regions with Shift+click, subtract over-included areas with Alt+click, then switch to the Brush for edge cleanup. The tools don't compete; they work together.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -166,20 +166,20 @@ In practice, most masks use a combination. Auto-detect the subject, add missed r
 
 **Watch for stacked auto-detections.** Each Shift+click adds to the mask. If you lose track of what's included, press Cmd+Z a few times to step back, then rebuild. Or clear the mask entirely (Edit > Clear Mask) and start fresh. Masks are cheap.
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | How |
-|--------|-----|
-| Rectangle mask | **I** → click and drag |
-| Square mask | **I** → Shift + click and drag |
-| Ellipse mask | **O** → click and drag |
-| Circle mask | **O** → Shift + click and drag |
-| Freeform mask | **S** → click points → close polygon |
-| Add to mask | **Shift** + draw shape or click |
-| Subtract from mask | **Alt** + draw shape or click |
-| Auto-detect shape | Click a distinct region with any mask tool active |
-| Adjust tolerance | Toolbar slider (when auto-detection is active) |
+| Action             | How                                               |
+| ------------------ | ------------------------------------------------- |
+| Rectangle mask     | **I** → click and drag                            |
+| Square mask        | **I** → Shift + click and drag                    |
+| Ellipse mask       | **O** → click and drag                            |
+| Circle mask        | **O** → Shift + click and drag                    |
+| Freeform mask      | **S** → click points → close polygon              |
+| Add to mask        | **Shift** + draw shape or click                   |
+| Subtract from mask | **Alt** + draw shape or click                     |
+| Auto-detect shape  | Click a distinct region with any mask tool active |
+| Adjust tolerance   | Toolbar slider (when auto-detection is active)    |
 
 *Next: [Editing Mask Paths](404-refining-masks.md)*

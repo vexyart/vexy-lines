@@ -4,7 +4,7 @@ A human face rendered entirely in parallel lines: thick where the shadows fall, 
 
 This article walks through the entire project: choosing a photo, building the layer stack, masking each region, tweaking parameters, and exporting for both screen and print.
 
----
+______________________________________________________________________
 
 ## Choosing the Source Photo
 
@@ -24,28 +24,28 @@ Before importing into Vexy Lines:
 
 1. **Convert to greyscale** in your photo editor. This lets you evaluate the tonal range without colour distraction. (Vexy Lines converts to greyscale internally, but seeing it yourself helps you make better threshold decisions.)
 
-2. **Increase contrast slightly.** Pull the blacks down and the whites up in Levels or Curves. You want the shadow side of the face to be genuinely dark (brightness 20–60), not muddy grey (brightness 80–120).
+1. **Increase contrast slightly.** Pull the blacks down and the whites up in Levels or Curves. You want the shadow side of the face to be genuinely dark (brightness 20–60), not muddy grey (brightness 80–120).
 
-3. **Crop tight.** Head and shoulders is the classic engraving frame. If the subject is small in the photo, crop before importing: more pixels for the face means more detail in the fill.
+1. **Crop tight.** Head and shoulders is the classic engraving frame. If the subject is small in the photo, crop before importing: more pixels for the face means more detail in the fill.
 
-4. **Remove distracting elements.** A logo on a t-shirt, a stray hair across the forehead, a bright earring: each of these generates strokes. Clean them up or plan to mask around them.
+1. **Remove distracting elements.** A logo on a t-shirt, a stray hair across the forehead, a bright earring: each of these generates strokes. Clean them up or plan to mask around them.
 
----
+______________________________________________________________________
 
 ## The Layer Stack
 
 This is a six-layer composition. Build it from bottom to top.
 
-| Layer | Fill | Interval | Angle | Thickness | Threshold | Mask | Purpose |
-|-------|------|----------|-------|-----------|-----------|------|---------|
-| 1 | Circular | 4.0 mm | — | Linear, 0.3 mm max | Highlights (170–255) | Background only | Subtle radial halo behind the head |
-| 2 | Linear | 2.0 mm | 15° | Linear, 0.8 mm max | Full range (0–255) | Face + neck | Primary shading: the dominant visual |
-| 3 | Linear | 1.8 mm | 75° | Thin, 0.5 mm max | Shadows (0–100) | Face + neck | Crosshatch: adds density in darks |
-| 4 | Scribble | 2.0 mm | — | Linear, 0.6 mm max | Midtones (40–180) | Hair only | Organic hair texture |
-| 5 | Linear | 1.0 mm | 15° | Thick, 1.2 mm max | Deep shadows (0–60) | Face + neck | Extreme shadow weight |
-| 6 | Trace | — | — | Fixed 0.3 mm | Full range | Full canvas | Contour outlines |
+| Layer | Fill     | Interval | Angle | Thickness          | Threshold            | Mask            | Purpose                              |
+| ----- | -------- | -------- | ----- | ------------------ | -------------------- | --------------- | ------------------------------------ |
+| 1     | Circular | 4.0 mm   | —     | Linear, 0.3 mm max | Highlights (170–255) | Background only | Subtle radial halo behind the head   |
+| 2     | Linear   | 2.0 mm   | 15°   | Linear, 0.8 mm max | Full range (0–255)   | Face + neck     | Primary shading: the dominant visual |
+| 3     | Linear   | 1.8 mm   | 75°   | Thin, 0.5 mm max   | Shadows (0–100)      | Face + neck     | Crosshatch: adds density in darks    |
+| 4     | Scribble | 2.0 mm   | —     | Linear, 0.6 mm max | Midtones (40–180)    | Hair only       | Organic hair texture                 |
+| 5     | Linear   | 1.0 mm   | 15°   | Thick, 1.2 mm max  | Deep shadows (0–60)  | Face + neck     | Extreme shadow weight                |
+| 6     | Trace    | —        | —     | Fixed 0.3 mm       | Full range           | Full canvas     | Contour outlines                     |
 
----
+______________________________________________________________________
 
 ## Building It: Step by Step
 
@@ -117,7 +117,7 @@ Add a **Trace** fill on top of everything.
 
 No mask: the outlines render across the entire canvas, framing the face, the hair, the background elements, and the silhouette.
 
----
+______________________________________________________________________
 
 ## Evaluating the Result
 
@@ -131,7 +131,7 @@ Zoom out to see the full composition. You should see:
 
 If the portrait looks too light overall, tighten the intervals on Layers 2 and 3 (try 1.5 mm and 1.3 mm). If it looks too dark, widen them (try 2.5 mm and 2.2 mm) or narrow the threshold ranges.
 
----
+______________________________________________________________________
 
 ## Export
 
@@ -141,16 +141,16 @@ If the portrait looks too light overall, tighten the intervals on Layers 2 and 3
 
 For large-format printing (posters, gallery prints), see [Preparing Files for Print](511-print-preparation.md).
 
----
+______________________________________________________________________
 
 ## Variations
 
-| Variation | Change |
-|-----------|--------|
-| Woodcut style | Increase all intervals by 50%, set all thickness modes to Thick, add 20% Randomization |
-| Fine-line engraving | Decrease all intervals by 30%, set all thickness modes to Thin, reduce max thickness to 0.3 mm |
-| Single-line (no crosshatch) | Remove Layer 3 (crosshatch) and Layer 5 (deep shadow). Relies on Layer 2 alone. Cleaner, simpler, less tonal range. |
-| Dynamic Color portrait | Enable Dynamic Color on Layer 2. The primary shading strokes sample skin tones, lip colour, eye colour from the source photo. Striking with a colour source image. |
-| Negative engraving | Invert thresholds on all layers. White strokes on a dark background. Set canvas colour to black. |
+| Variation                   | Change                                                                                                                                                             |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Woodcut style               | Increase all intervals by 50%, set all thickness modes to Thick, add 20% Randomization                                                                             |
+| Fine-line engraving         | Decrease all intervals by 30%, set all thickness modes to Thin, reduce max thickness to 0.3 mm                                                                     |
+| Single-line (no crosshatch) | Remove Layer 3 (crosshatch) and Layer 5 (deep shadow). Relies on Layer 2 alone. Cleaner, simpler, less tonal range.                                                |
+| Dynamic Color portrait      | Enable Dynamic Color on Layer 2. The primary shading strokes sample skin tones, lip colour, eye colour from the source photo. Striking with a colour source image. |
+| Negative engraving          | Invert thresholds on all layers. White strokes on a dark background. Set canvas colour to black.                                                                   |
 
 *Next: [Landscape and Nature](503-landscape-illustration.md)*

@@ -14,14 +14,14 @@ Alternatively, use **File > New**, then drag your image onto the empty canvas, o
 
 **Supported image formats:**
 
-| Format | Extension | Notes |
-|--------|-----------|-------|
-| JPEG | `.jpg`, `.jpeg` | The most common starting point. Slight compression artifacts won't affect fill generation. |
-| PNG | `.png` | Lossless quality. Transparency is ignored: fills read brightness, not alpha. |
-| TIFF | `.tif`, `.tiff` | Full quality, often from scanners. Large files are fine. |
-| BMP | `.bmp` | Windows bitmap. Works, but you'll rarely encounter these outside legacy workflows. |
-| SVG | `.svg` | Vector input is rasterised at the document DPI to create the source image. |
-| PDF | `.pdf` | First page is rasterised at the document DPI. |
+| Format | Extension       | Notes                                                                                      |
+| ------ | --------------- | ------------------------------------------------------------------------------------------ |
+| JPEG   | `.jpg`, `.jpeg` | The most common starting point. Slight compression artifacts won't affect fill generation. |
+| PNG    | `.png`          | Lossless quality. Transparency is ignored: fills read brightness, not alpha.               |
+| TIFF   | `.tif`, `.tiff` | Full quality, often from scanners. Large files are fine.                                   |
+| BMP    | `.bmp`          | Windows bitmap. Works, but you'll rarely encounter these outside legacy workflows.         |
+| SVG    | `.svg`          | Vector input is rasterised at the document DPI to create the source image.                 |
+| PDF    | `.pdf`          | First page is rasterised at the document DPI.                                              |
 
 When you drop a photo, Vexy Lines auto-sizes the document to match the image dimensions and sets a default resolution. You can adjust the dimensions and DPI in the Properties Panel afterward (click on the canvas background with nothing selected to see document properties).
 
@@ -33,14 +33,14 @@ If you need specific dimensions (say, an A4 page for a print project, or an HD c
 
 **File > New** opens the new document dialog. Choose from built-in presets:
 
-| Preset | Dimensions | Typical Use |
-|--------|-----------|-------------|
-| **Basic** | 1000 x 1000 px | General experimentation |
-| **A4** | 210 x 297 mm | Print (European standard) |
-| **Letter** | 8.5 x 11 in | Print (US standard) |
-| **Web** | 1920 x 1080 px | Screen graphics, social media |
-| **Card** | 3.5 x 2 in | Business cards, postcards |
-| **HDTV** | 1920 x 1080 px | Video frames, broadcast graphics |
+| Preset     | Dimensions     | Typical Use                      |
+| ---------- | -------------- | -------------------------------- |
+| **Basic**  | 1000 x 1000 px | General experimentation          |
+| **A4**     | 210 x 297 mm   | Print (European standard)        |
+| **Letter** | 8.5 x 11 in    | Print (US standard)              |
+| **Web**    | 1920 x 1080 px | Screen graphics, social media    |
+| **Card**   | 3.5 x 2 in     | Business cards, postcards        |
+| **HDTV**   | 1920 x 1080 px | Video frames, broadcast graphics |
 
 You can also type custom dimensions directly. Enter width and height in pixels, millimetres, or inches, depending on the unit selector.
 
@@ -52,17 +52,17 @@ Every Vexy Lines document has a **resolution** setting, measured in dots per inc
 
 1. **How imported vector and PDF files are rasterised** when used as source images. A 300 DPI document rasterises a PDF at higher fidelity than a 96 DPI document.
 
-2. **How raster exports (PNG, JPEG) are sized.** A 10-inch-wide document at 300 DPI exports as a 3000-pixel-wide PNG.
+1. **How raster exports (PNG, JPEG) are sized.** A 10-inch-wide document at 300 DPI exports as a 3000-pixel-wide PNG.
 
 Resolution does **not** affect vector exports. SVG, PDF, and EPS files are resolution-independent, which is the point of vector output.
 
 Typical values:
 
-| DPI | When to Use |
-|-----|------------|
-| **96** | Screen-only projects, web graphics. Default for pixel-dimensioned presets. |
-| **150** | Draft prints, proofs, inkjet output. |
-| **300** | Professional print, offset lithography, fine art reproduction. |
+| DPI     | When to Use                                                                |
+| ------- | -------------------------------------------------------------------------- |
+| **96**  | Screen-only projects, web graphics. Default for pixel-dimensioned presets. |
+| **150** | Draft prints, proofs, inkjet output.                                       |
+| **300** | Professional print, offset lithography, fine art reproduction.             |
 
 You can change the DPI at any time in the document properties (click the canvas background with nothing selected, then adjust in the Properties Panel). Changing DPI doesn't alter your fills or masks. It only affects how the document maps to physical units.
 

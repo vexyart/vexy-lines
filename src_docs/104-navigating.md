@@ -8,9 +8,9 @@ If you learn only three navigation gestures, learn these:
 
 1. **Z**: Zoom in. Press Z (no modifier keys), then click on the canvas. Each click zooms in one step, centred on where you clicked.
 
-2. **X**: Zoom out. Same mechanic: press X, click the canvas, and the view pulls back. Z and X are right next to each other on the keyboard, which makes toggling between them fast.
+1. **X**: Zoom out. Same mechanic: press X, click the canvas, and the view pulls back. Z and X are right next to each other on the keyboard, which makes toggling between them fast.
 
-3. **Spacebar + drag**: Pan. Hold the spacebar, then click and drag the canvas to slide it around. This works regardless of which tool is currently active, so you don't need to switch away from the Brush or Editor to pan.
+1. **Spacebar + drag**: Pan. Hold the spacebar, then click and drag the canvas to slide it around. This works regardless of which tool is currently active, so you don't need to switch away from the Brush or Editor to pan.
 
 With just Z, X, and spacebar-drag, you can reach any part of your canvas at any magnification. Everything else is convenience.
 
@@ -18,13 +18,13 @@ With just Z, X, and spacebar-drag, you can reach any part of your canvas at any 
 
 ### Keyboard Shortcuts
 
-| Action | macOS | Windows |
-|--------|-------|---------|
-| Zoom in (click to target) | **Z**, then click | **Z**, then click |
-| Zoom out (click to target) | **X**, then click | **X**, then click |
-| Zoom at cursor position | **Alt + scroll wheel** | **Alt + scroll wheel** |
-| Frame selection | **Cmd+2** | **Ctrl+2** |
-| Show all (fit to canvas) | **Cmd+3** | **Ctrl+3** |
+| Action                     | macOS                  | Windows                |
+| -------------------------- | ---------------------- | ---------------------- |
+| Zoom in (click to target)  | **Z**, then click      | **Z**, then click      |
+| Zoom out (click to target) | **X**, then click      | **X**, then click      |
+| Zoom at cursor position    | **Alt + scroll wheel** | **Alt + scroll wheel** |
+| Frame selection            | **Cmd+2**              | **Ctrl+2**             |
+| Show all (fit to canvas)   | **Cmd+3**              | **Ctrl+3**             |
 
 ### Understanding Zoom Behaviour
 
@@ -68,11 +68,11 @@ On macOS, trackpad navigation works alongside keyboard shortcuts. Use whichever 
 
 Scrolling the mouse wheel without modifier keys typically scrolls the canvas vertically. Add **Shift** to scroll horizontally. Add **Alt** to zoom (as described above).
 
-| Scroll Action | Result |
-|--------------|--------|
-| Scroll wheel | Pan vertically |
+| Scroll Action        | Result           |
+| -------------------- | ---------------- |
+| Scroll wheel         | Pan vertically   |
 | Shift + scroll wheel | Pan horizontally |
-| Alt + scroll wheel | Zoom at cursor |
+| Alt + scroll wheel   | Zoom at cursor   |
 
 ## Practical Navigation Patterns
 
@@ -81,10 +81,10 @@ Scrolling the mouse wheel without modifier keys typically scrolls the canvas ver
 Most editing follows this pattern:
 
 1. **Cmd+3 / Ctrl+3**: Show all. Get the big picture.
-2. **Alt + scroll** to the area you want to work on.
-3. Edit (adjust parameters, paint masks, move elements).
-4. **Cmd+3 / Ctrl+3**: Show all again. Check how your change looks in context.
-5. Repeat.
+1. **Alt + scroll** to the area you want to work on.
+1. Edit (adjust parameters, paint masks, move elements).
+1. **Cmd+3 / Ctrl+3**: Show all again. Check how your change looks in context.
+1. Repeat.
 
 This cycle keeps you from getting tunnel vision on a small area while the rest of the composition drifts. The "show all" step is the most commonly skipped and the most valuable.
 
@@ -101,23 +101,23 @@ This cycle keeps you from getting tunnel vision on a small area while the rest o
 For documents with many layers spread across a large canvas:
 
 1. Select the target layer in the **Layers Panel**.
-2. Press **Cmd+2 / Ctrl+2** to frame the selection. The canvas jumps to show exactly that element.
-3. Work on it.
-4. Press **Cmd+3 / Ctrl+3** to return to the full view.
+1. Press **Cmd+2 / Ctrl+2** to frame the selection. The canvas jumps to show exactly that element.
+1. Work on it.
+1. Press **Cmd+3 / Ctrl+3** to return to the full view.
 
 This is faster than scrolling and zooming manually, especially when elements are far apart on the canvas.
 
 ## Quick Reference
 
-| I Want To... | Do This |
-|-------------|---------|
-| Zoom in on a specific spot | **Alt + scroll up** at that spot |
-| Zoom out | **Alt + scroll down**, or **X** then click |
-| See the whole document | **Cmd+3** / **Ctrl+3** |
-| Jump to a selected layer | **Cmd+2** / **Ctrl+2** |
-| Slide the canvas around | **Spacebar + drag** |
-| See the artwork at actual size | **View > Actual Size** |
-| Reset when completely lost | **Cmd+3** / **Ctrl+3** (show all) |
+| I Want To...                   | Do This                                    |
+| ------------------------------ | ------------------------------------------ |
+| Zoom in on a specific spot     | **Alt + scroll up** at that spot           |
+| Zoom out                       | **Alt + scroll down**, or **X** then click |
+| See the whole document         | **Cmd+3** / **Ctrl+3**                     |
+| Jump to a selected layer       | **Cmd+2** / **Ctrl+2**                     |
+| Slide the canvas around        | **Spacebar + drag**                        |
+| See the artwork at actual size | **View > Actual Size**                     |
+| Reset when completely lost     | **Cmd+3** / **Ctrl+3** (show all)          |
 
 ## Tips
 

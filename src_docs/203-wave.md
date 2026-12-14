@@ -4,13 +4,13 @@ Straight lines are dignified. Curves are alive. Wave takes Linear's parallel str
 
 If Linear is a copperplate engraving, Wave is Art Nouveau: organic, rhythmic, and a little hypnotic.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
 Picture your photograph rendered entirely in flowing curves, like hair caught in wind or contour lines on a topographic map. Each stroke follows a sinusoidal path while varying its weight according to the brightness beneath it. At gentle settings, the curves add subtle life to what would otherwise be rigid parallel lines. At extreme settings, the curves dominate and the image becomes a secondary texture embedded in pure wave motion.
 
----
+______________________________________________________________________
 
 ## When to Use Wave
 
@@ -21,25 +21,25 @@ Picture your photograph rendered entirely in flowing curves, like hair caught in
 - **Psychedelic posters:** High wave height, high curviness, Dynamic Color enabled, vivid source image.
 - **Topographic map aesthetics:** Moderate wave height, tight interval, muted earth-tone colours.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Interval** | Spacing between adjacent wave strokes, in mm. | 1 mm for detailed. 3 mm for graphic. 8 mm for bold waves. |
-| **Angle** | Rotation of the wave pattern. | 0° for horizontal flow. 90° for vertical cascade. 45° for diagonal energy. |
-| **Wave Height** | Amplitude of the sinusoidal curve, controlling how far each stroke swings from its centre line. | 2 for gentle undulation. 10 for visible waves. 20 for dramatic motion. 50--100 for pure abstraction. |
-| **Wave Length** | Distance between wave peaks along each stroke. | Short (5--10) for nervous, rippling energy. Medium (20--30) for balanced flow. Long (50--100) for ocean-swell calm. |
-| **Curviness** | Smoothness of the wave shape, from angular zigzags to perfect sine curves. 0--100%. | 0% for angular zigzags (sawtooth feel). 50% for soft undulations. 100% for pure sine curves. |
-| **Phase Shift** | Slides the wave pattern sideways along the stroke direction. | 0 default. Vary between stacked fills to create interference. |
-| **Randomization** | Adds jitter to the wave paths. | 0% for mechanical precision. 10--20% for organic variation. 50%+ for chaotic turbulence. |
-| **Shift** | Offsets the pattern perpendicular to stroke direction. | Non-zero when layering multiple Wave fills. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Start with Linear. Switch to Thick for high-contrast subjects. |
-| **Image Threshold** | Histogram handles for brightness range. | Full range for general use. Narrow to isolate specific tones. |
-| **Dynamic Color** | Strokes sample source image colours. Segment length controls fidelity. | Off for monochrome. On with 3--5 mm segments for rich colour. |
+| Parameter            | What It Does                                                                                    | Recommended Starting Values                                                                                         |
+| -------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **Interval**         | Spacing between adjacent wave strokes, in mm.                                                   | 1 mm for detailed. 3 mm for graphic. 8 mm for bold waves.                                                           |
+| **Angle**            | Rotation of the wave pattern.                                                                   | 0° for horizontal flow. 90° for vertical cascade. 45° for diagonal energy.                                          |
+| **Wave Height**      | Amplitude of the sinusoidal curve, controlling how far each stroke swings from its centre line. | 2 for gentle undulation. 10 for visible waves. 20 for dramatic motion. 50--100 for pure abstraction.                |
+| **Wave Length**      | Distance between wave peaks along each stroke.                                                  | Short (5--10) for nervous, rippling energy. Medium (20--30) for balanced flow. Long (50--100) for ocean-swell calm. |
+| **Curviness**        | Smoothness of the wave shape, from angular zigzags to perfect sine curves. 0--100%.             | 0% for angular zigzags (sawtooth feel). 50% for soft undulations. 100% for pure sine curves.                        |
+| **Phase Shift**      | Slides the wave pattern sideways along the stroke direction.                                    | 0 default. Vary between stacked fills to create interference.                                                       |
+| **Randomization**    | Adds jitter to the wave paths.                                                                  | 0% for mechanical precision. 10--20% for organic variation. 50%+ for chaotic turbulence.                            |
+| **Shift**            | Offsets the pattern perpendicular to stroke direction.                                          | Non-zero when layering multiple Wave fills.                                                                         |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.                                     | Start with Linear. Switch to Thick for high-contrast subjects.                                                      |
+| **Image Threshold**  | Histogram handles for brightness range.                                                         | Full range for general use. Narrow to isolate specific tones.                                                       |
+| **Dynamic Color**    | Strokes sample source image colours. Segment length controls fidelity.                          | Off for monochrome. On with 3--5 mm segments for rich colour.                                                       |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Landscape Flowing Like Water
 
@@ -90,7 +90,7 @@ Turn on Dynamic Color for both fills. Set segment length to 5 mm. The wave strok
 
 Toggle fills on and off individually. Adjust wave height and wavelength until the foreground feels grounded and the sky feels expansive. If the horizon transition looks abrupt, soften the masks with a large, soft brush.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -126,7 +126,7 @@ Curviness at 0% transforms sine curves into angular zigzags. Combined with a hig
 
 Angle at 90°. Wave Height at 12. Everything flows downward like rain or falling fabric. It suits portraits where the subject is looking up: the downward wave direction plays against the upward gaze.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -137,6 +137,6 @@ Angle at 90°. Wave Height at 12. Everything flows downward like rain or falling
 - **Keep Wave Height proportional to Interval.** A wave height of 50 with an interval of 1 mm means adjacent waves overlap dramatically. This can be intentional (dense, chaotic texture) or accidental (illegible mess). If your result looks muddy, either reduce Wave Height or increase Interval.
 - **Horizontal subjects want horizontal waves.** Match the angle to the dominant direction of your subject. Landscapes: 0°. Portraits: 80--90°. Diagonal compositions: 30--60°. Fighting the natural grain usually looks wrong (unless that tension is the point).
 
----
+______________________________________________________________________
 
 *Previous: [Linear: The Engraver's Line](202-linear.md) | Next: [Circular: Concentric Rings](204-circular.md)*

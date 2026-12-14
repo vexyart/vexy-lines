@@ -4,7 +4,7 @@ Landscapes are the opposite of portraits. A portrait has one subject with a clea
 
 The secret weapon: atmospheric perspective. Distant objects look lighter, softer, less detailed. Close objects look darker, sharper, more textured. In traditional painting, artists achieve this by thinning paint and softening brushwork in the background. In Vexy Lines, you achieve it by widening intervals and softening parameters for distant zones and tightening everything for the foreground.
 
----
+______________________________________________________________________
 
 ## Photo Selection
 
@@ -14,21 +14,21 @@ A good landscape source photo has:
 - **Tonal separation between zones.** If the foreground and background are the same brightness, your fills will look identical. A darker foreground against a lighter sky provides natural contrast.
 - **Interesting textures.** A flat, featureless sky above a flat, featureless field gives the fills nothing to work with. Clouds, tree canopies, rocky terrain, flowing water: these produce the brightness variations that fills interpret.
 
----
+______________________________________________________________________
 
 ## Layer Strategy: The Depth Stack
 
-| Layer | Zone | Fill | Interval | Angle | Special | Threshold |
-|-------|------|------|----------|-------|---------|-----------|
-| 1 (bottom) | Sky | Wave | 5.0 mm | 0° | Wave Height 4 mm, Wave Length 20 mm | Highlights (150–255) |
-| 2 | Distant mountains | Linear | 3.0 mm | 5° | Randomization 8% | Full range, low contrast |
-| 3 | Midground hills/trees | Fractal | 2.0 mm | — | — | Full range |
-| 4 | Midground detail | Linear | 1.5 mm | 25° | Dynamic Color ON | Midtones (50–200) |
-| 5 | Foreground | Linear | 0.8 mm | 45° | Thickness: Thick | Shadows (0–140) |
-| 6 | Foreground texture | Scribble | 1.2 mm | — | Randomization 50% | Midtones (40–180) |
-| 7 (top) | Outlines | Trace | — | — | Smoothing 80, Spot Size 4 px | Full range |
+| Layer      | Zone                  | Fill     | Interval | Angle | Special                             | Threshold                |
+| ---------- | --------------------- | -------- | -------- | ----- | ----------------------------------- | ------------------------ |
+| 1 (bottom) | Sky                   | Wave     | 5.0 mm   | 0°    | Wave Height 4 mm, Wave Length 20 mm | Highlights (150–255)     |
+| 2          | Distant mountains     | Linear   | 3.0 mm   | 5°    | Randomization 8%                    | Full range, low contrast |
+| 3          | Midground hills/trees | Fractal  | 2.0 mm   | —     | —                                   | Full range               |
+| 4          | Midground detail      | Linear   | 1.5 mm   | 25°   | Dynamic Color ON                    | Midtones (50–200)        |
+| 5          | Foreground            | Linear   | 0.8 mm   | 45°   | Thickness: Thick                    | Shadows (0–140)          |
+| 6          | Foreground texture    | Scribble | 1.2 mm   | —     | Randomization 50%                   | Midtones (40–180)        |
+| 7 (top)    | Outlines              | Trace    | —        | —     | Smoothing 80, Spot Size 4 px        | Full range               |
 
----
+______________________________________________________________________
 
 ## Building It
 
@@ -88,7 +88,7 @@ Mask both to the foreground zone.
 
 The outlines tie every zone together and provide edge definition where fills from adjacent zones meet.
 
----
+______________________________________________________________________
 
 ## Water
 
@@ -112,22 +112,22 @@ Water is a landscape's trickiest element. It's reflective, it moves, and it occu
 - **Linear fill** at 90° (vertical): tight interval (0.6 mm), shadow-biased threshold. The vertical lines read as falling water.
 - Add a **Scribble fill** at the base where the water impacts, masked to the spray area.
 
----
+______________________________________________________________________
 
 ## Atmospheric Perspective: The Numbers
 
 The core technique summarised as a gradient of parameters:
 
-| Zone | Distance | Interval | Max Thickness | Randomization | Visual Density |
-|------|----------|----------|--------------|---------------|----------------|
-| Sky | Farthest | 5.0 mm | 0.3 mm | 5% | Very light |
-| Background | Far | 3.0 mm | 0.4 mm | 8% | Light |
-| Midground | Medium | 1.5–2.0 mm | 0.6–0.8 mm | 15% | Medium |
-| Foreground | Near | 0.8–1.2 mm | 1.0–1.2 mm | 30–50% | Dense |
+| Zone       | Distance | Interval   | Max Thickness | Randomization | Visual Density |
+| ---------- | -------- | ---------- | ------------- | ------------- | -------------- |
+| Sky        | Farthest | 5.0 mm     | 0.3 mm        | 5%            | Very light     |
+| Background | Far      | 3.0 mm     | 0.4 mm        | 8%            | Light          |
+| Midground  | Medium   | 1.5–2.0 mm | 0.6–0.8 mm    | 15%           | Medium         |
+| Foreground | Near     | 0.8–1.2 mm | 1.0–1.2 mm    | 30–50%        | Dense          |
 
 The pattern: **everything gets tighter, thicker, and more randomised as it moves toward the viewer.** This gradient across the layer stack creates the depth illusion. Your eyes have been trained by a lifetime of real atmospheric perspective to read sparse-and-subtle as "far" and dense-and-bold as "near."
 
----
+______________________________________________________________________
 
 ## Threshold Stacking
 
@@ -138,18 +138,18 @@ When two fills share a spatial zone (e.g., Layers 3 and 4 in the midground), avo
 
 This way, the Fractal fill handles the highlights and shadows while the Linear fill handles the midtones. They divide the tonal responsibility rather than competing.
 
----
+______________________________________________________________________
 
 ## Seasonal Variations
 
-| Season | Key Changes |
-|--------|------------|
-| **Summer** | Dense midground (Fractal + Scribble for lush foliage). Dynamic Color ON for greens. Sky: Wave with wide gentle curves. |
-| **Autumn** | Dynamic Color ON everywhere to capture warm tones. Increase randomization (+10% on all layers) for organic decay. |
+| Season     | Key Changes                                                                                                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Summer** | Dense midground (Fractal + Scribble for lush foliage). Dynamic Color ON for greens. Sky: Wave with wide gentle curves.                                                              |
+| **Autumn** | Dynamic Color ON everywhere to capture warm tones. Increase randomization (+10% on all layers) for organic decay.                                                                   |
 | **Winter** | Reduce midground density (widen intervals by 30%). Foreground: Linear at 0° (horizontal) for snow-covered ground. Sky: increase threshold to highlight-only for overcast whiteness. |
-| **Night** | Invert thresholds on all layers: highlights become dense, shadows become sparse. Dark background, bright stars rendered by tight Halftone dots. |
+| **Night**  | Invert thresholds on all layers: highlights become dense, shadows become sparse. Dark background, bright stars rendered by tight Halftone dots.                                     |
 
----
+______________________________________________________________________
 
 ## Export
 

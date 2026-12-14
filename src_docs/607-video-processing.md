@@ -12,13 +12,13 @@ vexy-lines-cli style-video --style look.lines --input clip.mp4 --output test.mp4
 
 Useful flags:
 
-| Flag | Purpose |
-|---|---|
-| `--audio=False` | Omit source audio |
-| `--size 2x` | Render at a larger output scale |
+| Flag               | Purpose                                             |
+| ------------------ | --------------------------------------------------- |
+| `--audio=False`    | Omit source audio                                   |
+| `--size 2x`        | Render at a larger output scale                     |
 | `--relative-style` | Scale spatial style parameters to target frame size |
-| `--force` | Delete the existing job folder and start fresh |
-| `--cleanup` | Delete the job folder after success |
+| `--force`          | Delete the existing job folder and start fresh      |
+| `--cleanup`        | Delete the job folder after success                 |
 
 The job folder stores decoded source frames, `.lines` intermediates, SVG exports, and raster frames. Re-running the same command resumes missing frames instead of starting over.
 

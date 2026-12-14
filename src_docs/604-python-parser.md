@@ -55,13 +55,13 @@ These helpers preserve unrelated XML content. They are useful for workflows such
 
 ## Key Types
 
-| Type | Useful attributes |
-|---|---|
-| `LinesDocument` | `caption`, `version`, `dpi`, `props`, `groups`, `source_image_data`, `source_images`, `preview_image_data` |
-| `GroupInfo` | `caption`, `object_id`, `expanded`, `children` |
-| `LayerInfo` | `caption`, `object_id`, `visible`, `mask`, `fills`, `grid_edges` |
-| `FillNode` | `xml_tag`, `caption`, `object_id`, `params`, `image_filters` |
-| `FillParams` | `fill_type`, `color`, `interval`, `angle`, `thickness`, `smoothness`, `raw` |
-| `SourceImageInfo` | `index`, `scope`, `caption`, `owner_path`, `width`, `height`, `data` |
+| Type              | Useful attributes                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| `LinesDocument`   | `caption`, `version`, `dpi`, `props`, `groups`, `source_image_data`, `source_images`, `preview_image_data` |
+| `GroupInfo`       | `caption`, `object_id`, `expanded`, `children`                                                             |
+| `LayerInfo`       | `caption`, `object_id`, `visible`, `mask`, `fills`, `grid_edges`                                           |
+| `FillNode`        | `xml_tag`, `caption`, `object_id`, `params`, `image_filters`                                               |
+| `FillParams`      | `fill_type`, `color`, `interval`, `angle`, `thickness`, `smoothness`, `raw`                                |
+| `SourceImageInfo` | `index`, `scope`, `caption`, `owner_path`, `width`, `height`, `data`                                       |
 
 *Previous: [Batch Export and Style Transfer](603-cli-advanced.md) | Next: [Controlling Vexy Lines via API](605-mcp-api.md)*

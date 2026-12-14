@@ -47,13 +47,13 @@ with MCPClient() as vl:
 
 ## Method Groups
 
-| Group | Methods |
-|---|---|
-| Document | `new_document`, `open_document`, `save_document`, `export_document`, `get_document_info` |
-| Structure | `get_layer_tree`, `add_group`, `add_layer`, `add_fill`, `delete_object` |
+| Group       | Methods                                                                                                                   |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Document    | `new_document`, `open_document`, `save_document`, `export_document`, `get_document_info`                                  |
+| Structure   | `get_layer_tree`, `add_group`, `add_layer`, `add_fill`, `delete_object`                                                   |
 | Fill params | `get_fill_params`, `set_fill_params`, `get_image_filters`, `set_image_filters`, `add_image_filter`, `remove_image_filter` |
-| Visual | `set_source_image`, `set_caption`, `set_visible`, `set_layer_mask`, `get_layer_mask`, `transform_layer`, `set_layer_warp` |
-| Control | `render`, `render_all`, `wait_for_render`, `get_render_status`, `undo`, `redo`, `get_selection`, `select_object` |
+| Visual      | `set_source_image`, `set_caption`, `set_visible`, `set_layer_mask`, `get_layer_mask`, `transform_layer`, `set_layer_warp` |
+| Control     | `render`, `render_all`, `wait_for_render`, `get_render_status`, `undo`, `redo`, `get_selection`, `select_object`          |
 
 ## Export Shortcuts
 

@@ -4,7 +4,7 @@ The Brush tool turns your cursor into a can of spray paint, except that instead 
 
 Press **B** and start painting. That's the entire learning curve. The nuance is in how you paint, what you paint over, and how you combine brushwork with other mask tools to carve out exactly the region your fill should occupy.
 
----
+______________________________________________________________________
 
 ## The Basics: White Reveals, Black Hides
 
@@ -21,21 +21,21 @@ A brand-new fill starts with a *full white mask*, so the fill renders everywhere
 
 1. **Additive:** Start with a black (empty) mask. Paint white where the fill should appear. To create a black mask, select the fill layer, then use Edit > Clear Mask (or right-click the layer and choose Clear Mask). Now the fill is invisible everywhere, and you paint it into existence.
 
-2. **Subtractive:** Keep the default white mask. Alt+paint (erase) where the fill should *not* appear. This is faster when the fill should cover most of the canvas and you only need to remove small areas.
+1. **Subtractive:** Keep the default white mask. Alt+paint (erase) where the fill should *not* appear. This is faster when the fill should cover most of the canvas and you only need to remove small areas.
 
 Choose the approach that requires less painting. If the fill covers 80% of the canvas, start white and erase the 20%. If it covers 20%, start black and paint the 20%.
 
----
+______________________________________________________________________
 
 ## Brush Controls
 
 With the Brush tool active, the toolbar shows several controls. Here's what each does:
 
-| Control | What It Does | How to Adjust |
-|---------|-------------|---------------|
-| **Size** | Diameter of the brush circle | Ctrl+drag left/right on canvas, or type a value in the toolbar |
-| **Hardness** | Edge sharpness: 0% = soft feathered edge, 100% = crisp solid edge | Toolbar slider or numeric input |
-| **Opacity** | Maximum paint density per stroke: 100% = full white or full black, 50% = semi-transparent | Toolbar slider |
+| Control      | What It Does                                                                              | How to Adjust                                                  |
+| ------------ | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| **Size**     | Diameter of the brush circle                                                              | Ctrl+drag left/right on canvas, or type a value in the toolbar |
+| **Hardness** | Edge sharpness: 0% = soft feathered edge, 100% = crisp solid edge                         | Toolbar slider or numeric input                                |
+| **Opacity**  | Maximum paint density per stroke: 100% = full white or full black, 50% = semi-transparent | Toolbar slider                                                 |
 
 ### Size
 
@@ -55,7 +55,7 @@ Brush opacity controls the maximum density of a single stroke. At 100%, one pass
 
 **Practical use:** Set opacity to 20–30% and make several passes over an area to gradually introduce a fill. The result is a smooth gradient of fill density rather than a mechanical on-or-off edge.
 
----
+______________________________________________________________________
 
 ## The Painting Workflow
 
@@ -85,7 +85,7 @@ Hold **Alt** and drag to erase. The brush switches to black paint, hiding the fi
 
 Zoom in (**Z** or Alt+scroll) to the mask edge. Reduce the brush size (Ctrl+drag left) and clean up jagged boundaries. Switch between paint and erase with Alt to push the edge exactly where you want it.
 
----
+______________________________________________________________________
 
 ## Techniques for Better Masks
 
@@ -94,9 +94,9 @@ Zoom in (**Z** or Alt+scroll) to the mask edge. Reduce the brush size (Ctrl+drag
 For complex shapes (faces, hands, objects with irregular boundaries):
 
 1. Set a small brush size (10–15 px), hardness 80–100%.
-2. Carefully trace the outline of the region you want to mask.
-3. Once the boundary is closed, switch to a large brush (200+ px).
-4. Fill in the interior with quick sweeping strokes.
+1. Carefully trace the outline of the region you want to mask.
+1. Once the boundary is closed, switch to a large brush (200+ px).
+1. Fill in the interior with quick sweeping strokes.
 
 This is far faster than trying to paint the whole region with a small brush, and far cleaner than trying to do it all with a large one.
 
@@ -105,8 +105,8 @@ This is far faster than trying to paint the whole region with a small brush, and
 Where two fills meet (say, a Linear fill for the face and a Scribble fill for the hair), a hard mask boundary creates an abrupt visual break. To soften it:
 
 1. Paint both masks with hardness 0% (fully feathered).
-2. Let the feathered edges overlap slightly.
-3. Both fills render at partial density in the overlap zone, creating a smooth transition.
+1. Let the feathered edges overlap slightly.
+1. Both fills render at partial density in the overlap zone, creating a smooth transition.
 
 Alternatively, paint hard masks for both fills, then go back with a large, soft brush at 30% opacity and gently erase the edge on each side. This sculpts a gradient at the boundary.
 
@@ -121,14 +121,14 @@ Use **Spacebar+drag** to pan while zoomed in. Paint a section of the mask edge, 
 Instead of painting at 100% opacity and hoping for the best:
 
 1. Set brush opacity to 25%.
-2. Make one pass over the region. The fill appears at quarter strength.
-3. Evaluate. Is the fill visible enough here? Too much?
-4. Add another pass where you want more density.
-5. Leave areas with a single pass as subtle background texture.
+1. Make one pass over the region. The fill appears at quarter strength.
+1. Evaluate. Is the fill visible enough here? Too much?
+1. Add another pass where you want more density.
+1. Leave areas with a single pass as subtle background texture.
 
 This technique works especially well with Dynamic Color enabled. A fill at 25% mask density with Dynamic Color produces watercolour-like washes of sampled source colour.
 
----
+______________________________________________________________________
 
 ## Mask Independence
 
@@ -144,21 +144,21 @@ This means you can:
 
 Think of the mask as a reusable stencil. You cut it once. Then you can spray any fill through it.
 
----
+______________________________________________________________________
 
 ## Combining Brush Masks with Other Tools
 
 The Brush is one of four mask tools. They all write to the same mask data, so you can combine them freely:
 
 1. **Start with a Rectangle mask** (I) to define a rough region.
-2. **Refine with the Brush** (B) to paint in the areas the rectangle missed, or Alt+paint to carve away areas it included.
-3. **Use Auto-Detection** to grab a distinct shape, then **switch to the Brush** to clean up the auto-detected boundary.
+1. **Refine with the Brush** (B) to paint in the areas the rectangle missed, or Alt+paint to carve away areas it included.
+1. **Use Auto-Detection** to grab a distinct shape, then **switch to the Brush** to clean up the auto-detected boundary.
 
 The mask is just a greyscale image. It doesn't care which tool painted which pixel. Mix tools within a single mask however you like.
 
 For more on combining mask tools, see [Rectangle, Ellipse, and Freeform Masks](403-shape-masks.md). For editing mask paths as vector nodes, see [Editing Mask Paths](404-refining-masks.md).
 
----
+______________________________________________________________________
 
 ## Common Mistakes
 
@@ -170,21 +170,21 @@ For more on combining mask tools, see [Rectangle, Ellipse, and Freeform Masks](4
 
 **Skipping the zoom.** Painting masks at overview zoom is like signing your name wearing oven mitts. Zoom in. Your masks will thank you.
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | How |
-|--------|-----|
-| Activate Brush | **B** |
-| Paint (reveal fill) | Click and drag |
-| Erase (hide fill) | **Alt** + click and drag |
-| Resize brush | **Ctrl** + drag left/right |
-| Soft edges | Set Hardness to 0% |
-| Hard edges | Set Hardness to 100% |
-| Gradual reveal | Set Opacity to 20–30%, paint multiple passes |
-| Clear entire mask | Edit > Clear Mask |
-| Invert mask | Edit > Invert Mask |
+| Action                     | How                                                       |
+| -------------------------- | --------------------------------------------------------- |
+| Activate Brush             | **B**                                                     |
+| Paint (reveal fill)        | Click and drag                                            |
+| Erase (hide fill)          | **Alt** + click and drag                                  |
+| Resize brush               | **Ctrl** + drag left/right                                |
+| Soft edges                 | Set Hardness to 0%                                        |
+| Hard edges                 | Set Hardness to 100%                                      |
+| Gradual reveal             | Set Opacity to 20–30%, paint multiple passes              |
+| Clear entire mask          | Edit > Clear Mask                                         |
+| Invert mask                | Edit > Invert Mask                                        |
 | Copy mask to another layer | Right-click > Copy Mask → right-click target > Paste Mask |
 
 *Next: [Rectangle, Ellipse, and Freeform Masks](403-shape-masks.md)*

@@ -4,7 +4,7 @@ Hand a charcoal stick to someone in a hurry and tell them to draw a portrait in 
 
 Scribble is the anti-Linear. Where Linear is ordered and dignified, Scribble is restless and expressive. Where Linear says "engraving," Scribble says "sketchbook." It is the fill you reach for when precision would be wrong.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ Short, irregular strokes scattered across the canvas, denser where the image is 
 
 At low density, individual strokes are clearly visible, like a sparse gesture drawing. At high density, the strokes merge into a dark, textured mass in the shadows while remaining loose and airy in the highlights. The randomness is controlled: it responds to brightness faithfully, building tone through accumulated chaotic marks rather than through orderly line spacing.
 
----
+______________________________________________________________________
 
 ## When to Use Scribble
 
@@ -23,24 +23,24 @@ At low density, individual strokes are clearly visible, like a sparse gesture dr
 - **Mixed-media compositions:** Scribble for textured areas (hair, clothing) combined with [Linear](202-linear.md) or [Trace](208-trace.md) for structured areas (skin, eyes). The two registers set each other off.
 - **Abstract and non-representational art:** At extreme settings, Scribble produces pure texture that barely references the source image.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Interval** | Controls the average spacing between scribble strokes, in mm. Lower values pack more strokes. | 0.5 mm for dense charcoal. 1.5 mm for moderate sketch. 4--6 mm for sparse gesture marks. |
-| **Angle** | Sets the dominant stroke direction. Individual strokes vary around this base angle. | 0° for generally horizontal scribble. 45° for diagonal energy. 90° for vertical marks. The variance around the angle is what gives Scribble its chaotic character. |
-| **Randomization** | Controls how much individual strokes deviate from the base angle and spacing. 0--100%. | 30% for directional scribble (strokes mostly follow the angle). 50--70% for balanced chaos. 90--100% for maximum disorder. |
-| **Dispersion** | Controls perpendicular scatter of strokes from their baseline positions. | Low (5) for tight, controlled scribble. Medium (15--25) for natural sketch energy. High (40+) for explosive scatter. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Thick mode enhances the charcoal effect. Linear for balanced tonal rendering. |
-| **Smoothing** | Controls curvature of individual scribble strokes. Low = angular. High = flowing. | 10--20 for scratchy, angular marks (pencil on rough paper). 40--60 for smoother strokes (felt-tip or charcoal). |
-| **Image Threshold** | Histogram handles for brightness range. | Full range for complete tonal rendering. Narrow to shadows only for a sketch-on-white effect. |
-| **Dynamic Color** | Strokes sample source image colours. | Off for monochrome sketch. On with short segments (1--3 mm) for coloured scribble. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. 0.5 for fine pen marks. 2.0 for bold charcoal strokes. |
-| **Shear** | Distortion angle applied to strokes. | 0 default. Small values (5--10°) add a slanted, wind-blown quality. |
+| Parameter            | What It Does                                                                                  | Recommended Starting Values                                                                                                                                        |
+| -------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Interval**         | Controls the average spacing between scribble strokes, in mm. Lower values pack more strokes. | 0.5 mm for dense charcoal. 1.5 mm for moderate sketch. 4--6 mm for sparse gesture marks.                                                                           |
+| **Angle**            | Sets the dominant stroke direction. Individual strokes vary around this base angle.           | 0° for generally horizontal scribble. 45° for diagonal energy. 90° for vertical marks. The variance around the angle is what gives Scribble its chaotic character. |
+| **Randomization**    | Controls how much individual strokes deviate from the base angle and spacing. 0--100%.        | 30% for directional scribble (strokes mostly follow the angle). 50--70% for balanced chaos. 90--100% for maximum disorder.                                         |
+| **Dispersion**       | Controls perpendicular scatter of strokes from their baseline positions.                      | Low (5) for tight, controlled scribble. Medium (15--25) for natural sketch energy. High (40+) for explosive scatter.                                               |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.                                   | Thick mode enhances the charcoal effect. Linear for balanced tonal rendering.                                                                                      |
+| **Smoothing**        | Controls curvature of individual scribble strokes. Low = angular. High = flowing.             | 10--20 for scratchy, angular marks (pencil on rough paper). 40--60 for smoother strokes (felt-tip or charcoal).                                                    |
+| **Image Threshold**  | Histogram handles for brightness range.                                                       | Full range for complete tonal rendering. Narrow to shadows only for a sketch-on-white effect.                                                                      |
+| **Dynamic Color**    | Strokes sample source image colours.                                                          | Off for monochrome sketch. On with short segments (1--3 mm) for coloured scribble.                                                                                 |
+| **Multiplier**       | Scales overall stroke width.                                                                  | 1.0 default. 0.5 for fine pen marks. 2.0 for bold charcoal strokes.                                                                                                |
+| **Shear**            | Distortion angle applied to strokes.                                                          | 0 default. Small values (5--10°) add a slanted, wind-blown quality.                                                                                                |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Textured Photo with Energetic Scribble
 
@@ -84,7 +84,7 @@ If the marks feel too uniform, increase Randomization. If the density is too eve
 
 Duplicate the fill. Set the copy's colour to a warm brown or ochre. Reduce its Multiplier to 0.7 (thinner strokes). Offset its Angle by 30° from the first fill. The two overlapping scribble layers in different colours create the impression of a charcoal sketch with a warm-toned underpainting, a classic fine-art technique.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -138,7 +138,7 @@ The strokes lean uniformly to one side while maintaining their chaotic character
 
 Dynamic Color on, short segment length (1--2 mm), dense interval (0.6 mm). Each scribble mark picks up the source colour beneath it. The result is a frenetic, Fauvist pointillism: thousands of coloured marks that build into a representational image. Looser and more energetic than [Halftone](207-halftone.md) pointillism, with more personality than [Linear](202-linear.md) Dynamic Color.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -149,6 +149,6 @@ Dynamic Color on, short segment length (1--2 mm), dense interval (0.6 mm). Each 
 - **Scribble exports as many short paths.** Unlike Spiral (one path) or Linear (few long paths), Scribble generates a large number of short, individual strokes. This can make SVG files larger and slower in downstream vector editors. If file size matters, increase Interval to reduce total stroke count.
 - **Scribble is the most "human" fill.** It is the one that most convincingly suggests a hand was involved. If your goal is to produce art that looks hand-made rather than computer-generated, Scribble (alone or combined with Handmade) is your strongest tool.
 
----
+______________________________________________________________________
 
 *Previous: [Wireframe: Dimensional Lattice](209-wireframe.md) | Next: [Fractal: Space-Filling Curves](211-fractal.md)*

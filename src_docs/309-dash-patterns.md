@@ -18,14 +18,14 @@ The pattern repeats along the entire stroke: 3 mm visible, 2 mm invisible, 3 mm 
 
 ### Common Patterns
 
-| Dash | Gap | Result | Use Case |
-|------|-----|--------|----------|
-| 3.0 mm | 3.0 mm | Even dashes. Equal mark and space. | General-purpose dashed lines, stitching guides. |
-| 1.0 mm | 1.0 mm | Fine dashes. A subtle broken line. | Fold lines, construction marks, secondary contours. |
-| 0.3 mm | 1.5 mm | Dots (short dash, long gap). | Dotted borders, gentle boundaries, stipple approximation. |
-| 8.0 mm | 2.0 mm | Long dashes. Mostly continuous with brief interruptions. | Highway-style road markings, casual break effects. |
-| 5.0 mm | 1.0 mm | Long dash, short gap. Almost continuous. | Subtle texture variation within otherwise solid lines. |
-| 2.0 mm | 0.5 mm | Short dash, tiny gap. A quick rhythm. | Fabric stitching, embroidery path guides. |
+| Dash   | Gap    | Result                                                   | Use Case                                                  |
+| ------ | ------ | -------------------------------------------------------- | --------------------------------------------------------- |
+| 3.0 mm | 3.0 mm | Even dashes. Equal mark and space.                       | General-purpose dashed lines, stitching guides.           |
+| 1.0 mm | 1.0 mm | Fine dashes. A subtle broken line.                       | Fold lines, construction marks, secondary contours.       |
+| 0.3 mm | 1.5 mm | Dots (short dash, long gap).                             | Dotted borders, gentle boundaries, stipple approximation. |
+| 8.0 mm | 2.0 mm | Long dashes. Mostly continuous with brief interruptions. | Highway-style road markings, casual break effects.        |
+| 5.0 mm | 1.0 mm | Long dash, short gap. Almost continuous.                 | Subtle texture variation within otherwise solid lines.    |
+| 2.0 mm | 0.5 mm | Short dash, tiny gap. A quick rhythm.                    | Fabric stitching, embroidery path guides.                 |
 
 ### Dashes and Stroke Thickness
 
@@ -55,8 +55,8 @@ Imagine two fills stacked:
 If Fill B has "Can cut other fills" enabled and Fill A has "Can be cut by other fills" enabled:
 
 1. Fill B's dashes are generated normally: 4 mm visible segments separated by 4 mm gaps.
-2. Where Fill B's visible dash segments cross Fill A's strokes, Fill A's strokes are interrupted. The portions of Fill A that lie beneath Fill B's dashes are removed.
-3. Where Fill B's gaps fall, Fill A's strokes remain intact.
+1. Where Fill B's visible dash segments cross Fill A's strokes, Fill A's strokes are interrupted. The portions of Fill A that lie beneath Fill B's dashes are removed.
+1. Where Fill B's gaps fall, Fill A's strokes remain intact.
 
 The result: Fill A's horizontal lines are broken wherever Fill B's vertical dashes cross them. Fill B's vertical dashes are fully visible. The composite looks like Fill B passes over Fill A.
 
@@ -64,12 +64,12 @@ The result: Fill A's horizontal lines are broken wherever Fill B's vertical dash
 
 The **Cut Orientation** dropdown controls the direction in which cuts are applied:
 
-| Mode | Behaviour |
-|------|-----------|
-| **Horizontal** | Cuts are applied only along the horizontal axis. Vertical crossings are ignored. |
-| **Vertical** | Cuts are applied only along the vertical axis. Horizontal crossings are ignored. |
-| **Both** | Cuts are applied in both directions. Every crossing point creates a cut. |
-| **Auto** | Vexy Lines chooses the orientation based on the angle difference between the fills. This is the default and works well for most cross-hatching scenarios. |
+| Mode           | Behaviour                                                                                                                                                 |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Horizontal** | Cuts are applied only along the horizontal axis. Vertical crossings are ignored.                                                                          |
+| **Vertical**   | Cuts are applied only along the vertical axis. Horizontal crossings are ignored.                                                                          |
+| **Both**       | Cuts are applied in both directions. Every crossing point creates a cut.                                                                                  |
+| **Auto**       | Vexy Lines chooses the orientation based on the angle difference between the fills. This is the default and works well for most cross-hatching scenarios. |
 
 For simple two-fill interactions, Auto is usually correct. Switch to a specific orientation when the automatic choice produces unwanted cuts, for example when two fills are at similar angles and Auto cannot determine a clean cut direction.
 
@@ -81,9 +81,9 @@ Weaving is the most striking use of the overlap system. It creates the illusion 
 
 1. **Fill A:** Linear, Angle 0°, Interval 2 mm. Dash length 4 mm, Gap length 4 mm. Enable "Can cut other fills" and "Can be cut by other fills."
 
-2. **Fill B:** Linear, Angle 90°, Interval 2 mm. Dash length 4 mm, Gap length 4 mm. Enable "Can cut other fills" and "Can be cut by other fills." **Offset the dash pattern** using Shift so Fill B's dashes begin at a different point than Fill A's.
+1. **Fill B:** Linear, Angle 90°, Interval 2 mm. Dash length 4 mm, Gap length 4 mm. Enable "Can cut other fills" and "Can be cut by other fills." **Offset the dash pattern** using Shift so Fill B's dashes begin at a different point than Fill A's.
 
-3. The critical detail is the offset. If both fills start their dash patterns at the same position, the cuts align and you get a simple grid with holes. If Fill B's dashes are offset by half a period (shift by 4 mm, one dash length), the over-under pattern alternates at each intersection:
+1. The critical detail is the offset. If both fills start their dash patterns at the same position, the cuts align and you get a simple grid with holes. If Fill B's dashes are offset by half a period (shift by 4 mm, one dash length), the over-under pattern alternates at each intersection:
 
    - At intersection 1: Fill A's dash is present, Fill B's gap falls here, so Fill A is visible (appears "on top").
    - At intersection 2: Fill A's gap falls here, Fill B's dash is present, so Fill B is visible (appears "on top").
@@ -93,22 +93,22 @@ Weaving is the most striking use of the overlap system. It creates the illusion 
 
 ### Weave Parameters
 
-| Parameter | Effect on Weave |
-|-----------|----------------|
-| Dash length | Controls how long each "over" segment is. Longer dashes = longer visible runs before the thread dips under. |
-| Gap length | Controls how long each "under" segment is. Longer gaps = longer hidden runs. |
-| Interval | Controls the thread spacing. Tighter interval = denser weave. |
-| Thickness | Controls the thread weight. Thicker strokes = heavier fabric appearance. |
-| Angle difference | Controls the weave angle. 0/90 = plain weave. 0/45 = twill. Other combinations produce exotic patterns. |
+| Parameter        | Effect on Weave                                                                                             |
+| ---------------- | ----------------------------------------------------------------------------------------------------------- |
+| Dash length      | Controls how long each "over" segment is. Longer dashes = longer visible runs before the thread dips under. |
+| Gap length       | Controls how long each "under" segment is. Longer gaps = longer hidden runs.                                |
+| Interval         | Controls the thread spacing. Tighter interval = denser weave.                                               |
+| Thickness        | Controls the thread weight. Thicker strokes = heavier fabric appearance.                                    |
+| Angle difference | Controls the weave angle. 0/90 = plain weave. 0/45 = twill. Other combinations produce exotic patterns.     |
 
 ### Weave Variations
 
-| Fill A Angle | Fill B Angle | Weave Type |
-|-------------|-------------|------------|
-| 0° | 90° | Plain weave (like burlap or canvas) |
-| 0° | 45° | Twill weave (like denim) |
-| 0° | 60° | Oblique weave (decorative, less naturalistic) |
-| 30° | 120° | Diamond weave (rotated plain weave) |
+| Fill A Angle | Fill B Angle | Weave Type                                    |
+| ------------ | ------------ | --------------------------------------------- |
+| 0°           | 90°          | Plain weave (like burlap or canvas)           |
+| 0°           | 45°          | Twill weave (like denim)                      |
+| 0°           | 60°          | Oblique weave (decorative, less naturalistic) |
+| 30°          | 120°         | Diamond weave (rotated plain weave)           |
 
 ## Dashes for Physical Output
 
@@ -133,14 +133,14 @@ Dashed fills sent to a laser engraver produce a textured surface: short burns se
 ## Step-by-Step: Creating a Basic Weave
 
 1. Add a Linear fill at 0°. Set Interval to 2.5 mm, Thickness to Linear mode with Min 0.3 mm and Max 1.5 mm.
-2. Set Dash Length to 5 mm and Gap Length to 5 mm.
-3. Enable both "Can cut other fills" and "Can be cut by other fills."
-4. Clone the fill (see [Clones and Overlap Control](311-clones-overlap.md)). The clone inherits all parameters.
-5. Change the clone's Angle to 90°.
-6. Change the clone's Colour to a contrasting value, for example dark blue against the original's dark red, for example.
-7. Shift the clone's dash offset: set Shift X or Shift Y to 5 mm (one dash length). This creates the alternating over-under alignment.
-8. Refresh. The two fills should now weave visually, each appearing to pass over and under the other at alternating intersections.
-9. Fine-tune by adjusting Dash and Gap lengths. Shorter values produce a tighter weave. Longer values produce a looser, more open fabric.
+1. Set Dash Length to 5 mm and Gap Length to 5 mm.
+1. Enable both "Can cut other fills" and "Can be cut by other fills."
+1. Clone the fill (see [Clones and Overlap Control](311-clones-overlap.md)). The clone inherits all parameters.
+1. Change the clone's Angle to 90°.
+1. Change the clone's Colour to a contrasting value, for example dark blue against the original's dark red, for example.
+1. Shift the clone's dash offset: set Shift X or Shift Y to 5 mm (one dash length). This creates the alternating over-under alignment.
+1. Refresh. The two fills should now weave visually, each appearing to pass over and under the other at alternating intersections.
+1. Fine-tune by adjusting Dash and Gap lengths. Shorter values produce a tighter weave. Longer values produce a looser, more open fabric.
 
 ## Further Reading
 

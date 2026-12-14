@@ -4,7 +4,7 @@ Pick a photograph. Any photograph. Vexy Lines can transform it into parallel eng
 
 This chapter is your map to all twelve.
 
----
+______________________________________________________________________
 
 ## The Brightness Rule
 
@@ -14,7 +14,7 @@ This single rule drives everything. Once you internalise it, every fill becomes 
 
 The Image Threshold histogram lets you override which brightness range matters. Drag the shadow handle right to ignore light areas. Drag the highlight handle left to ignore dark areas. Isolate midtones by squeezing both inward. Stack multiple fills, each responding to a different brightness slice, and you get layered compositions where shadows receive one treatment and highlights another.
 
----
+______________________________________________________________________
 
 ## Fill Families
 
@@ -50,26 +50,26 @@ These fills use unconventional stroke strategies. Scribble generates chaotic han
 
 **Use when:** You want expressive textures, total creative control, or a dimensional effect that none of the geometric fills provide.
 
----
+______________________________________________________________________
 
 ## The Comparison Table
 
-| Fill | Visual Character | Best For | Key Parameters |
-|------|-----------------|----------|----------------|
-| [Linear](202-linear.md) | Parallel straight lines | Engravings, crosshatch, banknotes | Interval, Angle, Shift, Randomization |
-| [Wave](203-wave.md) | Flowing parallel curves | Art Nouveau, landscapes, fabric | Wave Height, Wave Length, Curviness, Phase Shift |
-| [Circular](204-circular.md) | Concentric rings | Ripples, tree rings, topographic maps | Center X/Y, Interval |
-| [Spiral](205-spiral.md) | Single continuous winding line | Vinyl records, fingerprints, hypnotic effects | Center X/Y, Interval, Direction |
-| [Radial](206-radial.md) | Rays from a center point | Sunbursts, propaganda, starbursts | Center X/Y, Distance, Random Distance |
-| [Halftone](207-halftone.md) | Dots or shapes on a grid | Newspaper print, pop art, stippling | Shape, Grid/Random, Morphing |
-| [Trace](208-trace.md) | Edge-detection contour paths | Logos, silhouettes, contour maps | Smoothing, Min Spot Size, Image Threshold |
-| [Wireframe](209-wireframe.md) | 3D deforming grid | Retro computing, vaporwave, terrain | Grid density, Depth |
-| [Scribble](210-scribble.md) | Chaotic hand-drawn strokes | Charcoal sketches, gesture drawing | Density, Stroke length, Randomization |
-| [Fractal](211-fractal.md) | Space-filling Peano curves | Maze art, mathematical patterns | Fractal depth/iteration |
-| [Text](212-text.md) | Characters forming images | Typographic portraits, ASCII art | Character set, Font, Size |
-| [Handmade](213-handmade.md) | User-drawn strokes repeated | Custom textures, calligraphy | Mode (Manual/Blend/Balanced), Source strokes |
+| Fill                          | Visual Character               | Best For                                      | Key Parameters                                   |
+| ----------------------------- | ------------------------------ | --------------------------------------------- | ------------------------------------------------ |
+| [Linear](202-linear.md)       | Parallel straight lines        | Engravings, crosshatch, banknotes             | Interval, Angle, Shift, Randomization            |
+| [Wave](203-wave.md)           | Flowing parallel curves        | Art Nouveau, landscapes, fabric               | Wave Height, Wave Length, Curviness, Phase Shift |
+| [Circular](204-circular.md)   | Concentric rings               | Ripples, tree rings, topographic maps         | Center X/Y, Interval                             |
+| [Spiral](205-spiral.md)       | Single continuous winding line | Vinyl records, fingerprints, hypnotic effects | Center X/Y, Interval, Direction                  |
+| [Radial](206-radial.md)       | Rays from a center point       | Sunbursts, propaganda, starbursts             | Center X/Y, Distance, Random Distance            |
+| [Halftone](207-halftone.md)   | Dots or shapes on a grid       | Newspaper print, pop art, stippling           | Shape, Grid/Random, Morphing                     |
+| [Trace](208-trace.md)         | Edge-detection contour paths   | Logos, silhouettes, contour maps              | Smoothing, Min Spot Size, Image Threshold        |
+| [Wireframe](209-wireframe.md) | 3D deforming grid              | Retro computing, vaporwave, terrain           | Grid density, Depth                              |
+| [Scribble](210-scribble.md)   | Chaotic hand-drawn strokes     | Charcoal sketches, gesture drawing            | Density, Stroke length, Randomization            |
+| [Fractal](211-fractal.md)     | Space-filling Peano curves     | Maze art, mathematical patterns               | Fractal depth/iteration                          |
+| [Text](212-text.md)           | Characters forming images      | Typographic portraits, ASCII art              | Character set, Font, Size                        |
+| [Handmade](213-handmade.md)   | User-drawn strokes repeated    | Custom textures, calligraphy                  | Mode (Manual/Blend/Balanced), Source strokes     |
 
----
+______________________________________________________________________
 
 ## Decision Flowchart
 
@@ -108,32 +108,32 @@ Yes --> [Wireframe](209-wireframe.md)
 **Do you want multiple techniques combined?**
 Yes --> [Combining Fills](214-combining-fills.md)
 
----
+______________________________________________________________________
 
 ## Shared Parameters
 
 Most fills share a common set of parameters. Understanding these once means understanding them everywhere.
 
-| Parameter | What It Does | Range | Notes |
-|-----------|-------------|-------|-------|
-| **Interval** | Spacing between strokes | 0.1--100 mm | Small = dense, detailed. Large = sparse, bold. |
-| **Angle** | Rotation of the fill pattern | 0--360° | 0° = horizontal, 90° = vertical, 45° = diagonal. |
-| **Stroke Thickness** | How brightness maps to line weight | Linear / Thick / Thin modes | Dark pixels = thick lines. Three curve shapes control the mapping. |
-| **Image Threshold** | Which brightness range the fill responds to | Histogram handles | Drag to isolate shadows, midtones, or highlights. |
-| **Randomization** | Breaks mechanical perfection | 0--100% | Low = precise. High = organic, hand-drawn. |
-| **Smoothing** | Curve refinement | 0--100 | Low = angular/pixelated. High = flowing. |
-| **Shift** | Offsets pattern perpendicular to stroke direction | mm | Essential for layering multiple fills without overlap. |
-| **Dynamic Color** | Strokes sample source image colours | On/Off + segment length | Short segments = rapid colour shifts. Long = smooth gradients. |
+| Parameter            | What It Does                                      | Range                       | Notes                                                              |
+| -------------------- | ------------------------------------------------- | --------------------------- | ------------------------------------------------------------------ |
+| **Interval**         | Spacing between strokes                           | 0.1--100 mm                 | Small = dense, detailed. Large = sparse, bold.                     |
+| **Angle**            | Rotation of the fill pattern                      | 0--360°                     | 0° = horizontal, 90° = vertical, 45° = diagonal.                   |
+| **Stroke Thickness** | How brightness maps to line weight                | Linear / Thick / Thin modes | Dark pixels = thick lines. Three curve shapes control the mapping. |
+| **Image Threshold**  | Which brightness range the fill responds to       | Histogram handles           | Drag to isolate shadows, midtones, or highlights.                  |
+| **Randomization**    | Breaks mechanical perfection                      | 0--100%                     | Low = precise. High = organic, hand-drawn.                         |
+| **Smoothing**        | Curve refinement                                  | 0--100                      | Low = angular/pixelated. High = flowing.                           |
+| **Shift**            | Offsets pattern perpendicular to stroke direction | mm                          | Essential for layering multiple fills without overlap.             |
+| **Dynamic Color**    | Strokes sample source image colours               | On/Off + segment length     | Short segments = rapid colour shifts. Long = smooth gradients.     |
 
 ### Emboss / Bas-Relief
 
 Any fill can simulate a 3D raised or recessed appearance:
 
-| Parameter | What It Does |
-|-----------|-------------|
-| **bsrf_rise** | Height of the emboss effect |
-| **bsrf_smoothness** | How gradually the 3D shading transitions |
-| **bsrf_random** | Adds irregularity to the embossed surface |
+| Parameter           | What It Does                              |
+| ------------------- | ----------------------------------------- |
+| **bsrf_rise**       | Height of the emboss effect               |
+| **bsrf_smoothness** | How gradually the 3D shading transitions  |
+| **bsrf_random**     | Adds irregularity to the embossed surface |
 
 ### Overlap Control
 
@@ -145,7 +145,7 @@ When multiple fills coexist, overlap parameters choreograph their interactions:
 
 See [Combining Fills](214-combining-fills.md) for detailed layering strategies.
 
----
+______________________________________________________________________
 
 ## Where to Go Next
 

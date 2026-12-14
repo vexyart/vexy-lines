@@ -2,7 +2,7 @@
 
 Flat vector patterns are elegant. Flat vector patterns bent around a bottle, draped over a waving flag, or spiralling through a twisted ribbon are something else. Mesh warping takes any fill (Linear, Wave, Halftone, all twelve) and maps it onto a deformable surface, turning two-dimensional line work into something that reads as three-dimensional.
 
----
+______________________________________________________________________
 
 ## What a Mesh Does
 
@@ -12,18 +12,18 @@ The mesh doesn't change your fill parameters. Interval is still 1.5 mm, Angle is
 
 Think of it as placing your fill artwork on a sheet of rubber, then pushing and pulling that rubber into a new shape. The art stretches and compresses with the surface.
 
----
+______________________________________________________________________
 
 ## Adding a Mesh
 
 1. Select a fill layer in the Layers Panel.
-2. Click the **Mesh** button in the Properties Panel (or toolbar; it looks like a grid icon).
-3. A dialog offers six templates. Choose one.
-4. The mesh appears over your fill, and the fill immediately warps to match the template's shape.
+1. Click the **Mesh** button in the Properties Panel (or toolbar; it looks like a grid icon).
+1. A dialog offers six templates. Choose one.
+1. The mesh appears over your fill, and the fill immediately warps to match the template's shape.
 
 You can also start from scratch with a flat Rectangle template and edit it into any shape you want.
 
----
+______________________________________________________________________
 
 ## The Six Templates
 
@@ -71,7 +71,7 @@ A spiralling band that twists through space. This is the most dramatic template:
 
 Every template is just a starting configuration of points and edges. Once applied, you can reshape any template into anything. The "custom" mesh is whatever you make of the starting template.
 
----
+______________________________________________________________________
 
 ## Editing Mesh Points
 
@@ -105,7 +105,7 @@ Select an edge and press **Delete**. The mesh face that relied on that edge beco
 
 **Use for:** Creating windows, cutouts, or irregular mesh shapes. A donut with deleted inner edges becomes a disc. A rectangle with a deleted centre face becomes a frame.
 
----
+______________________________________________________________________
 
 ## Practical Projects
 
@@ -114,35 +114,35 @@ Select an edge and press **Delete**. The mesh face that relied on that edge beco
 You have a product photo of a wine bottle and want the label to look like it was engraved directly onto the glass.
 
 1. Create a new fill layer with Linear fill: angle 0°, interval 1.0 mm, thickness mode Thick.
-2. Mask the fill to the label area using auto-detection or the Freeform tool.
-3. Click Mesh → choose **Donut** (for a cylinder, the donut's curvature matches).
-4. Reshape the donut to match the bottle's curvature: drag the left and right edges to align with the label's visible boundaries. Drag the top and bottom edges to match the label height.
-5. The linear strokes now curve with the bottle's surface. Strokes at the edges compress (the cylinder curves away from the viewer), creating a convincing 3D wrap.
-6. Enable [Hidden Strokes Removal](406-hidden-strokes.md) if the mesh folds over itself.
+1. Mask the fill to the label area using auto-detection or the Freeform tool.
+1. Click Mesh → choose **Donut** (for a cylinder, the donut's curvature matches).
+1. Reshape the donut to match the bottle's curvature: drag the left and right edges to align with the label's visible boundaries. Drag the top and bottom edges to match the label height.
+1. The linear strokes now curve with the bottle's surface. Strokes at the edges compress (the cylinder curves away from the viewer), creating a convincing 3D wrap.
+1. Enable [Hidden Strokes Removal](406-hidden-strokes.md) if the mesh folds over itself.
 
 ### Draping Waves Over a Landscape
 
 You have a landscape photo and want the fill to feel like it rolls over the hills.
 
 1. Create a Wave fill layer: wave height 3 mm, wave length 8 mm, interval 2.0 mm.
-2. Click Mesh → choose **Rising** (it matches rolling terrain).
-3. Drag the mesh points to follow the contour of the hillscape: peaks where the hills peak, valleys where the terrain dips.
-4. Add points (Alt+click on edges) where the terrain has complex curvature that the default grid can't capture.
-5. The Wave fill now appears to flow *over* the terrain, compressing on the near sides of hills and stretching on the far sides.
+1. Click Mesh → choose **Rising** (it matches rolling terrain).
+1. Drag the mesh points to follow the contour of the hillscape: peaks where the hills peak, valleys where the terrain dips.
+1. Add points (Alt+click on edges) where the terrain has complex curvature that the default grid can't capture.
+1. The Wave fill now appears to flow *over* the terrain, compressing on the near sides of hills and stretching on the far sides.
 
 ### Creating a Spiralling Ribbon
 
 For certificate designs, decorative borders, or ornamental illustration:
 
 1. Create a Linear fill: angle 15°, interval 0.8 mm, thickness mode Linear.
-2. Mask to a horizontal band across the canvas.
-3. Click Mesh → choose **Ribbon**.
-4. Adjust the ribbon's width by moving edge points inward or outward.
-5. Adjust twist tightness by moving interior points closer together (tighter spiral) or farther apart (gentler spiral).
-6. Enable Hidden Strokes Removal for physical realism.
-7. Add a second fill (same parameters, different colour or angle) with the same mesh for a two-tone ribbon effect.
+1. Mask to a horizontal band across the canvas.
+1. Click Mesh → choose **Ribbon**.
+1. Adjust the ribbon's width by moving edge points inward or outward.
+1. Adjust twist tightness by moving interior points closer together (tighter spiral) or farther apart (gentler spiral).
+1. Enable Hidden Strokes Removal for physical realism.
+1. Add a second fill (same parameters, different colour or angle) with the same mesh for a two-tone ribbon effect.
 
----
+______________________________________________________________________
 
 ## Performance Considerations
 
@@ -155,7 +155,7 @@ Mesh warping is computationally expensive. Every stroke in the fill must be tran
 - **Reduce canvas size** if you're experimenting. A 1000×1000 px source image renders mesh-warped fills much faster than a 5000×5000 px one. Scale up after the mesh is finalised.
 - **Simplify the mesh.** Fewer points and edges mean faster warping. Only add points where you genuinely need finer control.
 
----
+______________________________________________________________________
 
 ## Mesh + Mask Interaction
 
@@ -166,25 +166,25 @@ The mesh warps the fill *after* the mask is applied. This means:
 
 This is usually what you want: the mask and fill move together as a unit on the mesh surface. But be aware that a mask painted on the flat canvas will look different once the mesh bends it. Paint your mask, *then* apply the mesh, or accept that you'll need to adjust the mask after warping.
 
----
+______________________________________________________________________
 
 ## Summary
 
-| Action | How |
-|--------|-----|
-| Add mesh | Select fill → Mesh button → choose template |
-| Select mesh point | Click point |
-| Move mesh point | Drag selected point |
-| Add mesh point | Alt+click on a mesh edge |
-| Delete mesh edge | Select edge → Delete key |
-| Remove mesh entirely | Select fill → Mesh button → Remove Mesh |
+| Action               | How                                         |
+| -------------------- | ------------------------------------------- |
+| Add mesh             | Select fill → Mesh button → choose template |
+| Select mesh point    | Click point                                 |
+| Move mesh point      | Drag selected point                         |
+| Add mesh point       | Alt+click on a mesh edge                    |
+| Delete mesh edge     | Select edge → Delete key                    |
+| Remove mesh entirely | Select fill → Mesh button → Remove Mesh     |
 
-| Template | Shape | Primary Use |
-|----------|-------|-------------|
-| Rectangle | Perspective grid | Angled surfaces, product mockups |
-| Donut | Circular ring | Cylindrical wraps, coins, medallions |
-| Rising | Upward wave | Flags, banners, ascending motion |
-| Falling | Downward wave | Drooping fabric, gravity effects |
-| Ribbon | Spiralling band | Twisted ribbons, decorative scrollwork |
+| Template  | Shape            | Primary Use                            |
+| --------- | ---------------- | -------------------------------------- |
+| Rectangle | Perspective grid | Angled surfaces, product mockups       |
+| Donut     | Circular ring    | Cylindrical wraps, coins, medallions   |
+| Rising    | Upward wave      | Flags, banners, ascending motion       |
+| Falling   | Downward wave    | Drooping fabric, gravity effects       |
+| Ribbon    | Spiralling band  | Twisted ribbons, decorative scrollwork |
 
 *Next: [Hidden Strokes Removal](406-hidden-strokes.md)*

@@ -25,11 +25,11 @@ When Auto Refresh is **off**, changing parameters does *not* update the canvas. 
 This is the most commonly used manual refresh. The typical workflow:
 
 1. Turn off Auto Refresh.
-2. Select a fill layer.
-3. Adjust Interval, Angle, Threshold, and other parameters.
-4. Click **Refresh Fill** to see the result.
-5. If it needs more tweaking, adjust and click Refresh Fill again.
-6. Move to the next fill layer.
+1. Select a fill layer.
+1. Adjust Interval, Angle, Threshold, and other parameters.
+1. Click **Refresh Fill** to see the result.
+1. If it needs more tweaking, adjust and click Refresh Fill again.
+1. Move to the next fill layer.
 
 ### Refresh All (Manual, Entire Document)
 
@@ -44,11 +44,13 @@ Refresh All is the heaviest operation. On a complex document, it may take notice
 Here's the workflow that experienced Vexy Lines users converge on:
 
 **For exploration (new document, few fills):**
+
 - Auto Refresh: **On**
 - Drag sliders freely, see instant feedback.
 - Turn Auto Refresh off only if you notice lag.
 
 **For production (complex document, many fills):**
+
 - Auto Refresh: **Off**
 - Work on one fill at a time.
 - Use **Refresh Fill** after adjusting each fill.
@@ -83,14 +85,14 @@ The most common cause: a very small **Interval** value on a very large canvas. A
 
 Rough guidelines:
 
-| Document Size | Minimum Comfortable Interval |
-|--------------|------------------------------|
-| Business card / small icon | 0.3 mm |
-| A5 / Half letter | 0.5 mm |
-| A4 / Letter | 0.7 mm |
-| A3 / Tabloid | 1.0 mm |
-| A2 / Poster | 1.5 mm |
-| Larger | 2.0 mm+ |
+| Document Size              | Minimum Comfortable Interval |
+| -------------------------- | ---------------------------- |
+| Business card / small icon | 0.3 mm                       |
+| A5 / Half letter           | 0.5 mm                       |
+| A4 / Letter                | 0.7 mm                       |
+| A3 / Tabloid               | 1.0 mm                       |
+| A2 / Poster                | 1.5 mm                       |
+| Larger                     | 2.0 mm+                      |
 
 These are starting points, not hard rules. Your computer's speed, the number of fills, and your patience all factor in.
 
@@ -105,24 +107,24 @@ These are starting points, not hard rules. Your computer's speed, the number of 
 If you've already triggered one and the application is sluggish or unresponsive:
 
 1. **Wait.** If the application is still computing, it may finish eventually. Give it a minute or two.
-2. **Force quit and reopen.** If the application is completely frozen, force quit (**Cmd+Option+Esc** on macOS, **Ctrl+Alt+Delete > Task Manager** on Windows) and reopen. If Auto Save captured the dense state, you'll need to quickly change the Interval before the auto-refresh triggers again.
-3. **Turn off Auto Refresh immediately** after reopening, before the dense fill recalculates.
-4. **Increase the Interval** to a sane value.
-5. **Manually refresh** when ready.
+1. **Force quit and reopen.** If the application is completely frozen, force quit (**Cmd+Option+Esc** on macOS, **Ctrl+Alt+Delete > Task Manager** on Windows) and reopen. If Auto Save captured the dense state, you'll need to quickly change the Interval before the auto-refresh triggers again.
+1. **Turn off Auto Refresh immediately** after reopening, before the dense fill recalculates.
+1. **Increase the Interval** to a sane value.
+1. **Manually refresh** when ready.
 
 If the saved file itself is so dense that it freezes on open, and you can't turn off Auto Refresh fast enough, you have two options: open the `.~lines` backup file (which may contain a pre-density-bomb state), or, for the technically adventurous, open the `.lines` file in a text editor and manually change the Interval value in the XML before reopening in Vexy Lines.
 
 ## Performance Tips
 
-| Tip | Why It Helps |
-|-----|-------------|
-| Turn off Auto Refresh for complex documents | Eliminates redundant recalculations during parameter exploration |
-| Use Refresh Fill instead of Refresh All | Recalculates one fill instead of all of them |
-| Hide layers you're not working on | Hidden layers may skip computation (depending on version) |
-| Use Fast rendering quality for exploration | Reduces computation per refresh cycle |
-| Start with larger Intervals, refine later | Avoids heavy computation during the exploratory phase |
-| Match Interval to document size | Prevents accidentally generating too many strokes |
-| Save before experimenting with small Intervals | Gives you a safe state to return to |
+| Tip                                            | Why It Helps                                                     |
+| ---------------------------------------------- | ---------------------------------------------------------------- |
+| Turn off Auto Refresh for complex documents    | Eliminates redundant recalculations during parameter exploration |
+| Use Refresh Fill instead of Refresh All        | Recalculates one fill instead of all of them                     |
+| Hide layers you're not working on              | Hidden layers may skip computation (depending on version)        |
+| Use Fast rendering quality for exploration     | Reduces computation per refresh cycle                            |
+| Start with larger Intervals, refine later      | Avoids heavy computation during the exploratory phase            |
+| Match Interval to document size                | Prevents accidentally generating too many strokes                |
+| Save before experimenting with small Intervals | Gives you a safe state to return to                              |
 
 ## Before You Export
 

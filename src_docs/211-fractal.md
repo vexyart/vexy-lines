@@ -4,7 +4,7 @@ In 1890, the Italian mathematician Giuseppe Peano discovered a curve that passes
 
 Fractal fill draws Peano-style space-filling curves modulated by your source image's brightness. The result looks like a labyrinth, a circuit board, a fingerprint magnified a thousand times, or a maze designed by someone who does not believe in dead ends.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ A continuous curve snakes back and forth in a recursive pattern, filling the can
 
 The stroke weight varies with image brightness throughout the path: thick through shadows, thin through highlights. From a distance, the tonal variations reconstruct the source photograph. Up close, the recursive geometric pattern is visible and mesmerising.
 
----
+______________________________________________________________________
 
 ## When to Use Fractal
 
@@ -23,23 +23,23 @@ The stroke weight varies with image brightness throughout the path: thick throug
 - **Novelty and conversation pieces:** "It is a photograph rendered as a single space-filling curve" is a reliable conversation starter.
 - **Pen-plotter and CNC work:** Like [Spiral](205-spiral.md), the continuous path is mechanically efficient for plotters and engravers that prefer not to lift the tool.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Interval** | Spacing between adjacent curve segments, in mm. Controls overall density. | 0.8 mm for dense, detailed filling. 2 mm for visible maze structure. 5 mm for bold, graphic paths. |
-| **Angle** | Rotation of the fractal pattern. | 0° for axis-aligned curves. 45° for diagonal orientation. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Linear for balanced tonal reproduction. Thick for stronger contrast. |
-| **Smoothing** | Controls how rounded the curve corners are. Low = sharp right-angle turns. High = flowing rounded turns. | 0--10 for crisp maze aesthetic (sharp corners). 30--50 for softened curves. 80+ for flowing, organic paths. |
-| **Image Threshold** | Histogram handles for brightness range. | Full range for complete tonal rendering. Narrow for high-contrast maze effect. |
-| **Randomization** | Adds irregularity to the curve path. | 0% for perfect mathematical precision. 5--15% for subtle organic variation. 30%+ for increasingly random winding. |
-| **Dynamic Color** | The curve samples source image colours as it traverses the canvas. | Off for monochrome maze. On with 2--4 mm segments for colour-mapped path. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. 0.5 for delicate tracery. 2.0 for bold labyrinth walls. |
-| **Dispersion** | Random offset applied perpendicular to the curve path. | 0 for clean geometry. 5--10 for subtle path wobble. |
+| Parameter            | What It Does                                                                                             | Recommended Starting Values                                                                                       |
+| -------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Interval**         | Spacing between adjacent curve segments, in mm. Controls overall density.                                | 0.8 mm for dense, detailed filling. 2 mm for visible maze structure. 5 mm for bold, graphic paths.                |
+| **Angle**            | Rotation of the fractal pattern.                                                                         | 0° for axis-aligned curves. 45° for diagonal orientation.                                                         |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.                                              | Linear for balanced tonal reproduction. Thick for stronger contrast.                                              |
+| **Smoothing**        | Controls how rounded the curve corners are. Low = sharp right-angle turns. High = flowing rounded turns. | 0--10 for crisp maze aesthetic (sharp corners). 30--50 for softened curves. 80+ for flowing, organic paths.       |
+| **Image Threshold**  | Histogram handles for brightness range.                                                                  | Full range for complete tonal rendering. Narrow for high-contrast maze effect.                                    |
+| **Randomization**    | Adds irregularity to the curve path.                                                                     | 0% for perfect mathematical precision. 5--15% for subtle organic variation. 30%+ for increasingly random winding. |
+| **Dynamic Color**    | The curve samples source image colours as it traverses the canvas.                                       | Off for monochrome maze. On with 2--4 mm segments for colour-mapped path.                                         |
+| **Multiplier**       | Scales overall stroke width.                                                                             | 1.0 default. 0.5 for delicate tracery. 2.0 for bold labyrinth walls.                                              |
+| **Dispersion**       | Random offset applied perpendicular to the curve path.                                                   | 0 for clean geometry. 5--10 for subtle path wobble.                                                               |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: High-Contrast Image Becoming a Maze
 
@@ -81,7 +81,7 @@ If the maze structure is not visible enough, increase Interval. If the image is 
 
 Enable Dynamic Color with a segment length of 3 mm. The curve picks up source colours as it winds across the canvas. The maze becomes a coloured path threading through the image, each section tinted by the pixel beneath it.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -132,7 +132,7 @@ Three Fractal fills, each targeting a different brightness range, each in a diff
 
 Each Peano curve fills its tonal band independently. The three colour layers overlap in the mid-range and separate at the extremes, creating a rich, multi-toned maze composition.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -143,6 +143,6 @@ Each Peano curve fills its tonal band independently. The three colour layers ove
 - **Print large.** The recursive detail of the Peano curve rewards close inspection. At poster size or larger, viewers can lean in and trace the path with their eyes. At postcard size, the detail compresses into texture and the maze structure is lost. Design for the viewing distance that serves the content.
 - **Fractal is the fill for people who like puzzles.** The visual promise of a maze, the suggestion that there is a path to follow, a solution to find, creates engagement that purely aesthetic fills do not. Use it when you want the viewer to spend time with the piece.
 
----
+______________________________________________________________________
 
 *Previous: [Scribble: Controlled Chaos](210-scribble.md) | Next: [Text: Painting with Letters](212-text.md)*

@@ -9,18 +9,18 @@ This article maps every control in the Properties Panel so you know what lives w
 The Properties Panel is divided into collapsible sections. From top to bottom, the default order is:
 
 1. **Fill Type indicator:** shows the algorithm name and icon for the selected fill.
-2. **Colour:** static colour picker or dynamic colour toggle.
-3. **Stroke Thickness:** brightness-to-weight mapping with mode selector.
-4. **Image Threshold:** histogram with draggable shadow and highlight handles.
-5. **Interval:** distance between repeating elements.
-6. **Angle:** rotation of the fill pattern.
-7. **Randomization:** controlled chaos percentage.
-8. **Smoothing:** curve quality versus detail trade-off.
-9. **Shift:** pattern origin offset.
-10. **Dash Patterns:** dash length and gap length for dashed strokes.
-11. **Emboss / Bas-Relief:** 3D appearance through paired offset strokes.
-12. **Clones:** linked copies inheriting parent parameters.
-13. **Overlap Control:** inter-fill cutting and weaving between fills.
+1. **Colour:** static colour picker or dynamic colour toggle.
+1. **Stroke Thickness:** brightness-to-weight mapping with mode selector.
+1. **Image Threshold:** histogram with draggable shadow and highlight handles.
+1. **Interval:** distance between repeating elements.
+1. **Angle:** rotation of the fill pattern.
+1. **Randomization:** controlled chaos percentage.
+1. **Smoothing:** curve quality versus detail trade-off.
+1. **Shift:** pattern origin offset.
+1. **Dash Patterns:** dash length and gap length for dashed strokes.
+1. **Emboss / Bas-Relief:** 3D appearance through paired offset strokes.
+1. **Clones:** linked copies inheriting parent parameters.
+1. **Overlap Control:** inter-fill cutting and weaving between fills.
 
 Some sections appear only when relevant. You will not see Shape unless a Halftone fill is selected. You will not see Wave Height unless a Wave fill is selected. You will not see Center controls unless a Circular, Spiral, or Radial fill is selected.
 
@@ -28,41 +28,41 @@ Some sections appear only when relevant. You will not see Shape unless a Halfton
 
 The table below lists every parameter in the Properties Panel, what it does, its typical value range, and which fills it applies to. "All" means every fill type responds to it. A dash means the parameter has no numeric range (it is a toggle, dropdown, or colour value).
 
-| Parameter | What It Does | Range | Applies To |
-|-----------|-------------|-------|------------|
-| **Colour (Static)** | Sets a single flat colour for all strokes in the fill | — (colour picker) | All |
-| **Colour (Dynamic)** | Strokes sample colours from the source image | On / Off toggle | All |
-| **Segment Length** | Controls how often dynamic colour is re-sampled along a stroke | 1–100 | All (when Dynamic is on) |
-| **Opacity** | Transparency of the fill's strokes | 0–100% | All |
-| **Thickness Mode** | How brightness maps to stroke weight: Linear, Thick, or Thin | 3 modes | All |
-| **Thickness Min** | Minimum stroke weight | 0.01–50 mm | All |
-| **Thickness Max** | Maximum stroke weight | 0.01–50 mm | All |
-| **Thickness Smoothing** | Softens abrupt weight transitions along a stroke | 0–100 | All |
-| **Thickness Invert** | Reverses the mapping: light areas become thick, dark become thin | On / Off | All |
-| **Threshold Left (Shadows)** | Brightness value below which pixels are ignored | 0–255 | All |
-| **Threshold Right (Highlights)** | Brightness value above which pixels are ignored | 0–255 | All |
-| **Threshold Invert** | Reverses which pixels are included vs. excluded | On / Off | All |
-| **Interval** | Distance between repeating elements | 0.1–100 mm | All |
-| **Angle** | Rotation of the fill pattern | 0–360° | Linear, Wave, Halftone, Wireframe, Fractal, Text |
-| **Randomization** | Controlled displacement of stroke positions | 0–100% | All |
-| **Random Distance** | Radial-specific random displacement of ray endpoints | 0–100% | Radial |
-| **Smoothing** | Curve interpolation quality | 0–100 | All |
-| **Shift X / Shift Y** | Offsets the pattern origin horizontally or vertically | unlimited (mm) | All |
-| **Wave Height** | Amplitude of the sinusoidal curve | 0.1–50 mm | Wave |
-| **Wave Length** | Wavelength of the sinusoidal curve | 0.1–100 mm | Wave |
-| **Center X / Center Y** | Coordinates of the pattern's focal point | canvas coordinates | Circular, Spiral, Radial |
-| **Shape** | Dot/element shape: circle, square, diamond, triangle, hexagon, line, cross | 7 options | Halftone |
-| **Shape Rotation** | Rotation of individual halftone shapes | 0–360° | Halftone |
-| **Dash Length** | Length of visible stroke segments | 0.1–50 mm | All |
-| **Gap Length** | Length of invisible breaks between dashes | 0.1–50 mm | All |
-| **Emboss Enable** | Activates the bas-relief effect | On / Off | All |
-| **Emboss Rise** | Apparent depth of the 3D offset | 0–100 | All (when Emboss is on) |
-| **Emboss Smoothness** | Softens the emboss transition | 0–100 | All (when Emboss is on) |
-| **Emboss Random** | Adds irregularity to the emboss offset | 0–100 | All (when Emboss is on) |
-| **Clone** | Creates a linked copy inheriting parent angle, interval, and fill type | Action button | All |
-| **Can Cut Other Fills** | This fill's strokes interrupt strokes from other fills | On / Off | All |
-| **Can Be Cut By Other Fills** | Other fills' strokes can interrupt this fill's strokes | On / Off | All |
-| **Cut Orientation** | Direction in which cuts are applied: horizontal, vertical, both, or auto | 4 modes | All (when cutting is on) |
+| Parameter                        | What It Does                                                               | Range              | Applies To                                       |
+| -------------------------------- | -------------------------------------------------------------------------- | ------------------ | ------------------------------------------------ |
+| **Colour (Static)**              | Sets a single flat colour for all strokes in the fill                      | — (colour picker)  | All                                              |
+| **Colour (Dynamic)**             | Strokes sample colours from the source image                               | On / Off toggle    | All                                              |
+| **Segment Length**               | Controls how often dynamic colour is re-sampled along a stroke             | 1–100              | All (when Dynamic is on)                         |
+| **Opacity**                      | Transparency of the fill's strokes                                         | 0–100%             | All                                              |
+| **Thickness Mode**               | How brightness maps to stroke weight: Linear, Thick, or Thin               | 3 modes            | All                                              |
+| **Thickness Min**                | Minimum stroke weight                                                      | 0.01–50 mm         | All                                              |
+| **Thickness Max**                | Maximum stroke weight                                                      | 0.01–50 mm         | All                                              |
+| **Thickness Smoothing**          | Softens abrupt weight transitions along a stroke                           | 0–100              | All                                              |
+| **Thickness Invert**             | Reverses the mapping: light areas become thick, dark become thin           | On / Off           | All                                              |
+| **Threshold Left (Shadows)**     | Brightness value below which pixels are ignored                            | 0–255              | All                                              |
+| **Threshold Right (Highlights)** | Brightness value above which pixels are ignored                            | 0–255              | All                                              |
+| **Threshold Invert**             | Reverses which pixels are included vs. excluded                            | On / Off           | All                                              |
+| **Interval**                     | Distance between repeating elements                                        | 0.1–100 mm         | All                                              |
+| **Angle**                        | Rotation of the fill pattern                                               | 0–360°             | Linear, Wave, Halftone, Wireframe, Fractal, Text |
+| **Randomization**                | Controlled displacement of stroke positions                                | 0–100%             | All                                              |
+| **Random Distance**              | Radial-specific random displacement of ray endpoints                       | 0–100%             | Radial                                           |
+| **Smoothing**                    | Curve interpolation quality                                                | 0–100              | All                                              |
+| **Shift X / Shift Y**            | Offsets the pattern origin horizontally or vertically                      | unlimited (mm)     | All                                              |
+| **Wave Height**                  | Amplitude of the sinusoidal curve                                          | 0.1–50 mm          | Wave                                             |
+| **Wave Length**                  | Wavelength of the sinusoidal curve                                         | 0.1–100 mm         | Wave                                             |
+| **Center X / Center Y**          | Coordinates of the pattern's focal point                                   | canvas coordinates | Circular, Spiral, Radial                         |
+| **Shape**                        | Dot/element shape: circle, square, diamond, triangle, hexagon, line, cross | 7 options          | Halftone                                         |
+| **Shape Rotation**               | Rotation of individual halftone shapes                                     | 0–360°             | Halftone                                         |
+| **Dash Length**                  | Length of visible stroke segments                                          | 0.1–50 mm          | All                                              |
+| **Gap Length**                   | Length of invisible breaks between dashes                                  | 0.1–50 mm          | All                                              |
+| **Emboss Enable**                | Activates the bas-relief effect                                            | On / Off           | All                                              |
+| **Emboss Rise**                  | Apparent depth of the 3D offset                                            | 0–100              | All (when Emboss is on)                          |
+| **Emboss Smoothness**            | Softens the emboss transition                                              | 0–100              | All (when Emboss is on)                          |
+| **Emboss Random**                | Adds irregularity to the emboss offset                                     | 0–100              | All (when Emboss is on)                          |
+| **Clone**                        | Creates a linked copy inheriting parent angle, interval, and fill type     | Action button      | All                                              |
+| **Can Cut Other Fills**          | This fill's strokes interrupt strokes from other fills                     | On / Off           | All                                              |
+| **Can Be Cut By Other Fills**    | Other fills' strokes can interrupt this fill's strokes                     | On / Off           | All                                              |
+| **Cut Orientation**              | Direction in which cuts are applied: horizontal, vertical, both, or auto   | 4 modes            | All (when cutting is on)                         |
 
 ## How Parameters Interact
 
@@ -82,20 +82,20 @@ No parameter works alone. Understanding how they interact is half the craft:
 
 Most parameters are shared across all fills. Here is what makes each fill special:
 
-| Fill | Unique Parameters |
-|------|-------------------|
-| **Linear** | (none: all shared parameters) |
-| **Wave** | Wave Height, Wave Length |
-| **Circular** | Center X, Center Y |
-| **Spiral** | Center X, Center Y |
-| **Radial** | Center X, Center Y, Random Distance |
-| **Halftone** | Shape, Shape Rotation |
-| **Trace** | (relies heavily on Smoothing and Threshold) |
-| **Wireframe** | (relies on Interval for mesh density) |
-| **Scribble** | (relies heavily on Randomization) |
-| **Fractal** | (relies on Interval for recursion density) |
-| **Text** | Text content, Font, Font Size |
-| **Handmade** | (uses strokes you draw as the repeating element) |
+| Fill          | Unique Parameters                                |
+| ------------- | ------------------------------------------------ |
+| **Linear**    | (none: all shared parameters)                    |
+| **Wave**      | Wave Height, Wave Length                         |
+| **Circular**  | Center X, Center Y                               |
+| **Spiral**    | Center X, Center Y                               |
+| **Radial**    | Center X, Center Y, Random Distance              |
+| **Halftone**  | Shape, Shape Rotation                            |
+| **Trace**     | (relies heavily on Smoothing and Threshold)      |
+| **Wireframe** | (relies on Interval for mesh density)            |
+| **Scribble**  | (relies heavily on Randomization)                |
+| **Fractal**   | (relies on Interval for recursion density)       |
+| **Text**      | Text content, Font, Font Size                    |
+| **Handmade**  | (uses strokes you draw as the repeating element) |
 
 ## Where to Go Next
 

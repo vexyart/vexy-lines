@@ -4,7 +4,7 @@ One line. Just one. It starts at a center point and winds outward in an ever-exp
 
 Spiral is the most meditative fill in Vexy Lines. Where Linear is industrial and Circular is geometric, Spiral is organic, closer to a fingerprint, a nautilus shell, or the grooves of a vinyl record.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ A single line coils outward from a center point like a watchspring unwinding. Th
 
 At tight intervals, the spiral fills the canvas so densely that the coils are barely distinguishable from concentric circles. At wide intervals, the spiral path is clearly visible and the gaps between coils become a design element.
 
----
+______________________________________________________________________
 
 ## When to Use Spiral
 
@@ -22,24 +22,24 @@ At tight intervals, the spiral fills the canvas so densely that the coils are ba
 - **Single-stroke novelty:** The entire image rendered as one continuous line makes a good story. It is useful for pen-plotter art, CNC engraving, and laser cutting where a single continuous path is mechanically advantageous.
 - **Meditative and contemplative compositions:** The spiral is ancient symbolism: growth, journey, return. Use it when the subject matter warrants that resonance.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Center X** | Horizontal origin of the spiral, in pixels from the left. | Click the canvas to place interactively. Typically on the subject's focal point. |
-| **Center Y** | Vertical origin of the spiral, in pixels from the top. | Click the canvas to place interactively. |
-| **Interval** | Distance between adjacent coils, in mm. | 0.5 mm for dense, record-like spirals. 1.5 mm for balanced detail. 4--6 mm for visible coil structure. |
-| **Direction** | Clockwise (CW) or counter-clockwise (CCW). | CW default. CCW for left-handed energy. Layer both for a double-spiral. |
-| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes. | Linear for balanced tonal reproduction. |
-| **Smoothing** | Controls how smoothly the stroke weight transitions. | 30--50 for general use. Higher for gentle, flowing weight changes. |
-| **Image Threshold** | Histogram handles for brightness range. | Full range default. Narrow to isolate tones. |
-| **Randomization** | Adds irregularity to the spiral path. | 0% for perfect mathematical spiral. 5--10% for organic wobble. |
-| **Dynamic Color** | Strokes sample source image colours. Segment length controls fidelity. | On with 2--4 mm segments for colour work. Off for monochrome. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. Increase for bolder presence. |
+| Parameter            | What It Does                                                           | Recommended Starting Values                                                                            |
+| -------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Center X**         | Horizontal origin of the spiral, in pixels from the left.              | Click the canvas to place interactively. Typically on the subject's focal point.                       |
+| **Center Y**         | Vertical origin of the spiral, in pixels from the top.                 | Click the canvas to place interactively.                                                               |
+| **Interval**         | Distance between adjacent coils, in mm.                                | 0.5 mm for dense, record-like spirals. 1.5 mm for balanced detail. 4--6 mm for visible coil structure. |
+| **Direction**        | Clockwise (CW) or counter-clockwise (CCW).                             | CW default. CCW for left-handed energy. Layer both for a double-spiral.                                |
+| **Stroke Thickness** | Brightness-to-weight mapping. Linear, Thick, or Thin modes.            | Linear for balanced tonal reproduction.                                                                |
+| **Smoothing**        | Controls how smoothly the stroke weight transitions.                   | 30--50 for general use. Higher for gentle, flowing weight changes.                                     |
+| **Image Threshold**  | Histogram handles for brightness range.                                | Full range default. Narrow to isolate tones.                                                           |
+| **Randomization**    | Adds irregularity to the spiral path.                                  | 0% for perfect mathematical spiral. 5--10% for organic wobble.                                         |
+| **Dynamic Color**    | Strokes sample source image colours. Segment length controls fidelity. | On with 2--4 mm segments for colour work. Off for monochrome.                                          |
+| **Multiplier**       | Scales overall stroke width.                                           | 1.0 default. Increase for bolder presence.                                                             |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Eye Close-Up as a Single Unbroken Spiral
 
@@ -84,7 +84,7 @@ If the iris detail is muddy, tighten the interval to 0.5 mm. If the spiral looks
 
 Enable Dynamic Color with a segment length of 3 mm. The spiral picks up the iris colour as it crosses, then shifts to skin tone outside the eye, creating a colour map embedded in the single continuous line.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -113,7 +113,7 @@ Two Spiral fills with *different* center points, one on each eye of a portrait, 
 
 Spiral suits pen-plotter output because it is a single continuous path. Set Interval to 1.0--1.5 mm (matching your pen tip width), disable Randomization (plotters prefer clean geometry), and export as SVG. The plotter draws the entire image without ever lifting the pen. Total draw time depends on canvas size and interval, but the continuous path eliminates the start-stop hesitation marks that multi-stroke fills produce on plotters.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -124,6 +124,6 @@ Spiral suits pen-plotter output because it is a single continuous path. Set Inte
 - **Spiral + Circular combine well.** A Spiral fill for the main image with a [Circular](204-circular.md) fill (same center, wider interval, different colour) adding emphasis creates depth. The spiral provides continuous flow; the circles provide periodic punctuation.
 - **Export considerations:** Because the spiral is one continuous path, some vector editors may display it as a single selectable object. This is usually an advantage (easy to recolour, scale, or move) but can be surprising if you expect per-ring editing like Circular provides.
 
----
+______________________________________________________________________
 
 *Previous: [Circular: Concentric Rings](204-circular.md) | Next: [Radial: Exploding Rays](206-radial.md)*

@@ -4,7 +4,7 @@ Take your photograph. Drape a grid over it. Now push the grid upward where the i
 
 It looks like something from the early days of computer graphics: the luminous green grids of Tron, the terrain visualisations of 1980s scientific computing, the elevation maps that predated satellite imagery. Applied to photographs, Wireframe transforms faces into landscapes, landscapes into data surfaces, and everything into something that feels simultaneously retro and futuristic.
 
----
+______________________________________________________________________
 
 ## What It Looks Like
 
@@ -12,7 +12,7 @@ A rectangular grid of intersecting horizontal and vertical lines deforms in thre
 
 From one angle it looks like a 3D elevation model viewed in perspective. From another it looks like a sheet of graph paper draped over invisible terrain. The density of the grid determines how much detail survives: a dense grid preserves subtle facial features; a sparse grid reduces everything to broad topographic slopes.
 
----
+______________________________________________________________________
 
 ## When to Use Wireframe
 
@@ -23,23 +23,23 @@ From one angle it looks like a 3D elevation model viewed in perspective. From an
 - **Architectural visualisation:** Buildings become geometric surfaces. The grid emphasises the planar structure of architecture.
 - **Music and album art:** The dimensional grid reads as "electronic" and "digital": natural territory for electronic music visuals.
 
----
+______________________________________________________________________
 
 ## Parameter Reference
 
-| Parameter | What It Does | Recommended Starting Values |
-|-----------|-------------|-----------------------------|
-| **Interval** | Spacing between grid lines, in mm. Controls grid density. | 1 mm for dense, detailed surface. 3 mm for visible grid structure. 6--10 mm for sparse, graphic lattice. |
-| **Angle** | Rotation of the grid pattern. | 0° for axis-aligned grid. 30--45° for dynamic diamond orientation. |
-| **Stroke Thickness** | Weight of the grid lines. Can be uniform or brightness-mapped. | Uniform for clean wireframe. Brightness-mapped for lines that thicken over dark regions. |
-| **Smoothing** | Controls how smoothly the grid surface deforms between sample points. | Low (10--20) for angular, faceted terrain. High (50--80) for smooth, undulating surface. |
-| **Image Threshold** | Histogram handles controlling which brightness range drives displacement. | Full range for maximum displacement contrast. Narrow to flatten less-important tonal regions. |
-| **Randomization** | Adds noise to grid point positions. | 0% for clean mathematical grid. 5--10% for subtle imperfection. 30%+ for distressed, glitchy surface. |
-| **Dispersion** | Vertical displacement magnitude. Controls how dramatically the grid rises and falls. | Low (5--10) for subtle relief. Medium (20--40) for visible 3D surface. High (60+) for extreme terrain. |
-| **Dynamic Color** | Grid lines sample source image colours at each point. | Off for monochrome wireframe. On for colour-mapped surface. |
-| **Multiplier** | Scales overall stroke width. | 1.0 default. 0.5 for delicate grid. 2.0 for bold structural lines. |
+| Parameter            | What It Does                                                                         | Recommended Starting Values                                                                              |
+| -------------------- | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| **Interval**         | Spacing between grid lines, in mm. Controls grid density.                            | 1 mm for dense, detailed surface. 3 mm for visible grid structure. 6--10 mm for sparse, graphic lattice. |
+| **Angle**            | Rotation of the grid pattern.                                                        | 0° for axis-aligned grid. 30--45° for dynamic diamond orientation.                                       |
+| **Stroke Thickness** | Weight of the grid lines. Can be uniform or brightness-mapped.                       | Uniform for clean wireframe. Brightness-mapped for lines that thicken over dark regions.                 |
+| **Smoothing**        | Controls how smoothly the grid surface deforms between sample points.                | Low (10--20) for angular, faceted terrain. High (50--80) for smooth, undulating surface.                 |
+| **Image Threshold**  | Histogram handles controlling which brightness range drives displacement.            | Full range for maximum displacement contrast. Narrow to flatten less-important tonal regions.            |
+| **Randomization**    | Adds noise to grid point positions.                                                  | 0% for clean mathematical grid. 5--10% for subtle imperfection. 30%+ for distressed, glitchy surface.    |
+| **Dispersion**       | Vertical displacement magnitude. Controls how dramatically the grid rises and falls. | Low (5--10) for subtle relief. Medium (20--40) for visible 3D surface. High (60+) for extreme terrain.   |
+| **Dynamic Color**    | Grid lines sample source image colours at each point.                                | Off for monochrome wireframe. On for colour-mapped surface.                                              |
+| **Multiplier**       | Scales overall stroke width.                                                         | 1.0 default. 0.5 for delicate grid. 2.0 for bold structural lines.                                       |
 
----
+______________________________________________________________________
 
 ## Step-by-Step: Portrait as Topographic Surface
 
@@ -79,7 +79,7 @@ Zoom out. The face should rise from the grid as a recognisable topographic surfa
 
 Enable Dynamic Color. The grid lines pick up skin tones, eye colour, and hair. The wireframe becomes a colour-coded elevation map of the human face.
 
----
+______________________________________________________________________
 
 ## Creative Variations
 
@@ -142,7 +142,7 @@ Use Wireframe for the subject and a flat [Linear](202-linear.md) fill for the ba
 
 The subject rises as a 3D wireframe surface from a field of flat parallel lines. The contrast between dimensional and flat makes the subject pop dramatically.
 
----
+______________________________________________________________________
 
 ## Tips
 
@@ -153,6 +153,6 @@ The subject rises as a 3D wireframe surface from a field of flat parallel lines.
 - **Black backgrounds are Wireframe's best friend.** The grid lines stand out dramatically against black, creating the classic computer-graphics aesthetic. If your canvas background is white, consider inverting the composition: bright grid lines on a dark fill.
 - **Wireframe is the only fill that creates the illusion of depth.** All other fills are inherently flat (even if they vary stroke weight). Wireframe's displacement grid genuinely suggests a three-dimensional surface. This makes it uniquely powerful, and uniquely easy to overuse. One Wireframe fill per composition is usually enough.
 
----
+______________________________________________________________________
 
 *Previous: [Trace: Finding Edges](208-trace.md) | Next: [Scribble: Controlled Chaos](210-scribble.md)*

@@ -2,7 +2,7 @@
 
 Screen printing doesn't care about your gradients. It doesn't understand "50% opacity" or "feathered edges." Each colour is a separate screen, each screen holds ink or doesn't, and the press lays one colour on top of another in sequence. The beauty of Vexy Lines for screen printing is that it already thinks this way: every stroke is a vector path with a single colour, and every layer is independent. You just need to organise the output so the printer can work with it.
 
----
+______________________________________________________________________
 
 ## The Core Principle: One Fill Per Colour
 
@@ -16,7 +16,7 @@ In Vexy Lines, this maps directly to layers:
 
 No gradients, no transparency, no blending between layers. Each layer is a binary decision: ink here, no ink there.
 
----
+______________________________________________________________________
 
 ## Colour Separation Workflow
 
@@ -38,11 +38,11 @@ Create one fill layer per colour. Each layer gets:
 
 **Example: Three-Colour Poster (Black, Red, Blue)**
 
-| Layer | Colour | Fill | Interval | Mask | Print Order |
-|-------|--------|------|----------|------|-------------|
-| 3 (top) | Black | Trace | — | Full canvas (outlines) | Last (on top) |
-| 2 | Red | Linear, 30° | 1.5 mm | Masked to warm areas (skin, clothing) | Second |
-| 1 (bottom) | Blue | Circular | 3.0 mm | Masked to cool areas (background, sky) | First |
+| Layer      | Colour | Fill        | Interval | Mask                                   | Print Order   |
+| ---------- | ------ | ----------- | -------- | -------------------------------------- | ------------- |
+| 3 (top)    | Black  | Trace       | —        | Full canvas (outlines)                 | Last (on top) |
+| 2          | Red    | Linear, 30° | 1.5 mm   | Masked to warm areas (skin, clothing)  | Second        |
+| 1 (bottom) | Blue   | Circular    | 3.0 mm   | Masked to cool areas (background, sky) | First         |
 
 ### Step 3: Mask Each Colour Region
 
@@ -58,25 +58,25 @@ This is where the craft lives. Each colour's mask defines exactly where that ink
 
 Screen printing has physical constraints that affect parameter choices:
 
-| Parameter | Screen Print Consideration |
-|-----------|---------------------------|
-| **Interval** | Must be wider than the screen mesh openings. A 110-mesh screen can hold detail down to about 0.5 mm. A 60-mesh screen needs at least 1.0 mm. Ask your printer for their minimum detail size. |
-| **Stroke Thickness** | Minimum printable thickness depends on ink viscosity and mesh count. 0.3 mm is a safe minimum for most setups. Below that, strokes may break up during printing. |
-| **Smoothing** | Set to 60–80. Screen printing reproduces smooth curves well, but jagged vector paths can cause ink pooling at corners. |
-| **Randomization** | Keep low (0–15%). High randomization produces strokes that approach each other unpredictably, creating areas where ink may flood. |
+| Parameter            | Screen Print Consideration                                                                                                                                                                   |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Interval**         | Must be wider than the screen mesh openings. A 110-mesh screen can hold detail down to about 0.5 mm. A 60-mesh screen needs at least 1.0 mm. Ask your printer for their minimum detail size. |
+| **Stroke Thickness** | Minimum printable thickness depends on ink viscosity and mesh count. 0.3 mm is a safe minimum for most setups. Below that, strokes may break up during printing.                             |
+| **Smoothing**        | Set to 60–80. Screen printing reproduces smooth curves well, but jagged vector paths can cause ink pooling at corners.                                                                       |
+| **Randomization**    | Keep low (0–15%). High randomization produces strokes that approach each other unpredictably, creating areas where ink may flood.                                                            |
 
 ### Step 5: Export Each Layer Separately
 
 Export each colour layer as its own SVG or PDF file:
 
 1. **Hide all layers except the one you're exporting** (click the eye icon on each layer in the Layers Panel).
-2. **File > Export** → SVG or PDF.
-3. **Name the file** with the colour: `poster-black.svg`, `poster-red.svg`, `poster-blue.svg`.
-4. **Repeat** for each colour layer.
+1. **File > Export** → SVG or PDF.
+1. **Name the file** with the colour: `poster-black.svg`, `poster-red.svg`, `poster-blue.svg`.
+1. **Repeat** for each colour layer.
 
 Each file becomes one screen in the printing process.
 
----
+______________________________________________________________________
 
 ## Registration Marks
 
@@ -86,24 +86,24 @@ Vexy Lines doesn't add registration marks automatically. You have two options:
 
 1. **Add them manually.** Create a small group with crosshair shapes at the four corners of your canvas (outside the artwork area). Include this group in every layer's export by keeping it visible during each export.
 
-2. **Let the print shop add them.** Many shops have their own registration mark system and prefer to add marks themselves in their prepress software. Ask before adding your own.
+1. **Let the print shop add them.** Many shops have their own registration mark system and prefer to add marks themselves in their prepress software. Ask before adding your own.
 
----
+______________________________________________________________________
 
 ## Halftone Sizes and Mesh Count
 
 If you're using Halftone fills for one of your colour layers (common in pop-art or vintage styles), the dot size must work with the screen mesh:
 
-| Screen Mesh | Minimum Dot Interval | Typical Use |
-|-------------|---------------------|-------------|
-| 60 mesh | 2.5 mm+ | Bold graphics, heavy ink coverage |
-| 110 mesh | 1.5 mm+ | General purpose, most poster work |
-| 160 mesh | 0.8 mm+ | Fine detail, photographic halftone |
-| 230 mesh | 0.5 mm+ | Very fine detail, speciality printing |
+| Screen Mesh | Minimum Dot Interval | Typical Use                           |
+| ----------- | -------------------- | ------------------------------------- |
+| 60 mesh     | 2.5 mm+              | Bold graphics, heavy ink coverage     |
+| 110 mesh    | 1.5 mm+              | General purpose, most poster work     |
+| 160 mesh    | 0.8 mm+              | Fine detail, photographic halftone    |
+| 230 mesh    | 0.5 mm+              | Very fine detail, speciality printing |
 
 Set the Halftone fill's interval to at least the minimum for your mesh count. Dots smaller than the mesh can print will blob together or drop out entirely.
 
----
+______________________________________________________________________
 
 ## Trapping
 
@@ -112,12 +112,12 @@ Trapping is the intentional slight overlap between two adjacent colour regions t
 To trap in Vexy Lines:
 
 1. Expand each colour's mask slightly (1–2 pixels) beyond its intended boundary.
-2. The overlapping area prints both colours: a narrow strip of overprint that's invisible at normal viewing distance.
-3. The darker colour should expand *into* the lighter colour's region (not the other way around), so the overlap reads as a shadow rather than a highlight.
+1. The overlapping area prints both colours: a narrow strip of overprint that's invisible at normal viewing distance.
+1. The darker colour should expand *into* the lighter colour's region (not the other way around), so the overlap reads as a shadow rather than a highlight.
 
 Alternatively, use a black outline layer (Trace fill) that covers the boundaries between colours. The outline hides any registration gaps beneath it. This is the simplest and most common trapping strategy for hand-printed screen work.
 
----
+______________________________________________________________________
 
 ## Colour on Coloured Paper
 
@@ -128,7 +128,7 @@ If printing on non-white paper (kraft, coloured stock, black paper):
 - **Layer order matters more.** On dark paper, print white first, then lighter colours, then darker colours.
 - In Vexy Lines, set the canvas background colour to match your paper colour. This gives you an accurate preview of how the final print will look.
 
----
+______________________________________________________________________
 
 ## Risograph Considerations
 
@@ -141,27 +141,27 @@ Risograph printing is a form of screen printing with specific constraints:
 
 ### Riso-Friendly Parameters
 
-| Parameter | Riso Value | Why |
-|-----------|-----------|-----|
-| Interval | 2.0 mm+ | Riso resolution is lower than offset |
-| Min thickness | 0.5 mm | Thinner strokes break up in riso ink |
-| Smoothing | 50–70 | Some angular character suits the medium |
-| Randomization | 10–20% | Complements riso's natural grain |
+| Parameter     | Riso Value | Why                                     |
+| ------------- | ---------- | --------------------------------------- |
+| Interval      | 2.0 mm+    | Riso resolution is lower than offset    |
+| Min thickness | 0.5 mm     | Thinner strokes break up in riso ink    |
+| Smoothing     | 50–70      | Some angular character suits the medium |
+| Randomization | 10–20%     | Complements riso's natural grain        |
 
----
+______________________________________________________________________
 
 ## Export Settings Summary
 
-| Setting | Value | Reason |
-|---------|-------|--------|
-| Format | SVG (preferred) or PDF | Vector preserves all stroke detail |
-| Layers | Export separately, one file per colour | Each file = one screen |
-| Colour mode | Spot colour (solid) per layer | No gradients, no transparency |
-| Canvas size | Match final print dimensions | Avoids scaling at the press |
-| Smoothing | 60–80 | Clean curves for screen reproduction |
-| Bleed | Add 3–5 mm beyond trim | If artwork extends to the edge |
+| Setting     | Value                                  | Reason                               |
+| ----------- | -------------------------------------- | ------------------------------------ |
+| Format      | SVG (preferred) or PDF                 | Vector preserves all stroke detail   |
+| Layers      | Export separately, one file per colour | Each file = one screen               |
+| Colour mode | Spot colour (solid) per layer          | No gradients, no transparency        |
+| Canvas size | Match final print dimensions           | Avoids scaling at the press          |
+| Smoothing   | 60–80                                  | Clean curves for screen reproduction |
+| Bleed       | Add 3–5 mm beyond trim                 | If artwork extends to the edge       |
 
----
+______________________________________________________________________
 
 ## Checklist Before Sending to the Printer
 
